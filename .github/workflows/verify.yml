@@ -7,11 +7,17 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: read
+  pages: read
+
 jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -24,3 +30,49 @@ jobs:
 
       - name: Run verification
         run: oj-verify run
+
+      - name: Generate library documentation
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          # In 5.6.0 the bundler treats a comment before #pragma once as code.
+          bundler=$(python -c 'import onlinejudge_verify.languages.cplusplus_bundle as b; print(b.__file__)')
+          sed -i 's/if uncommented_line:$/if uncommented_line.strip():/' "$bundler"
+          oj-verify docs
+          cd .verify-helper/markdown
+          sed -i 's|/blob/master/|/blob/main/|g' _includes/document_header.html
+          test -s index.md
+          if grep -r 'bundledCode:.*Traceback' --include='*.cpp.md' .; then
+            exit 1
+          fi
+
+      - uses: actions/configure-pages@v5
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+
+      - uses: actions/jekyll-build-pages@v1
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          source: ./.verify-helper/markdown
+          destination: ./_site
+
+      - uses: actions/upload-pages-artifact@v4
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          path: ./_site
+
+  deploy:
+    needs: verify
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
