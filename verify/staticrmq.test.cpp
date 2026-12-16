@@ -1,7 +1,7 @@
 // https://github.com/achapi/CppLibrary
 #include <bits/stdc++.h>
 using namespace std;
-#include "data_structure/スパーステーブル.cpp"
+#include "data_structure/sparse_table.cpp"
 #define PROBLEM "https://judge.yosupo.jp/problem/staticrmq"
 int op(int a, int b){
 	return min(a, b);

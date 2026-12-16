@@ -1,7 +1,7 @@
 // https://github.com/achapi/CppLibrary
 #include <bits/stdc++.h>
 using namespace std;
-#include "data_structure/二進トライ木.cpp"
+#include "data_structure/binary_trie.cpp"
 #define PROBLEM "https://judge.yosupo.jp/problem/set_xor_min"
 int main(){
 	ios::sync_with_stdio(false);

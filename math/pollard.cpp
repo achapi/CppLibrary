@@ -1,6 +1,6 @@
 // https://github.com/achapi/CppLibrary
 #pragma once
-#include "素数判定_符号付き.cpp"
+#include "is_prime_signed.cpp"
 long long pollard(long long N){
 	if (N % 2 == 0){
 		return 2;

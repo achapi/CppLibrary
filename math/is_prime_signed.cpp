@@ -1,6 +1,6 @@
 // https://github.com/achapi/CppLibrary
 #pragma once
-#include "累乗剰余.cpp"
+#include "modular_exponentiation.cpp"
 bool is_prime(long long N){
 	if (N <= 1){
 		return false;

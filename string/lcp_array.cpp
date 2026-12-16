@@ -1,6 +1,6 @@
 // https://github.com/achapi/CppLibrary
 #pragma once
-#include "接尾辞配列.cpp"
+#include "suffix_array.cpp"
 struct LongestCommonPrefixArray {
 	vector<int> LCP, rank;
 

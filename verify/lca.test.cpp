@@ -1,7 +1,7 @@
 // https://github.com/achapi/CppLibrary
 #include <bits/stdc++.h>
 using namespace std;
-#include "tree/最小共通祖先.cpp"
+#include "tree/lowest_common_ancestor.cpp"
 #define PROBLEM "https://judge.yosupo.jp/problem/lca"
 int main(){
 	ios::sync_with_stdio(false);

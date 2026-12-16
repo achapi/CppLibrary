@@ -2,21 +2,21 @@
 #include <bits/stdc++.h>
 #include <atcoder/all>
 using namespace std;
-#include "data_structure/双対セグ木.cpp"
+#include "data_structure/dual_segment_tree.cpp"
 #include "data_structure/mo.cpp"
-#include "data_structure/重み付きUnionFind.cpp"
+#include "data_structure/weighted_union_find.cpp"
 #include "geometry/point.cpp"
 #include "geometry/convex_hull.cpp"
 #include "geometry/segments_intersect.cpp"
-#include "graph/橋と関節点.cpp"
-#include "graph/トポロジカルソート.cpp"
-#include "math/組合せ.cpp"
-#include "math/行列.cpp"
+#include "graph/bridges_and_articulation_points.cpp"
+#include "graph/topological_sort.cpp"
+#include "math/combinatorics.cpp"
+#include "math/matrix.cpp"
 #include "math/floor_sum.cpp"
-#include "string/ローリングハッシュ.cpp"
+#include "string/rolling_hash.cpp"
 #include "string/enumerate_palindromes.cpp"
-#include "tree/重軽分解.cpp"
-#include "tree/木の直径.cpp"
+#include "tree/heavy_light_decomposition.cpp"
+#include "tree/tree_diameter.cpp"
 
 long long compose(long long f, long long g){
 	return f + g;
