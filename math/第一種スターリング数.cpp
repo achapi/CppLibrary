@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 vector<mint> stirling1(int n){
 	auto f = [&](auto f, int l, int r) -> vector<mint> {
 		if (r - l == 1){

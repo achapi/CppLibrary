@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 template <class T> struct weighted_union_find {
 	vector<int> p, sz;
 	vector<T> w; // potential(x) - potential(parent(x))

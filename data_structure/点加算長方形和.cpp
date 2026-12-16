@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct PointAddRectangleSum {
 	struct Op {
 		int t, x, y, l, d, r, u;

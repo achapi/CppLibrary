@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct BinaryTrie {
 	struct Node {
 		int ch[2] = {-1, -1};

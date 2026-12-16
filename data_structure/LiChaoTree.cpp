@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct LiChaoTree {
 	struct Line {
 		long long a, b;

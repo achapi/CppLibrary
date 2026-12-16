@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 vector<int> shortestPath(vector<vector<int>>& G, int s, int g){
 	int N = G.size();
 	vector<int> dist(N, -1), parent(N, -1);

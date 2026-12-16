@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct SuffixArray {
 	vector<int> SA;
 	string s;

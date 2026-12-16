@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 vector<int> Zalgorithm(string S){
 	vector<int> V(S.size());
 	V[0] = S.size();

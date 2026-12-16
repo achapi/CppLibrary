@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 template <class F, F (*composition)(F, F), F (*id)()> struct dual_segtree {
 	int size, log;
 	vector<F> lazy;

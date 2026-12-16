@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct lowlink {
 	int n, timer = 0;
 	vector<vector<pair<int, int>>> g;

@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 vector<mint> manhattan_distance_distribution(int n, int m) {
 	vector<mint> res(n + m - 1);
 	res[0] = mint(n) * m;

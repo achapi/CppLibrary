@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 template <class UInt = unsigned, int B = 30> struct binary_trie {
 	struct node {
 		array<int, 2> ch{-1, -1};

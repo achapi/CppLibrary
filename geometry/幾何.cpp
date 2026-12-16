@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 template <class T> struct point {
 	T x{}, y{};
 	point operator+(point p) const {

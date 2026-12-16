@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct SuffixAutomaton {
 	struct State {
 		int link;

@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 template <class Mint> struct combinatorics {
 	vector<Mint> fact{1}, ifact{1};
 	combinatorics() = default;

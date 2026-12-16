@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct mo_algorithm {
 	int n;
 	vector<pair<int, int>> query;

@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct xy {
 	double x;
 	double y;

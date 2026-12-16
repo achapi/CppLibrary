@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct RollingHash2D {
 	static const long long BASEX = 334000013;
 	static const long long BASEY = 364364003;

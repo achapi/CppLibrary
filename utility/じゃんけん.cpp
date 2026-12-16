@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 auto RPS = [](char a, char b) -> char {
 	if (a == b){
 		return a;

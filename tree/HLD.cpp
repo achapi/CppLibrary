@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct HLD {
 	vector<vector<int>>& g;
 	int n;

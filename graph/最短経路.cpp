@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 template <class T> using weighted_graph = vector<vector<pair<int, T>>>;
 
 template <class T> pair<vector<T>, vector<int>> dijkstra(const weighted_graph<T>& g, int s){

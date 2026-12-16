@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct rolling_hash {
 	using u64 = uint64_t;
 	static constexpr u64 mod = (u64(1) << 61) - 1;

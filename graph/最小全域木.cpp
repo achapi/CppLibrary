@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 template <class T> pair<T, vector<int>> kruskal(int n, const vector<tuple<T, int, int>>& edges){
 	vector<int> ord(edges.size());
 	for (int i = 0; i < (int)ord.size(); ++i){

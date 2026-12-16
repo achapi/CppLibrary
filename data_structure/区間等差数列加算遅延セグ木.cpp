@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 using mint = atcoder::modint998244353;
 struct S {
 	mint sum;

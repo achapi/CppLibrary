@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 template <class T, T (*op)(T, T)> struct sparse_table {
 	vector<vector<T>> st;
 	explicit sparse_table(const vector<T>& a){

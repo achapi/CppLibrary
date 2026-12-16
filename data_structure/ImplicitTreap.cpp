@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct ImplicitTreap {
 	struct Node {
 		mint val, sum;

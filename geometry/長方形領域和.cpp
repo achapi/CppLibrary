@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct Rectangle {
 	long long l, d, r, u;
 };

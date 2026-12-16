@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 template <class T> vector<T> Dijkstra(vector<vector<pair<int, T>>>& G, int s){
 	vector<T> D(G.size(), 1e18);
 	D[s] = 0;

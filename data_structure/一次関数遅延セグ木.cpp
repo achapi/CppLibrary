@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct S {
 	long long a;
 	int size;

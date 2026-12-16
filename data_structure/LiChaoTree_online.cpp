@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct Line {
 	long long a, b;
 	long long get(long long x){

@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct CycleDetection {
 	int N;
 	vector<vector<int>> G;

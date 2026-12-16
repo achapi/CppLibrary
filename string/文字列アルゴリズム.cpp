@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 template <class Seq> vector<int> z_algorithm(const Seq& s){
 	int n = s.size();
 	vector<int> z(n);

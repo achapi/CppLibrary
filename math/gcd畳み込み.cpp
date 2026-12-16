@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 void multiple_zeta(vector<mint>& a){
 	int n = a.size() - 1;
 	for (int p = 2; p <= n; p++){

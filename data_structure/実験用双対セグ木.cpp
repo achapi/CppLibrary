@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 template <typename T> struct DualSegTree {
 	int n;
 	vector<T> lazy;

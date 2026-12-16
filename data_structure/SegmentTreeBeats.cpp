@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct SegmentTreeBeats {
 	static const long long INF = (1LL << 60);
 	struct S {

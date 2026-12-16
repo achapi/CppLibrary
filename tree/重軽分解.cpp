@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct heavy_light_decomposition {
 	int n, timer = 0;
 	vector<vector<int>> g;

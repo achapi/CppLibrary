@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 template <class T> struct cumulative_sum_2d {
 	/* 1-indexed */
 	int h, w;

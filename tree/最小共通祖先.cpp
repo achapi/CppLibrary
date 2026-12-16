@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 struct lowest_common_ancestor {
 	int n, log;
 	vector<vector<int>> up;

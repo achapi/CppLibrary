@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 bool is_intersect(int x1, int y1, int x2, int y2, int x3, int y3, int x4, int y4){
 	int s = (x1 - x2) * (y3 - y1) - (y1 - y2) * (x3 - x1);
 	int t = (x1 - x2) * (y4 - y1) - (y1 - y2) * (x4 - x1);

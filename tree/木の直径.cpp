@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 template <class T>
 tuple<T, int, int, vector<int>> tree_diameter(const vector<vector<pair<int, T>>>& g){
 	auto farthest = [&](int s){

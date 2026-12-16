@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 vector<vector<vector<int>>> enumerateKPersonGroups(int N, int K){
 	vector<vector<vector<int>>> res;
 	vector<vector<int>> g(N / K);

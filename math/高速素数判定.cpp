@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 bool is_prime(long long N){
 	if (N == 2){
 		return true;

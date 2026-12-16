@@ -1,3 +1,4 @@
+// https://github.com/achapi/CppLibrary
 #include <bits/stdc++.h>
 using namespace std;
 #include "data_structure/スパーステーブル.cpp"
