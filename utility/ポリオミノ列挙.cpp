@@ -1,4 +1,3 @@
-// 平行移動のみを同一視し、各座標の最小値を 0 に揃える。
 vector<vector<pair<int, int>>> enumerate(int K){
 	if (K <= 0){
 		return {};
