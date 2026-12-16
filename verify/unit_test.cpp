@@ -5,14 +5,16 @@ using namespace std;
 #include "data_structure/双対セグ木.cpp"
 #include "data_structure/mo.cpp"
 #include "data_structure/重み付きUnionFind.cpp"
-#include "geometry/幾何.cpp"
+#include "geometry/point.cpp"
+#include "geometry/convex_hull.cpp"
+#include "geometry/segments_intersect.cpp"
 #include "graph/橋と関節点.cpp"
 #include "graph/トポロジカルソート.cpp"
 #include "math/組合せ.cpp"
 #include "math/行列.cpp"
-#include "math/整数論.cpp"
+#include "math/floor_sum.cpp"
 #include "string/ローリングハッシュ.cpp"
-#include "string/文字列アルゴリズム.cpp"
+#include "string/enumerate_palindromes.cpp"
 #include "tree/重軽分解.cpp"
 #include "tree/木の直径.cpp"
 
@@ -28,7 +30,7 @@ int main(){
 	assert(uf.merge(0, 1, 3) and uf.merge(1, 2, -5));
 	assert(uf.diff(0, 2).value() == -2 and !uf.merge(0, 2, 0));
 
-	dual_segtree<long long, compose, identity> dual(5);
+	dual_segtree<long long, compose, ::identity> dual(5);
 	dual.apply(1, 4, 7);
 	dual.apply(2, 5, 3);
 	assert(dual.get(0) == 0 and dual.get(1) == 7 and dual.get(2) == 10 and dual.get(4) == 3);

@@ -1,7 +1,7 @@
 // https://github.com/achapi/CppLibrary
 #include <bits/stdc++.h>
 using namespace std;
-#include "math/整数論.cpp"
+#include "math/is_prime.cpp"
 #define PROBLEM "https://judge.yosupo.jp/problem/primality_test"
 int main(){
 	ios::sync_with_stdio(false);

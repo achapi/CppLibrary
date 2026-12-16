@@ -1,7 +1,8 @@
 // https://github.com/achapi/CppLibrary
 #include <bits/stdc++.h>
 using namespace std;
-#include "graph/最短経路.cpp"
+#include "graph/dijkstra.cpp"
+#include "graph/restore_path.cpp"
 #define PROBLEM "https://judge.yosupo.jp/problem/shortest_path"
 int main(){
 	ios::sync_with_stdio(false);

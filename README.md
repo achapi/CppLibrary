@@ -33,6 +33,8 @@ oj-verify run
 
 ## 頻出ライブラリ
 
+他のファイルに依存する実装は、同じディレクトリのファイルを `#include` しています。提出時にコードを貼り付ける場合は、依存先も先に展開してください。
+
 ACLにある `dsu`、Fenwick Tree、Segment Tree、Lazy Segment Tree、最大流、
 最小費用流、SCC、Two-SAT、modint、畳み込み、suffix arrayはACLを直接使います。
 このリポジトリではACLにない、または補助が必要な次の機能を提供します。
@@ -50,7 +52,10 @@ ACLにある `dsu`、Fenwick Tree、Segment Tree、Lazy Segment Tree、最大流
 |  | `SegmentTreeBeats.cpp` | Segment Tree Beats |
 |  | `点加算長方形和.cpp` | 点加算・長方形和クエリ |
 |  | `mo.cpp` | Mo's algorithm |
-| グラフ | `最短経路.cpp` | Dijkstra、Bellman–Ford、Warshall–Floyd、経路復元 |
+| グラフ | `dijkstra.cpp` | ダイクストラ法 |
+|  | `bellman_ford.cpp` | ベルマンフォード法 |
+|  | `warshall_floyd.cpp` | ワーシャルフロイド法 |
+|  | `restore_path.cpp` | 経路復元 |
 |  | `有向閉路検出.cpp` | 有向グラフの閉路検出 |
 |  | `橋と関節点.cpp` | 関節点・橋 |
 |  | `最小全域木.cpp` | Kruskal法 |
@@ -59,14 +64,30 @@ ACLにある `dsu`、Fenwick Tree、Segment Tree、Lazy Segment Tree、最大流
 |  | `重軽分解.cpp` | パス・部分木の区間分解 |
 |  | `HLD.cpp` | Heavy-Light Decomposition |
 |  | `木の直径.cpp` | 重み付き木の直径と経路 |
-| 文字列 | `文字列アルゴリズム.cpp` | Z、KMP前処理、Manacher |
+| 文字列 | `z_algorithm.cpp` | Zアルゴリズム |
+|  | `prefix_function.cpp` | KMP前処理 |
+|  | `manacher_odd.cpp` | 奇数長の回文半径 |
+|  | `enumerate_palindromes.cpp` | 全中心の最長回文長 |
+|  | `接尾辞配列.cpp` | 接尾辞配列 |
+|  | `LCP配列.cpp` | 隣接する接尾辞の最長共通接頭辞長 |
 |  | `ローリングハッシュ.cpp` | mod $2^{61}-1$ Rolling Hash |
-| 数学 | `整数論.cpp` | Miller–Rabin、Pollard's rho、線形篩、floor sum |
+| 数学 | `mul_mod.cpp` | 剰余乗算 |
+|  | `pow_mod.cpp` | 累乗剰余 |
+|  | `is_prime.cpp` | Miller–Rabin素数判定 |
+|  | `pollard_rho.cpp` | Pollardのρ法 |
+|  | `factorize.cpp` | 素因数分解 |
+|  | `primes.cpp` | 線形篩 |
+|  | `floor_sum.cpp` | floor_sum |
 |  | `組合せ.cpp` | 階乗、二項係数、順列 |
 |  | `行列.cpp` | 積、累乗、行列式 |
 |  | `gcd畳み込み.cpp` | GCD convolution |
 |  | `xor畳み込み.cpp` | XOR convolution |
-| 幾何 | `幾何.cpp` | 点・外積・交差判定・凸包 |
+| 幾何 | `point.cpp` | 二次元の点 |
+|  | `dot.cpp` | 内積 |
+|  | `cross.cpp` | 外積 |
+|  | `ccw.cpp` | 回転方向の判定 |
+|  | `convex_hull.cpp` | 凸包構築 |
+|  | `segments_intersect.cpp` | 線分交差判定 |
 |  | `偏角ソート.cpp` | 偏角順ソート |
 |  | `凸包.cpp` | 凸包構築 |
 |  | `長方形領域和.cpp` | 長方形の和集合の面積 |

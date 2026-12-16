@@ -1,7 +1,7 @@
 // https://github.com/achapi/CppLibrary
 #include <bits/stdc++.h>
 using namespace std;
-#include "string/文字列アルゴリズム.cpp"
+#include "string/z_algorithm.cpp"
 #define PROBLEM "https://judge.yosupo.jp/problem/zalgorithm"
 int main(){
 	string s;
