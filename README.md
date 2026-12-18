@@ -29,10 +29,14 @@
 python3 -m venv .venv
 . .venv/bin/activate
 pip install -r requirements.txt
+git clone --depth 1 https://github.com/atcoder/ac-library.git .ac-library
+export CPLUS_INCLUDE_PATH="$PWD/.ac-library${CPLUS_INCLUDE_PATH:+:$CPLUS_INCLUDE_PATH}"
 oj-verify run
 ```
 
-`main` への push と pull request では、GitHub Actions が同じ検証を実行します。
+個別に検証する場合は `oj-verify run verify/segment_add_get_min.test.cpp` のようにファイルを指定します。
+
+`main` への push と pull request では、GitHub Actions が検証を並列実行します。`main` の全テストが通ると、[ライブラリ一覧](https://achapi.github.io/CppLibrary/)に結果が反映されます。
 
 ## 頻出ライブラリ
 

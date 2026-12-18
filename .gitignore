@@ -3,3 +3,5 @@ __pycache__/
 .venv/
 .verify-helper/cache/
 .verify-helper/markdown/
+.ac-library/
+.verify-helper/timestamps.local.json
