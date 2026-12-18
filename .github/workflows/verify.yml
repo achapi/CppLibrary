@@ -104,6 +104,8 @@ jobs:
           oj-verify docs
           cd .verify-helper/markdown
           sed -i 's|/blob/master/|/blob/main/|g' _includes/document_header.html
+          sed -i 's|{{ item.title }}|&{% if site.data.labels[item.path] %}（{{ site.data.labels[item.path] }}）{% endif %}|g' _includes/{toppage_body,document_body}.html
+          sed -i 's|{{ page.title }}|&{% if site.data.labels[page.data.path] %}（{{ site.data.labels[page.data.path] }}）{% endif %}|' _includes/document_header.html
           test -s index.md
           if grep -r 'bundledCode:.*Traceback' --include='*.cpp.md' .; then
             exit 1
