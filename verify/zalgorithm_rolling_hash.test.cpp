@@ -6,7 +6,7 @@ using namespace std;
 int main(){
 	string s;
 	cin >> s;
-	rolling_hash rh(s);
+	RollingHash rh(s);
 	int n = (int)s.size();
 	for (int i = 0; i < n; i++){
 		int l = 0, r = n - i + 1;

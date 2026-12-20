@@ -77,7 +77,7 @@ ACLにある `dsu`、Fenwick Tree、Segment Tree、Lazy Segment Tree、最大流
 |  | `enumerate_palindromes.cpp` | 全中心の最長回文長 |
 |  | `suffix_array.cpp` | 接尾辞配列 |
 |  | `lcp_array.cpp` | 隣接する接尾辞の最長共通接頭辞長 |
-|  | `rolling_hash.cpp` | mod $2^{61}-1$ Rolling Hash |
+|  | `rolling_hash.cpp` | 2法のRolling Hash |
 | 数学 | `mul_mod.cpp` | 剰余乗算 |
 |  | `pow_mod.cpp` | 累乗剰余 |
 |  | `is_prime.cpp` | Miller–Rabin素数判定 |

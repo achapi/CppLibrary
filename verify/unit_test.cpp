@@ -56,7 +56,7 @@ int main(){
 	auto [diameter, s, t, path] = tree_diameter(tree);
 	assert(diameter == 6 and path.size() == 3);
 
-	rolling_hash rh("abracadabra", 911382323);
+	RollingHash rh("abracadabra");
 	assert(rh.get(0, 4) == rh.get(7, 11));
 	assert(enumerate_palindromes("abacaba") ==
 		   std::vector<int>({1, 0, 3, 0, 1, 0, 7, 0, 1, 0, 3, 0, 1}));

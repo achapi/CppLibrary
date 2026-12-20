@@ -1,30 +1,34 @@
 // https://github.com/achapi/CppLibrary
-struct rolling_hash {
-	using u64 = uint64_t;
-	static constexpr u64 mod = (u64(1) << 61) - 1;
-	u64 base;
-	vector<u64> hash, power;
-	static u64 add(u64 a, u64 b){
-		a += b;
-		return a >= mod ? a - mod : a;
-	}
-	static u64 mul(u64 a, u64 b){
-		__uint128_t c = (__uint128_t)a * b;
-		u64 x = u64(c >> 61) + (u64(c) & mod);
-		return x >= mod ? x - mod : x;
-	}
-	explicit rolling_hash(const string& s, u64 b = 0){
-		base = b ? b
-				 : 1000000007 + chrono::steady_clock::now().time_since_epoch().count() % 1000000000;
-		hash.assign(s.size() + 1, 0);
-		power.assign(s.size() + 1, 1);
-		for (int i = 0; i < (int)s.size(); ++i){
-			hash[i + 1] = add(mul(hash[i], base), (unsigned char)s[i] + 1),
-					 power[i + 1] = mul(power[i], base);
+struct RollingHash {
+	static const int BASE1 = 334000013;
+	static const int MOD1 = 1145140019;
+	static const int BASE2 = 364364003;
+	static const int MOD2 = 1919810021;
+	vector<long long> hash1, power1, hash2, power2;
+	RollingHash(const string& s){
+		int n = (int)s.size();
+		hash1.assign(n + 1, 0);
+		power1.assign(n + 1, 1);
+		for (int i = 0; i < n; i++){
+			hash1[i + 1] = (hash1[i] * BASE1 + s[i]) % MOD1;
+			power1[i + 1] = (power1[i] * BASE1) % MOD1;
+		}
+		hash2.assign(n + 1, 0);
+		power2.assign(n + 1, 1);
+		for (int i = 0; i < n; i++){
+			hash2[i + 1] = (hash2[i] * BASE2 + s[i]) % MOD2;
+			power2[i + 1] = (power2[i] * BASE2) % MOD2;
 		}
 	}
-	u64 get(int l, int r) const {
-		u64 x = hash[r] + mod - mul(hash[l], power[r - l]);
-		return x >= mod ? x - mod : x;
+	inline long long get(int l, int r) const {
+		long long res1 = hash1[r] - hash1[l] * power1[r - l] % MOD1;
+		if (res1 < 0){
+			res1 += MOD1;
+		}
+		long long res2 = hash2[r] - hash2[l] * power2[r - l] % MOD2;
+		if (res2 < 0){
+			res2 += MOD2;
+		}
+		return res1 * res2;
 	}
 };
