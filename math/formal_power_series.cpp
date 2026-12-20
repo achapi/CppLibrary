@@ -1,4 +1,5 @@
 // https://github.com/achapi/CppLibrary
+#pragma once
 template <typename T> struct FormalPowerSeries : vector<T> {
 	using vector<T>::vector;
 	using P = FormalPowerSeries;

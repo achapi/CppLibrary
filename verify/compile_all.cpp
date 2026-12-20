@@ -43,4 +43,5 @@ using mint = atcoder::modint998244353;
 #include "math/gcd_convolution.cpp"
 #include "math/xor_convolution.cpp"
 #include "math/shift_of_sampling_points_of_polynomial.cpp"
+#include "math/polynomial_interpolation.cpp"
 int main(){}

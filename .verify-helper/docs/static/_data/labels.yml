@@ -62,6 +62,7 @@ math/multiple_mobius.cpp: 倍数メビウス変換
 math/multiple_zeta.cpp: 倍数ゼータ変換
 math/pollard.cpp: ポラードのρ法・符号付き整数版
 math/pollard_rho.cpp: ポラードのρ法
+math/polynomial_interpolation.cpp: 多項式補間・ラグランジュ補間
 math/pow_mod.cpp: 累乗剰余・符号なし整数版
 math/prime_counting.cpp: 素数計数
 math/primes.cpp: 線形ふるいによる素数列挙
@@ -110,6 +111,7 @@ verify/line_add_get_min.test.cpp: 直線追加・最小値取得
 verify/multipoint_evaluation.test.cpp: 多点評価
 verify/point_add_rectangle_sum.test.cpp: 点加算・長方形和
 verify/point_set_range_composite.test.cpp: 一点更新・区間関数合成
+verify/polynomial_interpolation.test.cpp: 多項式補間
 verify/primality_test.test.cpp: 素数判定
 verify/primality_test_signed.test.cpp: 素数判定・符号付き整数版
 verify/queue_operate_all_composite.test.cpp: キューの関数合成
