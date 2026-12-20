@@ -89,6 +89,7 @@ ACLにある `dsu`、Fenwick Tree、Segment Tree、Lazy Segment Tree、最大流
 |  | `matrix.cpp` | 積、累乗、行列式 |
 |  | `gcd_convolution.cpp` | GCD convolution |
 |  | `xor_convolution.cpp` | XOR convolution |
+|  | `shift_of_sampling_points_of_polynomial.cpp` | 等間隔の多項式評価点のシフト（ラグランジュ補間） |
 | 幾何 | `point.cpp` | 二次元の点 |
 |  | `dot.cpp` | 内積 |
 |  | `cross.cpp` | 外積 |

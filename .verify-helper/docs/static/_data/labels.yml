@@ -66,6 +66,7 @@ math/pow_mod.cpp: 累乗剰余・符号なし整数版
 math/prime_counting.cpp: 素数計数
 math/primes.cpp: 線形ふるいによる素数列挙
 math/random_number_generator.cpp: 乱数生成
+math/shift_of_sampling_points_of_polynomial.cpp: 多項式の評価点シフト・ラグランジュ補間
 math/sieve_of_eratosthenes.cpp: エラトステネスのふるい
 math/stirling_numbers_first_kind.cpp: 第一種スターリング数
 math/xor_convolution.cpp: 排他的論理和畳み込み
@@ -120,6 +121,7 @@ verify/rectangle_sum.test.cpp: 長方形和
 verify/segment_add_get_min.test.cpp: 線分追加・最小値取得
 verify/set_xor_min.test.cpp: 集合の最小XOR
 verify/set_xor_min_multiset.test.cpp: 集合の最小XOR・多重集合版
+verify/shift_of_sampling_points_of_polynomial.test.cpp: 多項式の評価点シフト
 verify/shortest_path.test.cpp: 最短経路
 verify/sort_points_by_argument.test.cpp: 偏角ソート
 verify/static_convex_hull.test.cpp: 凸包・座標ペア版
