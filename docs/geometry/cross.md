@@ -3,29 +3,57 @@ title: "geometry/cross.cpp"
 documentation_of: //geometry/cross.cpp
 ---
 
-## 概要
-
 二次元ベクトルの外積、または3点の符号付き面積の2倍。
 
-## API
+`#include "geometry/cross.cpp"`
 
-- `cross(a,b)` — ax*by-ay*bx。
-- `cross(a,b,c)` — (b-a)×(c-a)。
-
-## 制約・注意点
+## 共通の制約・注意点
 
 point<T> の差・積・差分が T に収まること。
 
-## 計算量
+## cross（ベクトル）
+
+```cpp
+template <class T> T cross(point<T> a, point<T> b);
+```
+
+ax*by-ay*bx を返します。
+
+**制約**
+
+- 積・差が T に収まる。
+
+**計算量**
+
+- O(1)
+
+## cross（3点）
+
+```cpp
+template <class T> T cross(point<T> a, point<T> b, point<T> c);
+```
+
+(b-a)×(c-a) を返す。符号付き面積の2倍。
+
+**制約**
+
+- 座標差と外積が T に収まる。
+
+**計算量**
+
+- O(1)
+
+## 全体の計算量・メモリ
 
 O(1)。
 
 ## 使用例
 
-インクルード: `#include "geometry/cross.cpp"`。
-
-以下は `main` 内での使用例です（型・補助関数の事前定義が必要な場合はコメントを参照）。
-
 ```cpp
-cout << cross(point<int>{2,0}, point<int>{0,3}) << endl; // 6
+#include <bits/stdc++.h>
+using namespace std;
+#include "geometry/cross.cpp"
+int main(){
+	cout << cross(point<int>{2,0}, point<int>{0,3}) << endl; // 6
+}
 ```

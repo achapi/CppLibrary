@@ -1,7 +1,47 @@
 <p><a href="https://atcoder.jp/users/achapi?contestType=algo"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fatcoder.jp%2Fusers%2Fachapi%2Fhistory%2Fjson&amp;query=%24%5B-1%3A%5D.NewRating&amp;label=AtCoder&amp;color=0000ff" alt="achapi の AtCoder レート"></a></p>
 
-競技プログラミング用の C++ ライブラリです。各ライブラリのページに概要・API・制約・計算量・使用例を掲載しています。ソースコードと依存関係、検証結果も同じページで確認できます。
+競技プログラミング用の C++ ライブラリです。各ページでコンストラクタ・関数の宣言、仕様、制約、計算量、使用例を確認できます。
 
-特記のない添字は 0-indexed、区間は半開区間 `[l, r)` です。使用例は通常 `#include <bits/stdc++.h>`、必要に応じて `#include <atcoder/all>`、`using namespace std;`、対象ファイルのインクルードを前提とします。`mint` や `INF` などの事前定義が必要な場合は各ページを参照してください。
+## インストール・使い方
 
-✔️ は検証済み、⚠️ は未検証です。検証に使った問題は各ページの「Verified with」から確認できます。
+初めて利用する場合は、ライブラリを取得してください。
+
+```sh
+git clone https://github.com/achapi/CppLibrary.git ~/CppLibrary
+```
+
+既に取得済みの場合は `git -C ~/CppLibrary pull` で更新できます。
+
+たとえば Trie を使用するには、`AC.cpp` に次のように記述します。
+
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+#include "string/trie.cpp"
+int main(){
+	Trie trie;
+	trie.insert("abc");
+	cout << trie.count("abc") << endl; // 1
+}
+```
+
+コンパイル：
+
+```sh
+g++ AC.cpp -std=gnu++20 -O2 -I "$HOME/CppLibrary" -o a.out
+```
+
+ACL を使用するライブラリでは、ACL のインクルードパスも指定してください。たとえば ACL のリポジトリを `~/ac-library` に取得済みなら `-I "$HOME/ac-library"` を追加します。
+
+## リファレンスの読み方
+
+- 特記しない限り、添字は0始まり、区間は半開区間 `[l, r)` です。
+- API 欄の宣言は引数型・戻り値型を示します。テンプレート引数や外部で定義する型は各ページの説明を参照してください。
+- 制約を満たす入力で使ってください。制約外の動作は保証しません。
+- 算術演算、比較、コールバック等は、特記のない限り定数時間と仮定した計算量です。
+- 使用例は原則として単独でコンパイルできるプログラムです。提出用テンプレートなどは必要な部分を選んで利用します。
+- 検証済み・未検証の状態は各ページのアイコンで示されます。使用例の動作確認とアルゴリズムの全ケース検証は別です。
+
+## ライブラリ一覧
+
+下のカテゴリから目的のファイルを選択してください。各ページの末尾に依存関係、検証問題、通常版・展開済みコードがあります。

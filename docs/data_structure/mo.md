@@ -3,35 +3,79 @@ title: "data_structure/mo.cpp"
 documentation_of: //data_structure/mo.cpp
 ---
 
-## 概要
-
 オフライン区間クエリを Mo の順序で処理します。
 
-## API
+`#include "data_structure/mo.cpp"`
 
-- `mo_algorithm(n)` — 長さ n の列。
-- `add_query(l,r)` — 半開区間を登録（登録順が ID）。
-- `run(add_left,add_right,erase_left,erase_right,out)` — 各端で追加削除する関数と、区間完成時 out(id) を呼ぶ。
-
-## 制約・注意点
+## 共通の制約・注意点
 
 0≤l≤r≤n。呼び出し前のデータ構造は空区間 [0,0) の状態。クエリは全て先に登録。
 
-## 計算量
+## コンストラクタ
+
+```cpp
+explicit mo_algorithm(int n)
+```
+
+長さ n の列に対する空のクエリ集合を作成。
+
+**制約**
+
+- n≥0。
+
+**計算量**
+
+- O(1)
+
+## add_query
+
+```cpp
+void add_query(int l, int r)
+```
+
+半開区間を登録。IDは登録順に0から付く。
+
+**制約**
+
+- 0 ≤ l ≤ r ≤ n
+
+**計算量**
+
+- 償却 O(1)
+
+## run
+
+```cpp
+template <class AL, class AR, class EL, class ER, class OUT>
+void run(AL add_left, AR add_right, EL erase_left, ER erase_right, OUT out) const
+```
+
+区間の端に追加・削除するたび添字を通知し、区間完成時 out(id) を呼びます。
+
+**制約**
+
+- 全てのクエリを事前登録し、初期状態を空区間 [0,0) にする。
+
+**計算量**
+
+- コールバック O(1) として O(Q log(Q+1)+N√Q+Q)
+
+## 全体の計算量・メモリ
 
 Q クエリなら O(Q log Q + N√Q + Q) 回程度の端移動・ソート（O(1) のコールバックを仮定）、空間 O(Q)。
 
 ## 使用例
 
-インクルード: `#include "data_structure/mo.cpp"`。
-
-以下は `main` 内での使用例です（型・補助関数の事前定義が必要な場合はコメントを参照）。
-
 ```cpp
-mo_algorithm mo(3);
-mo.add_query(0, 2);
-int len = 0;
-auto add = [&](int i){ len++; };
-auto del = [&](int i){ len--; };
-mo.run(add, add, del, del, [&](int id){ cout << len << endl; }); // 2
+#include <bits/stdc++.h>
+using namespace std;
+#include "data_structure/mo.cpp"
+int main(){
+	mo_algorithm mo(3);
+	mo.add_query(0, 2);
+	int len = 0;
+	auto add = [&](int i){ len++; };
+	auto del = [&](int i){ len--; };
+	mo.run(add, add, del, del, [&](int id){ cout << len << endl; }); // 2
+}
 ```

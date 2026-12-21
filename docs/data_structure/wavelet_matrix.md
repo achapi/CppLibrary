@@ -3,33 +3,91 @@ title: "data_structure/wavelet_matrix.cpp"
 documentation_of: //data_structure/wavelet_matrix.cpp
 ---
 
-## 概要
-
 非負整数列について区間内の出現数・順位を求める Wavelet Matrix。
 
-## API
+`#include "data_structure/wavelet_matrix.cpp"`
 
-- `Wavelet_Matrix(H,A)` — H ビット整数列から構築。
-- `rank(L,R,x)` — x の個数。
-- `count_less(L,R,x)` — x 未満の個数。
-- `kth_smallest(L,R,k)` — 0-indexed の k 番目に小さい値。
-
-## 制約・注意点
+## 共通の制約・注意点
 
 1≤H≤31、A と x は 0≤値<2^H。0≤L<R≤N、0≤k<R-L。
 
-## 計算量
+## コンストラクタ
+
+```cpp
+Wavelet_Matrix(int H, vector<int> A)
+```
+
+H ビット整数列から構築。
+
+**制約**
+
+- 1≤H≤31、0≤A[i]<2^H。
+
+**計算量**
+
+- O(NH)
+
+## rank
+
+```cpp
+int rank(int L, int R, int x)
+```
+
+区間中の x の個数。
+
+**制約**
+
+- 0≤L<R≤N、0≤x<2^H
+
+**計算量**
+
+- O(H)
+
+## count_less
+
+```cpp
+int count_less(int L, int R, int x)
+```
+
+x より小さい値の個数。
+
+**制約**
+
+- 0≤L<R≤N、0≤x<2^H
+
+**計算量**
+
+- O(H)
+
+## kth_smallest
+
+```cpp
+int kth_smallest(int L, int R, int k)
+```
+
+k 番目に小さい値。k は0-indexed。
+
+**制約**
+
+- 0≤L<R≤N、0≤k<R-L
+
+**計算量**
+
+- O(H)
+
+## 全体の計算量・メモリ
 
 構築・空間 O(NH)、各取得 O(H)。
 
 ## 使用例
 
-インクルード: `#include "data_structure/wavelet_matrix.cpp"`。
-
-以下は `main` 内での使用例です（型・補助関数の事前定義が必要な場合はコメントを参照）。
-
 ```cpp
-Wavelet_Matrix wm(3, {3, 1, 3, 2});
-cout << wm.rank(0, 4, 3) << endl; // 2
-cout << wm.kth_smallest(0, 4, 1) << endl; // 2
+#include <bits/stdc++.h>
+using namespace std;
+#include "data_structure/wavelet_matrix.cpp"
+int main(){
+	Wavelet_Matrix wm(3, {3, 1, 3, 2});
+	cout << wm.rank(0, 4, 3) << endl; // 2
+	cout << wm.kth_smallest(0, 4, 1) << endl; // 2
+}
 ```

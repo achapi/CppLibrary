@@ -3,28 +3,33 @@ title: "math/primes.cpp"
 documentation_of: //math/primes.cpp
 ---
 
-## 概要
-
 線形篩によって n 以下の素数を列挙します。
 
-## API
+`#include "math/primes.cpp"`
 
-- `number_theory::primes(n)` — 昇順の vector<int>。
+## primes
 
-## 制約・注意点
+```cpp
+vector<int> number_theory::primes(int n);
+```
 
-n≥0、配列 n+1 を確保可能であること。
+昇順の vector<int>。
 
-## 計算量
+**制約**
 
-O(n)、空間 O(n)。
+- n≥0、配列 n+1 を確保可能であること。
+
+**計算量**
+
+- O(n)、空間 O(n)。
 
 ## 使用例
 
-インクルード: `#include "math/primes.cpp"`。
-
-以下は `main` 内での使用例です（型・補助関数の事前定義が必要な場合はコメントを参照）。
-
 ```cpp
-auto p = number_theory::primes(10); // {2,3,5,7}
+#include <bits/stdc++.h>
+using namespace std;
+#include "math/primes.cpp"
+int main(){
+	auto p = number_theory::primes(10); // {2,3,5,7}
+}
 ```

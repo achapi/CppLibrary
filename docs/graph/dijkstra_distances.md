@@ -3,29 +3,35 @@ title: "graph/dijkstra_distances.cpp"
 documentation_of: //graph/dijkstra_distances.cpp
 ---
 
-## 概要
-
 非負重みグラフの単一始点距離のみを求めます。
 
-## API
+`#include "graph/dijkstra_distances.cpp"`
 
-- `Dijkstra(G,s)` — vector<T> の距離配列。辺は (to,cost)。
+## Dijkstra
 
-## 制約・注意点
+```cpp
+template <class T>
+vector<T> Dijkstra(vector<vector<pair<int, T>>>& G, int s);
+```
 
-T は 1e18 と全計算が表現可能な型（long long 等）。辺重み非負、距離は INF 未満。
+vector<T> の距離配列。辺は (to,cost)。
 
-## 計算量
+**制約**
 
-O((N+M) log(N+M))、空間 O(N+M)。
+- T は 1e18 と全計算が表現可能な型（long long 等）。辺重み非負、距離は INF 未満。
+
+**計算量**
+
+- O((N+M) log(N+M))、空間 O(N+M)。
 
 ## 使用例
 
-インクルード: `#include "graph/dijkstra_distances.cpp"`。
-
-以下は `main` 内での使用例です（型・補助関数の事前定義が必要な場合はコメントを参照）。
-
 ```cpp
-vector<vector<pair<int,long long>>> g = { { {1,4}}, {}};
-auto d = Dijkstra(g, 0); // {0,4}
+#include <bits/stdc++.h>
+using namespace std;
+#include "graph/dijkstra_distances.cpp"
+int main(){
+	vector<vector<pair<int,long long>>> g = { { {1,4}}, {}};
+	auto d = Dijkstra(g, 0); // {0,4}
+}
 ```
