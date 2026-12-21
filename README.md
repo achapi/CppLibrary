@@ -48,7 +48,7 @@ oj-verify run
 
 ## 頻出ライブラリ
 
-他のファイルに依存する実装は、同じディレクトリのファイルを `#include` しています。提出時にコードを貼り付ける場合は、依存先も先に展開してください。
+[公開ドキュメント](https://achapi.github.io/CppLibrary/) の各ページには、リポジトリ内の依存ファイルをすべて展開したコードを掲載しています。「コードをコピー」でそのまま貼り付けて利用できます。ACL などの外部ライブラリは別途必要です。リポジトリ本体のソースは分割して管理しています。
 
 ACLにある `dsu`、Fenwick Tree、Segment Tree、Lazy Segment Tree、最大流、
 最小費用流、SCC、Two-SAT、modint、畳み込み、suffix arrayはACLを直接使います。

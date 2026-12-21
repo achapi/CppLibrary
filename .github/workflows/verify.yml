@@ -99,14 +99,16 @@ jobs:
       - name: Generate library documentation
         run: |
           oj-verify docs
+          python3 tools/generate-expanded-code.py .verify-helper/markdown
+          cp .verify-helper/docs/templates/document_body.html .verify-helper/markdown/_includes/document_body.html
           cd .verify-helper/markdown
           sed -i 's|/blob/master/|/blob/main/|g' _includes/document_header.html
           sed -i 's|{{ item.title }}|&{% if site.data.labels[item.path] %}（{{ site.data.labels[item.path] }}）{% endif %}|g' _includes/{toppage_body,document_body}.html
           sed -i 's|{{ page.title }}|&{% if site.data.labels[page.data.path] %}（{{ site.data.labels[page.data.path] }}）{% endif %}|' _includes/document_header.html
           test -s index.md
-          if grep -r 'bundledCode:.*Traceback' --include='*.cpp.md' .; then
-            exit 1
-          fi
+          test -s _data/expanded.json
+          test -s assets/js/expanded-copy.js
+          test -s bundled/math/polynomial_interpolation.cpp
 
       - uses: actions/configure-pages@v5
 
@@ -114,6 +116,13 @@ jobs:
         with:
           source: ./.verify-helper/markdown
           destination: ./_site
+
+      - name: Check published copyable code
+        run: |
+          cmp .verify-helper/markdown/bundled/math/polynomial_interpolation.cpp _site/bundled/math/polynomial_interpolation.cpp
+          grep -q 'id="expanded-copy"' _site/math/polynomial_interpolation.cpp.html
+          grep -q 'FormalPowerSeries' _site/math/polynomial_interpolation.cpp.html
+          test -s _site/assets/js/expanded-copy.js
 
       - uses: actions/upload-pages-artifact@v4
         with:
