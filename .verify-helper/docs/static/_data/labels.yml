@@ -55,6 +55,7 @@ math/fwht.cpp: 高速ウォルシュ・アダマール変換
 math/gcd_convolution.cpp: 最大公約数畳み込み
 math/is_prime.cpp: 素数判定
 math/is_prime_signed.cpp: 素数判定・符号付き整数版
+math/lagrange_interpolation.cpp: ラグランジュ補間・一点評価
 math/matrix.cpp: 行列
 math/modular_exponentiation.cpp: 累乗剰余
 math/mul_mod.cpp: 乗算剰余
