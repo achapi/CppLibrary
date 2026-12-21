@@ -14,6 +14,7 @@ using namespace std;
 #include "math/matrix.cpp"
 #include "math/floor_sum.cpp"
 #include "string/rolling_hash.cpp"
+#include "string/trie.cpp"
 #include "string/enumerate_palindromes.cpp"
 #include "tree/heavy_light_decomposition.cpp"
 #include "tree/tree_diameter.cpp"
@@ -55,6 +56,26 @@ int main(){
 	tree[2].push_back({1, 4});
 	auto [diameter, s, t, path] = tree_diameter(tree);
 	assert(diameter == 6 and path.size() == 3);
+
+	Trie trie;
+	trie.insert("abc");
+	trie.insert("abc");
+	trie.insert("ab");
+	trie.insert("");
+	assert(trie.size() == 4 and trie.count("abc") == 2);
+	assert(trie.prefix_count("ab") == 3 and trie.count("") == 1);
+	assert(trie.lcp("abd") == 2 and trie.count("a") == 0);
+	int v = trie.find("abc");
+	assert(trie.count(v) == 2 and trie.prefix_count(v) == 2);
+	assert(trie.erase("abc") and trie.count("abc") == 1);
+	assert(trie.erase("abc") and !trie.erase("abc"));
+	assert(trie.lcp("abc") == 2 and trie.find("abc") == -1);
+	assert(trie.erase("ab") and trie.erase("") and trie.size() == 0);
+	trie.insert("abc");
+	assert(trie.find("abc") == v and trie.count("abc") == 1);
+	Trie<10, '0'> digits;
+	digits.insert("123");
+	assert(digits.prefix_count("12") == 1 and digits.lcp("124") == 2);
 
 	RollingHash rh("abracadabra");
 	assert(rh.get(0, 4) == rh.get(7, 11));

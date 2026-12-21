@@ -82,6 +82,7 @@ string/rolling_hash_2d.cpp: 二次元ローリングハッシュ
 string/run_length_encoding.cpp: ランレングス圧縮
 string/suffix_array.cpp: 接尾辞配列
 string/suffix_automaton.cpp: 接尾辞オートマトン
+string/trie.cpp: トライ木・文字列の多重集合
 string/z_algorithm.cpp: Zアルゴリズム
 string/z_algorithm_string.cpp: Zアルゴリズム・文字列版
 template/submission_template.cpp: 提出用テンプレート
@@ -92,6 +93,7 @@ tree/tree_diameter.cpp: 木の直径
 utility/enumerate_polyominoes.cpp: ポリオミノ列挙
 utility/group_partitions.cpp: グループ分け
 utility/rock_paper_scissors.cpp: じゃんけん
+verify/agc047_b.test.cpp: First Second・トライ木
 verify/area_of_union_of_rectangles.test.cpp: 長方形の和集合の面積
 verify/binomial_coefficient_prime_mod.test.cpp: 素数を法とする二項係数
 verify/binomial_coefficient_prime_mod_combinatorics.test.cpp: 素数を法とする二項係数・組合せ版

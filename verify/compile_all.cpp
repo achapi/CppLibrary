@@ -30,6 +30,7 @@ using namespace std;
 #include "math/primes.cpp"
 #include "math/floor_sum.cpp"
 #include "string/rolling_hash.cpp"
+#include "string/trie.cpp"
 #include "string/z_algorithm.cpp"
 #include "string/prefix_function.cpp"
 #include "string/manacher_odd.cpp"
