@@ -1,6 +1,6 @@
 ライブラリ集
 
-[ライブラリ一覧・ソースコード・検証結果](https://achapi.github.io/CppLibrary/)
+[ライブラリ一覧・ソースコード・検証結果](https://achapi.github.io/CppLibrary/) | [使用方法・APIリファレンス（Markdown）](docs/)
 
 名前に「にるれ」が含まれる人は使用料払ってください
 
@@ -18,6 +18,10 @@
 - `tools/`: 開発・検証用ツール
 
 コードの追加・修正時は [`style.txt`](style.txt) の規約に従います。
+
+## 使い方
+
+通常のコードでは `#include <bits/stdc++.h>` と `using namespace std;` を先に記述し、ACL が必要なら `#include <atcoder/all>` を追加してから各 `.cpp` をインクルードしてください。`mint` や `INF` などを外で定義するライブラリについては個別の説明を参照してください。特記のない添字は 0-indexed、区間は半開区間 `[l, r)` です。ローカルコンパイルでは `-I ~/CppLibrary` などでインクルードパスを指定します。
 
 ## verification-helperで検証
 

@@ -1,4 +1,5 @@
-#define PROBLEM "https://atcoder.jp/contests/agc047/tasks/agc047_b"
+// https://atcoder.jp/contests/agc047/tasks/agc047_b
+// 使用例（AtCoder のシステムテストには認証が必要なため自動検証対象外）
 #include <bits/stdc++.h>
 using namespace std;
 #include "string/trie.cpp"

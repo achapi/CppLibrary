@@ -1,0 +1,30 @@
+---
+title: "math/is_prime.cpp"
+documentation_of: //math/is_prime.cpp
+---
+
+## 概要
+
+64ビット符号なし整数の deterministic Miller–Rabin 素数判定。
+
+## API
+
+- `number_theory::is_prime(uint64_t n)` — 素数かどうか。0,1は false。
+
+## 制約・注意点
+
+0≤n<2^64。C++20 (countr_zero)、__uint128_t 対応環境。
+
+## 計算量
+
+固定基底なので O(log n) 回の剰余乗算、空間 O(1)。
+
+## 使用例
+
+インクルード: `#include "math/is_prime.cpp"`。
+
+以下は `main` 内での使用例です（型・補助関数の事前定義が必要な場合はコメントを参照）。
+
+```cpp
+cout << number_theory::is_prime(998244353) << endl; // 1
+```

@@ -93,7 +93,7 @@ tree/tree_diameter.cpp: 木の直径
 utility/enumerate_polyominoes.cpp: ポリオミノ列挙
 utility/group_partitions.cpp: グループ分け
 utility/rock_paper_scissors.cpp: じゃんけん
-verify/agc047_b.test.cpp: First Second・トライ木
+verify/agc047_b.cpp: First Second・トライ木
 verify/area_of_union_of_rectangles.test.cpp: 長方形の和集合の面積
 verify/binomial_coefficient_prime_mod.test.cpp: 素数を法とする二項係数
 verify/binomial_coefficient_prime_mod_combinatorics.test.cpp: 素数を法とする二項係数・組合せ版
@@ -125,6 +125,7 @@ verify/range_reverse_range_sum.test.cpp: 区間反転・区間和
 verify/rectangle_sum.test.cpp: 長方形和
 verify/segment_add_get_min.test.cpp: 線分追加・最小値取得
 verify/set_xor_min.test.cpp: 集合の最小XOR
+verify/set_xor_min_trie.test.cpp: 集合の最小XOR・文字列トライ木版
 verify/set_xor_min_multiset.test.cpp: 集合の最小XOR・多重集合版
 verify/shift_of_sampling_points_of_polynomial.test.cpp: 多項式の評価点シフト
 verify/shortest_path.test.cpp: 最短経路
