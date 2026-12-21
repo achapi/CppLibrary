@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_STRING_ENUMERATE_PALINDROMES_CPP_INCLUDED
+#define CPPLIBRARY_STRING_ENUMERATE_PALINDROMES_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 #include "manacher_odd.cpp"
 inline vector<int> enumerate_palindromes(const string& s){
 	int n = s.size();
@@ -17,3 +18,4 @@ inline vector<int> enumerate_palindromes(const string& s){
 	}
 	return a;
 }
+#endif

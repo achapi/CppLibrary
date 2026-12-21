@@ -11,6 +11,6 @@ int main(){
 	while (q--){
 		uint64_t n;
 		cin >> n;
-		cout << (number_theory::is_prime(n) ? "Yes" : "No") << endl;
+		cout << (is_prime(n) ? "Yes" : "No") << endl;
 	}
 }

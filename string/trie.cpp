@@ -1,4 +1,5 @@
-#pragma once
+#ifndef CPPLIBRARY_STRING_TRIE_CPP_INCLUDED
+#define CPPLIBRARY_STRING_TRIE_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
 template<int M = 26, char BASE = 'a'>
 struct Trie {
@@ -83,3 +84,4 @@ struct Trie {
 		return t[0].sum;
 	}
 };
+#endif

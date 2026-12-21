@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_MATH_IS_PRIME_SIGNED_CPP_INCLUDED
+#define CPPLIBRARY_MATH_IS_PRIME_SIGNED_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 #include "modular_exponentiation.cpp"
 bool is_prime(long long N){
 	if (N <= 1){
@@ -36,3 +37,4 @@ bool is_prime(long long N){
 	}
 	return true;
 }
+#endif

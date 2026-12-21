@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_MATH_MULTIPLE_ZETA_CPP_INCLUDED
+#define CPPLIBRARY_MATH_MULTIPLE_ZETA_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 void multiple_zeta(vector<mint>& a){
 	int n = a.size() - 1;
 	for (int p = 2; p <= n; p++){
@@ -13,3 +14,4 @@ void multiple_zeta(vector<mint>& a){
 		}
 	}
 }
+#endif

@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_MATH_FAST_PRIME_FACTORIZATION_CPP_INCLUDED
+#define CPPLIBRARY_MATH_FAST_PRIME_FACTORIZATION_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 #include "pollard.cpp"
 vector<long long> prime_factorize(long long N){
 	if (N == 1){
@@ -15,3 +16,4 @@ vector<long long> prime_factorize(long long N){
 	sort(left.begin(), left.end());
 	return left;
 }
+#endif

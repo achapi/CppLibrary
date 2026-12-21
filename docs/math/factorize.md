@@ -10,7 +10,7 @@ Miller–Rabin と Pollard's rho により正整数を素因数分解します�
 ## factorize
 
 ```cpp
-vector<uint64_t> number_theory::factorize(uint64_t n);
+vector<uint64_t> factorize(uint64_t n);
 ```
 
 素因数を重複込みで昇順に返す。1 は空。
@@ -30,6 +30,6 @@ vector<uint64_t> number_theory::factorize(uint64_t n);
 using namespace std;
 #include "math/factorize.cpp"
 int main(){
-	auto f = number_theory::factorize(60); // {2,2,3,5}
+	auto f = factorize(60); // {2,2,3,5}
 }
 ```

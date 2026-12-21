@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_STRING_SUFFIX_ARRAY_CPP_INCLUDED
+#define CPPLIBRARY_STRING_SUFFIX_ARRAY_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 struct SuffixArray {
 	vector<int> SA;
 	string s;
@@ -96,3 +97,4 @@ struct SuffixArray {
 		}
 	}
 };
+#endif

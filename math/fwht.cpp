@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_MATH_FWHT_CPP_INCLUDED
+#define CPPLIBRARY_MATH_FWHT_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 void fwht(vector<mint>& a){
 	int n = a.size();
 	for (int len = 1; len < n; len *= 2){
@@ -13,3 +14,4 @@ void fwht(vector<mint>& a){
 		}
 	}
 }
+#endif

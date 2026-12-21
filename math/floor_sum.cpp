@@ -1,6 +1,6 @@
+#ifndef CPPLIBRARY_MATH_FLOOR_SUM_CPP_INCLUDED
+#define CPPLIBRARY_MATH_FLOOR_SUM_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
-namespace number_theory {
 inline long long floor_sum(long long n, long long m, long long a, long long b){
 	long long ans = 0;
 	if (a < 0){
@@ -30,4 +30,4 @@ inline long long floor_sum(long long n, long long m, long long a, long long b){
 	}
 	return ans;
 }
-} // namespace number_theory
+#endif

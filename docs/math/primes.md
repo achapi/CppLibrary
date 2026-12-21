@@ -10,7 +10,7 @@ documentation_of: //math/primes.cpp
 ## primes
 
 ```cpp
-vector<int> number_theory::primes(int n);
+vector<int> primes(int n);
 ```
 
 昇順の vector<int>。
@@ -30,6 +30,6 @@ vector<int> number_theory::primes(int n);
 using namespace std;
 #include "math/primes.cpp"
 int main(){
-	auto p = number_theory::primes(10); // {2,3,5,7}
+	auto p = primes(10); // {2,3,5,7}
 }
 ```

@@ -1,6 +1,6 @@
+#ifndef CPPLIBRARY_MATH_PRIMES_CPP_INCLUDED
+#define CPPLIBRARY_MATH_PRIMES_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
-namespace number_theory {
 inline vector<int> primes(int n){
 	vector<int> lp(n + 1), ps;
 	for (int i = 2; i <= n; ++i){
@@ -16,4 +16,4 @@ inline vector<int> primes(int n){
 	}
 	return ps;
 }
-} // namespace number_theory
+#endif

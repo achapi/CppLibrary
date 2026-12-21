@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_MATH_XOR_CONVOLUTION_CPP_INCLUDED
+#define CPPLIBRARY_MATH_XOR_CONVOLUTION_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 #include "fwht.cpp"
 vector<mint> xor_convolution(vector<mint> a, vector<mint> b){
 	int n = a.size();
@@ -15,3 +16,4 @@ vector<mint> xor_convolution(vector<mint> a, vector<mint> b){
 	}
 	return a;
 }
+#endif

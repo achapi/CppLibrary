@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_GRAPH_DIJKSTRA_CPP_INCLUDED
+#define CPPLIBRARY_GRAPH_DIJKSTRA_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 template <class T> using weighted_graph = vector<vector<pair<int, T>>>;
 
 template <class T> pair<vector<T>, vector<int>> dijkstra(const weighted_graph<T>& g, int s){
@@ -23,3 +24,4 @@ template <class T> pair<vector<T>, vector<int>> dijkstra(const weighted_graph<T>
 	}
 	return {d, par};
 }
+#endif

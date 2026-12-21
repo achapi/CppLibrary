@@ -90,7 +90,7 @@ int main(){
 	a[0][1] = 1;
 	a[1][0] = 1;
 	assert(a.pow(5)[0][1].val() == 5 and a.determinant().val() == 998244352);
-	assert(number_theory::floor_sum(4, 10, 6, 3) == 3);
+	assert(floor_sum(4, 10, 6, 3) == 3);
 
 	using P = point<long long>;
 	auto hull = convex_hull(std::vector<P>{{0, 0}, {1, 0}, {1, 1}, {0, 1}, {0, 0}});

@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_GRAPH_WARSHALL_FLOYD_CPP_INCLUDED
+#define CPPLIBRARY_GRAPH_WARSHALL_FLOYD_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 template <class T> vector<vector<T>> warshall_floyd(vector<vector<T>> d){
 	const T inf = numeric_limits<T>::max() / 2;
 	int n = d.size();
@@ -16,3 +17,4 @@ template <class T> vector<vector<T>> warshall_floyd(vector<vector<T>> d){
 	}
 	return d;
 }
+#endif

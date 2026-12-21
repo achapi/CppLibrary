@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_MATH_GCD_CONVOLUTION_CPP_INCLUDED
+#define CPPLIBRARY_MATH_GCD_CONVOLUTION_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 #include "multiple_zeta.cpp"
 #include "multiple_mobius.cpp"
 vector<mint> gcd_convolution(vector<mint> a, vector<mint> b){
@@ -12,3 +13,4 @@ vector<mint> gcd_convolution(vector<mint> a, vector<mint> b){
 	multiple_mobius(a);
 	return a;
 }
+#endif

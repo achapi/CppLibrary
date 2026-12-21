@@ -10,7 +10,7 @@ documentation_of: //math/floor_sum.cpp
 ## floor_sum
 
 ```cpp
-long long number_theory::floor_sum(long long n, long long m, long long a, long long b);
+long long floor_sum(long long n, long long m, long long a, long long b);
 ```
 
 long long の床関数和。
@@ -30,6 +30,6 @@ long long の床関数和。
 using namespace std;
 #include "math/floor_sum.cpp"
 int main(){
-	cout << number_theory::floor_sum(4,10,6,3) << endl; // 3
+	cout << floor_sum(4,10,6,3) << endl; // 3
 }
 ```

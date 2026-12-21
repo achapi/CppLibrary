@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_GEOMETRY_SEGMENTS_INTERSECT_CPP_INCLUDED
+#define CPPLIBRARY_GEOMETRY_SEGMENTS_INTERSECT_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 #include "cross.cpp"
 template <class T> bool segments_intersect(point<T> a, point<T> b, point<T> c, point<T> d){
 	auto sgn = [](T x){ return (x > 0) - (x < 0); };
@@ -9,3 +10,4 @@ template <class T> bool segments_intersect(point<T> a, point<T> b, point<T> c, p
 	}
 	return sgn(ab_c) * sgn(ab_d) <= 0 and sgn(cd_a) * sgn(cd_b) <= 0;
 }
+#endif

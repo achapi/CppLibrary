@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_GRAPH_RESTORE_PATH_CPP_INCLUDED
+#define CPPLIBRARY_GRAPH_RESTORE_PATH_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 inline vector<int> restore_path(int t, const vector<int>& par){
 	vector<int> p;
 	for (; t != -1; t = par[t]){
@@ -8,3 +9,4 @@ inline vector<int> restore_path(int t, const vector<int>& par){
 	reverse(p.begin(), p.end());
 	return p;
 }
+#endif

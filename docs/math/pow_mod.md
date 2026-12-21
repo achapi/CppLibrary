@@ -10,7 +10,7 @@ documentation_of: //math/pow_mod.cpp
 ## pow_mod
 
 ```cpp
-uint64_t number_theory::pow_mod(uint64_t a, uint64_t n, uint64_t m);
+uint64_t pow_mod(uint64_t a, uint64_t n, uint64_t m);
 ```
 
 a^n mod m。
@@ -30,6 +30,6 @@ a^n mod m。
 using namespace std;
 #include "math/pow_mod.cpp"
 int main(){
-	cout << number_theory::pow_mod(2,10,1000) << endl; // 24
+	cout << pow_mod(2,10,1000) << endl; // 24
 }
 ```

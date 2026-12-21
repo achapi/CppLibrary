@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_STRING_LCP_ARRAY_CPP_INCLUDED
+#define CPPLIBRARY_STRING_LCP_ARRAY_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 #include "suffix_array.cpp"
 struct LongestCommonPrefixArray {
 	vector<int> LCP, rank;
@@ -37,3 +38,4 @@ struct LongestCommonPrefixArray {
 		return (LCP.size());
 	}
 };
+#endif

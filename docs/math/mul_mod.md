@@ -10,7 +10,7 @@ documentation_of: //math/mul_mod.cpp
 ## mul_mod
 
 ```cpp
-uint64_t number_theory::mul_mod(uint64_t a, uint64_t b, uint64_t m);
+uint64_t mul_mod(uint64_t a, uint64_t b, uint64_t m);
 ```
 
 (a*b) mod m。
@@ -30,6 +30,6 @@ uint64_t number_theory::mul_mod(uint64_t a, uint64_t b, uint64_t m);
 using namespace std;
 #include "math/mul_mod.cpp"
 int main(){
-	cout << number_theory::mul_mod(10,20,7) << endl; // 4
+	cout << mul_mod(10,20,7) << endl; // 4
 }
 ```

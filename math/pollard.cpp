@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_MATH_POLLARD_CPP_INCLUDED
+#define CPPLIBRARY_MATH_POLLARD_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 #include "is_prime_signed.cpp"
 long long pollard(long long N){
 	if (N % 2 == 0){
@@ -26,3 +27,4 @@ long long pollard(long long N){
 		}
 	}
 }
+#endif

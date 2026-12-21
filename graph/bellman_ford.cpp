@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_GRAPH_BELLMAN_FORD_CPP_INCLUDED
+#define CPPLIBRARY_GRAPH_BELLMAN_FORD_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 template <class T>
 pair<vector<T>, bool> bellman_ford(int n, const vector<tuple<int, int, T>>& es, int s){
 	const T inf = numeric_limits<T>::max() / 2;
@@ -18,3 +19,4 @@ pair<vector<T>, bool> bellman_ford(int n, const vector<tuple<int, int, T>>& es, 
 	}
 	return {d, true};
 }
+#endif

@@ -11,7 +11,7 @@ int main(){
 	while (q--){
 		uint64_t n;
 		cin >> n;
-		auto f = number_theory::factorize(n);
+		auto f = factorize(n);
 		cout << f.size();
 		for (auto p : f){
 			cout << ' ' << p;

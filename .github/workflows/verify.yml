@@ -98,9 +98,6 @@ jobs:
 
       - name: Generate library documentation
         run: |
-          # In 5.6.0 the bundler treats a comment before #pragma once as code.
-          bundler=$(python -c 'import onlinejudge_verify.languages.cplusplus_bundle as b; print(b.__file__)')
-          sed -i 's/if uncommented_line:$/if uncommented_line.strip():/' "$bundler"
           oj-verify docs
           cd .verify-helper/markdown
           sed -i 's|/blob/master/|/blob/main/|g' _includes/document_header.html

@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_STRING_MANACHER_ODD_CPP_INCLUDED
+#define CPPLIBRARY_STRING_MANACHER_ODD_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 template <class Seq> vector<int> manacher_odd(const Seq& s){
 	int n = s.size();
 	vector<int> d(n);
@@ -15,3 +16,4 @@ template <class Seq> vector<int> manacher_odd(const Seq& s){
 	}
 	return d;
 }
+#endif

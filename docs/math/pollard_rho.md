@@ -10,7 +10,7 @@ Pollard の rho 法のランダム化版。合成数の非自明な約数を探�
 ## pollard_rho
 
 ```cpp
-uint64_t number_theory::pollard_rho(uint64_t n);
+uint64_t pollard_rho(uint64_t n);
 ```
 
 1<d<n の約数。
@@ -30,6 +30,6 @@ uint64_t number_theory::pollard_rho(uint64_t n);
 using namespace std;
 #include "math/pollard_rho.cpp"
 int main(){
-	cout << number_theory::pollard_rho(35) << endl; // 5 または7
+	cout << pollard_rho(35) << endl; // 5 または7
 }
 ```

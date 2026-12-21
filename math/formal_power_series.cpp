@@ -1,4 +1,5 @@
-#pragma once
+#ifndef CPPLIBRARY_MATH_FORMAL_POWER_SERIES_CPP_INCLUDED
+#define CPPLIBRARY_MATH_FORMAL_POWER_SERIES_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
 template <typename T> struct FormalPowerSeries : vector<T> {
 	using vector<T>::vector;
@@ -284,3 +285,4 @@ template <typename T> struct FormalPowerSeries : vector<T> {
 		return r;
 	}
 };
+#endif

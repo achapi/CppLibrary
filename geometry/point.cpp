@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_GEOMETRY_POINT_CPP_INCLUDED
+#define CPPLIBRARY_GEOMETRY_POINT_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 template <class T> struct point {
 	T x{}, y{};
 	point operator+(point p) const {
@@ -13,3 +14,4 @@ template <class T> struct point {
 	}
 	auto operator<=>(const point&) const = default;
 };
+#endif

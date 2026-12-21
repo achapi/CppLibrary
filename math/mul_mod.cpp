@@ -1,9 +1,7 @@
+#ifndef CPPLIBRARY_MATH_MUL_MOD_CPP_INCLUDED
+#define CPPLIBRARY_MATH_MUL_MOD_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
-namespace number_theory {
-using u64 = uint64_t;
-using u128 = __uint128_t;
-inline u64 mul_mod(u64 a, u64 b, u64 m){
-	return u128(a) * b % m;
+inline uint64_t mul_mod(uint64_t a, uint64_t b, uint64_t m){
+	return __uint128_t(a) * b % m;
 }
-} // namespace number_theory
+#endif

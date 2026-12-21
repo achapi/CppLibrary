@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_STRING_PREFIX_FUNCTION_CPP_INCLUDED
+#define CPPLIBRARY_STRING_PREFIX_FUNCTION_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 template <class Seq> vector<int> prefix_function(const Seq& s){
 	vector<int> p(s.size());
 	for (int i = 1; i < (int)s.size(); ++i){
@@ -14,3 +15,4 @@ template <class Seq> vector<int> prefix_function(const Seq& s){
 	}
 	return p;
 }
+#endif

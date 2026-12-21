@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_STRING_Z_ALGORITHM_CPP_INCLUDED
+#define CPPLIBRARY_STRING_Z_ALGORITHM_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 template <class Seq> vector<int> z_algorithm(const Seq& s){
 	int n = s.size();
 	vector<int> z(n);
@@ -25,3 +26,4 @@ template <class Seq> vector<int> z_algorithm(const Seq& s){
 	}
 	return z;
 }
+#endif

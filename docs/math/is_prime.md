@@ -10,14 +10,14 @@ documentation_of: //math/is_prime.cpp
 ## is_prime
 
 ```cpp
-bool number_theory::is_prime(uint64_t n);
+bool is_prime(uint64_t n);
 ```
 
 素数かどうか。0,1は false。
 
 **制約**
 
-- 0≤n<2^64。C++20 (countr_zero)、__uint128_t 対応環境。
+- 0≤n<2^64。符号付き版と同時にインクルードする場合は、引数を `uint64_t` または `long long` に明示して呼び出す。C++20 (countr_zero)、__uint128_t 対応環境。
 
 **計算量**
 
@@ -30,6 +30,6 @@ bool number_theory::is_prime(uint64_t n);
 using namespace std;
 #include "math/is_prime.cpp"
 int main(){
-	cout << number_theory::is_prime(998244353) << endl; // 1
+	cout << is_prime(uint64_t(998244353)) << endl; // 1
 }
 ```

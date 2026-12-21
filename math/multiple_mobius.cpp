@@ -1,5 +1,6 @@
+#ifndef CPPLIBRARY_MATH_MULTIPLE_MOBIUS_CPP_INCLUDED
+#define CPPLIBRARY_MATH_MULTIPLE_MOBIUS_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#pragma once
 void multiple_mobius(vector<mint>& a){
 	int n = a.size() - 1;
 	for (int i = n; i >= 1; i--){
@@ -8,3 +9,4 @@ void multiple_mobius(vector<mint>& a){
 		}
 	}
 }
+#endif
