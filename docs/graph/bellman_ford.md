@@ -26,6 +26,6 @@ O(NM)、空間 O(N)（入力除く）。
 以下は `main` 内での使用例です（型・補助関数の事前定義が必要な場合はコメントを参照）。
 
 ```cpp
-vector<tuple<int,int,long long>> es = {{0,1,-2}};
+vector<tuple<int,int,long long>> es = { {0,1,-2}};
 auto [d, neg] = bellman_ford(2, es, 0); // d[1]=-2, neg=false
 ```

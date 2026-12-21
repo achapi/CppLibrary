@@ -26,5 +26,5 @@ O(N log N)、空間 O(N)。
 以下は `main` 内での使用例です（型・補助関数の事前定義が必要な場合はコメントを参照）。
 
 ```cpp
-auto h = convex_hull(vector<point<long long>>{{0,0},{1,0},{0,1},{0,0}}); // 3 点
+auto h = convex_hull(vector<point<long long>>{ {0,0},{1,0},{0,1},{0,0}}); // 3 点
 ```

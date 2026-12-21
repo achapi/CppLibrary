@@ -29,7 +29,7 @@ ACL の構築 O(N)、区間作用・和 O(log N)、空間 O(N)。
 以下は `main` 内での使用例です（型・補助関数の事前定義が必要な場合はコメントを参照）。
 
 ```cpp
-vector<S> a = {{1, 1}, {2, 1}};
+vector<S> a = { {1, 1}, {2, 1}};
 atcoder::lazy_segtree<S, op, e, F, mapping, composition, id> tr(a);
 tr.apply(0, 2, {2, 1});
 cout << tr.prod(0, 2).a << endl; // 8

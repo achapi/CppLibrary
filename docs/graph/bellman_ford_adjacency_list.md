@@ -27,7 +27,7 @@ O(NM)、空間 O(N+M)。
 
 ```cpp
 // include 前: struct Edge { int to; long long cost; }; using Graph = vector<vector<Edge>>;
-Graph g = {{{1,-2}}, {}};
+Graph g = { { {1,-2}}, {}};
 vector<long long> d;
 bool neg = Bellman_ford(g, d, 0); // false
 ```

@@ -26,6 +26,6 @@ O(N)、空間 O(N)。
 以下は `main` 内での使用例です（型・補助関数の事前定義が必要な場合はコメントを参照）。
 
 ```cpp
-vector<vector<pair<int,long long>>> g = {{{1,5}},{{0,5}}};
+vector<vector<pair<int,long long>>> g = { { {1,5}},{ {0,5}}};
 auto [d,s,t,p] = tree_diameter(g); // d=5
 ```

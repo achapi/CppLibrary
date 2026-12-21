@@ -29,6 +29,6 @@ documentation_of: //tree/lowest_common_ancestor.cpp
 以下は `main` 内での使用例です（型・補助関数の事前定義が必要な場合はコメントを参照）。
 
 ```cpp
-lowest_common_ancestor lca({{1},{0,2},{1}});
+lowest_common_ancestor lca({ {1},{0,2},{1}});
 cout << lca.distance(0, 2) << endl; // 2
 ```

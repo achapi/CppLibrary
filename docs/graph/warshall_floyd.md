@@ -27,5 +27,5 @@ O(N³)、空間 O(N²)。
 
 ```cpp
 const long long INF = numeric_limits<long long>::max()/2;
-auto d = warshall_floyd(vector<vector<long long>>{{0,1,INF},{INF,0,2},{INF,INF,0}}); // d[0][2]=3
+auto d = warshall_floyd(vector<vector<long long>>{ {0,1,INF},{INF,0,2},{INF,INF,0}}); // d[0][2]=3
 ```

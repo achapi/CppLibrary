@@ -29,7 +29,7 @@ a は非空矩形。query は 1≤p1.row≤p2.row≤H、列も同様。add は�
 以下は `main` 内での使用例です（型・補助関数の事前定義が必要な場合はコメントを参照）。
 
 ```cpp
-cumulative_sum_2d<int> s({{1, 2}, {3, 4}});
+cumulative_sum_2d<int> s({ {1, 2}, {3, 4}});
 s.build();
 cout << s.query({1, 1}, {2, 2}) << endl; // 10
 ```

@@ -26,6 +26,6 @@ O((N+M) log(N+M))、空間 O(N+M)。
 以下は `main` 内での使用例です（型・補助関数の事前定義が必要な場合はコメントを参照）。
 
 ```cpp
-vector<vector<pair<int,long long>>> g = {{{1,4}}, {}};
+vector<vector<pair<int,long long>>> g = { { {1,4}}, {}};
 auto d = Dijkstra(g, 0); // {0,4}
 ```

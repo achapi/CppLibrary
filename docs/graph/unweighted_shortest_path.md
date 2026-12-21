@@ -26,6 +26,6 @@ O(N+M)、空間 O(N)。
 以下は `main` 内での使用例です（型・補助関数の事前定義が必要な場合はコメントを参照）。
 
 ```cpp
-vector<vector<int>> g = {{1},{2},{}};
+vector<vector<int>> g = { {1},{2},{}};
 auto p = shortestPath(g, 0, 2); // {0,1,2}
 ```

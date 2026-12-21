@@ -27,6 +27,6 @@ O(N³)、追加空間 O(1)。
 
 ```cpp
 const long long INF = 1LL << 60;
-vector<vector<long long>> g = {{0,1,INF},{INF,0,2},{INF,INF,0}};
+vector<vector<long long>> g = { {0,1,INF},{INF,0,2},{INF,INF,0}};
 warshall_floyd(g); // g[0][2]=3
 ```

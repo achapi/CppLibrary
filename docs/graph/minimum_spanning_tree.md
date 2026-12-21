@@ -26,6 +26,6 @@ O(M log M+N)、空間 O(N+M)。
 以下は `main` 内での使用例です（型・補助関数の事前定義が必要な場合はコメントを参照）。
 
 ```cpp
-vector<tuple<long long,int,int>> es = {{2,0,1},{3,1,2},{5,0,2}};
+vector<tuple<long long,int,int>> es = { {2,0,1},{3,1,2},{5,0,2}};
 auto [cost, ids] = kruskal(3, es); // cost=5
 ```

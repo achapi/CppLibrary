@@ -30,7 +30,7 @@ documentation_of: //tree/heavy_light_decomposition.cpp
 以下は `main` 内での使用例です（型・補助関数の事前定義が必要な場合はコメントを参照）。
 
 ```cpp
-heavy_light_decomposition hld({{1},{0,2},{1}});
+heavy_light_decomposition hld({ {1},{0,2},{1}});
 int cnt = 0;
 hld.path_query(0, 2, [&](int l,int r){ cnt += r-l; }); // 3
 ```

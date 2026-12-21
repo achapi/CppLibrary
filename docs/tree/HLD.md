@@ -32,7 +32,7 @@ documentation_of: //tree/HLD.cpp
 以下は `main` 内での使用例です（型・補助関数の事前定義が必要な場合はコメントを参照）。
 
 ```cpp
-vector<vector<int>> g = {{1},{0,2},{1}};
+vector<vector<int>> g = { {1},{0,2},{1}};
 HLD hld(g); hld.build();
 cout << hld.jump(0, 2, 1) << endl; // 1
 ```
