@@ -33,7 +33,7 @@ dual_segtree<F, composition, id> tr(int N)
 void apply(int l, int r, F f)
 ```
 
-区間に新しい作用 f を合成します。
+半開区間 [l, r) に新しい作用 f を合成します。l = r のときは何もしません。
 
 **制約**
 
@@ -63,7 +63,7 @@ p に適用された累積作用を返します。
 
 構築 O(N)、各操作 O(log N)（合成 O(1) 前提）、空間 O(N)。
 
-## 使用例
+## 使用例（区間加算）
 
 ```cpp
 #include <bits/stdc++.h>
@@ -75,5 +75,31 @@ int main(){
 	dual_segtree<long long, comp, id> tr(5);
 	tr.apply(1, 4, 3);
 	cout << tr.get(2) << endl; // 3
+}
+```
+
+## 使用例（区間代入・C++20）
+
+キャプチャなしのラムダ式を直接渡せます。ここでは -1 を未更新の印として予約し、0 以上の整数を代入します。
+
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+#include "data_structure/dual_segment_tree.cpp"
+int main(){
+	dual_segtree<
+		int,
+		[](int f, int g) -> int {
+			return f == -1 ? g : f;
+		},
+		[]() -> int {
+			return -1;
+		}
+	> seg(5);
+	seg.apply(1, 5, 10);
+	seg.apply(2, 4, 20);
+	cout << seg.get(0) << endl; // -1
+	cout << seg.get(3) << endl; // 20
+	cout << seg.get(4) << endl; // 10
 }
 ```

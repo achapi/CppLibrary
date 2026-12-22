@@ -1,5 +1,6 @@
 // https://github.com/achapi/CppLibrary
-template <class F, F (*composition)(F, F), F (*id)()> struct dual_segtree {
+template <class F, auto composition, auto id>
+struct dual_segtree {
 	int size, log;
 	vector<F> lazy;
 	explicit dual_segtree(int N) : size(1), log(0){
@@ -18,6 +19,9 @@ template <class F, F (*composition)(F, F), F (*id)()> struct dual_segtree {
 		lazy[k] = id();
 	}
 	void apply(int l, int r, F f){
+		if (l == r){
+			return;
+		}
 		l += size;
 		r += size;
 		for (int i = log; i; i--){
