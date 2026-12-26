@@ -85,11 +85,11 @@ s[si..] が t[ti..] より辞書順で小さいか。
 
 **制約**
 
-- $0 \le \mathrm{si} \le N$、$0\le\mathrm{ti}\le |t|$。
+- $0 \le \mathrm{si} \le N$、$0\le\mathrm{ti}\le \lvert t\rvert$。
 
 **計算量**
 
-- $O(\min(N-\mathrm{si},|t|-\mathrm{ti})+1)$
+- $O(\min(N-\mathrm{si},\lvert t\rvert-\mathrm{ti})+1)$
 
 ## lower_bound
 
@@ -105,7 +105,7 @@ t 以上の最初の接尾辞のSA上の位置、存在しなければN。
 
 **計算量**
 
-- $O((|t|+1) \log(N+1))$
+- $O((\lvert t\rvert+1) \log(N+1))$
 
 ## lower_upper_bound
 
@@ -121,7 +121,7 @@ t を接頭辞に持つ接尾辞の半開区間。
 
 **計算量**
 
-- $O(|t| \log(N+1))$
+- $O(\lvert t\rvert \log(N+1))$
 
 ## output
 
@@ -141,7 +141,7 @@ void output()
 
 ## 全体の計算量・メモリ
 
-構築 $O(N \log N)$、空間 $O(N)$、検索 $O(|t| \log N)$、添字取得 $O(1)$、output $O(N^2)$。
+構築 $O(N \log N)$、空間 $O(N)$、検索 $O(\lvert t\rvert \log N)$、添字取得 $O(1)$、output $O(N^2)$。
 
 ## 使用例
 

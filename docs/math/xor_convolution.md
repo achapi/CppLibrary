@@ -23,7 +23,7 @@ vector<mint> xor_convolution(vector<mint> a, vector<mint> b);
 
 **制約**
 
-- $|a|=|b|=N$
+- $\lvert a\rvert=\lvert b\rvert=N$
 - $N$ は $2$ のべき乗
 - $N$ は `mint` の法で可逆
 

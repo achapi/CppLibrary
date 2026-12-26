@@ -24,7 +24,7 @@ $1 \le k \le N$ に対する $c_k$ を長さ $N+1$ の `vector<mint>` で返し�
 **制約**
 
 - $N \ge 1$
-- $|a|=|b|=N+1$
+- $\lvert a\rvert=\lvert b\rvert=N+1$
 - 通常は $a_0=b_0=0$ とします。
 - `mint` をあらかじめ定義してください。
 

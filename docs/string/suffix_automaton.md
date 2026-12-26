@@ -57,7 +57,7 @@ p が登録文字列の部分文字列なら true。空文字列も true。
 
 **計算量**
 
-- $O(|p| \log(\sigma +1)+1)$
+- $O(\lvert p\rvert \log(\sigma +1)+1)$
 
 ## 状態
 
@@ -78,7 +78,7 @@ int last;
 
 ## 全体の計算量・メモリ
 
-文字種数 σ として構築 $O(N \log \sigma )$ 程度、検索 $O(|p| \log \sigma )$、空間 $O(N)$（遷移含む）。
+文字種数 σ として構築 $O(N \log \sigma )$ 程度、検索 $O(\lvert p\rvert \log \sigma )$、空間 $O(N)$（遷移含む）。
 
 ## 使用例
 
