@@ -19,7 +19,7 @@ data_structure/wavelet_matrix.cpp: Wavelet Matrix
 data_structure/weighted_union_find.cpp: 重み付き Union-Find
 geometry/ccw.cpp: 3点の回転方向
 geometry/convex_hull.cpp: 凸包
-geometry/convex_hull_pairs.cpp: 凸包・座標ペア版
+geometry/convex_hull_pairs.cpp: 凸包（pair版）
 geometry/cross.cpp: 外積
 geometry/dot.cpp: 内積
 geometry/euclidean_distance.cpp: ユークリッド距離

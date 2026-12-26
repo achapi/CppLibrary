@@ -20,7 +20,7 @@
   "data_structure/weighted_union_find.cpp": "Weighted Union Find",
   "geometry/ccw.cpp": "CCW",
   "geometry/convex_hull.cpp": "Convex Hull",
-  "geometry/convex_hull_pairs.cpp": "Convex Hull Pairs",
+  "geometry/convex_hull_pairs.cpp": "凸包（pair版）",
   "geometry/cross.cpp": "Cross",
   "geometry/dot.cpp": "Dot",
   "geometry/euclidean_distance.cpp": "Euclidean Distance",

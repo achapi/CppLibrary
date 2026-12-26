@@ -33,7 +33,7 @@
 
 - [3点の回転方向](geometry/ccw.md) — `geometry/ccw.cpp`
 - [凸包](geometry/convex_hull.md) — `geometry/convex_hull.cpp`
-- [凸包・座標ペア版](geometry/convex_hull_pairs.md) — `geometry/convex_hull_pairs.cpp`
+- [凸包（pair版）](geometry/convex_hull_pairs.md) — `geometry/convex_hull_pairs.cpp`
 - [外積](geometry/cross.md) — `geometry/cross.cpp`
 - [内積](geometry/dot.md) — `geometry/dot.cpp`
 - [ユークリッド距離](geometry/euclidean_distance.md) — `geometry/euclidean_distance.cpp`
