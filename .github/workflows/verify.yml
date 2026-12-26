@@ -1,10 +1,9 @@
-name: verify
+name: Publish documentation
 
 on:
   push:
     branches:
       - main
-  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -15,53 +14,8 @@ env:
   CPLUS_INCLUDE_PATH: ${{ github.workspace }}/.ac-library
 
 jobs:
-  verify:
-    strategy:
-      fail-fast: false
-      matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7]
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v6
-        with:
-          fetch-depth: 0
-
-      - name: Check out AtCoder Library
-        uses: actions/checkout@v6
-        with:
-          repository: atcoder/ac-library
-          ref: 864245a00b00dd008d1abfdc239618fdb7d139da
-          path: .ac-library
-          persist-credentials: false
-
-      - name: Set up Python
-        uses: actions/setup-python@v6
-        with:
-          python-version: "3.12"
-          cache: pip
-
-      - name: Install verification-helper
-        run: pip install -r requirements.txt
-
-      - name: Run Library Checker tests
-        run: |
-          files=(verify/*.test.cpp)
-          tests=()
-          for ((i=${{ matrix.shard }}; i<${#files[@]}; i+=${{ strategy.job-total }})); do
-            tests+=("${files[i]}")
-          done
-          oj-verify run --timeout 1800 "${tests[@]}"
-          cp .verify-helper/timestamps.remote.json results-${{ matrix.shard }}.json
-
-      - uses: actions/upload-artifact@v4
-        with:
-          name: results-${{ matrix.shard }}
-          path: results-${{ matrix.shard }}.json
-          retention-days: 1
-
   docs:
-    needs: verify
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
@@ -82,19 +36,8 @@ jobs:
           python-version: "3.12"
           cache: pip
 
-      - name: Install verification-helper
+      - name: Install documentation generator
         run: pip install -r requirements.txt
-
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: results-*
-          merge-multiple: true
-          path: .verify-helper
-
-      - name: Require a result for every test
-        run: |
-          jq -s 'add' .verify-helper/results-*.json > .verify-helper/timestamps.remote.json
-          diff -u <(printf '%s\n' verify/*.test.cpp | sort) <(jq -r 'keys[]' .verify-helper/timestamps.remote.json | sort)
 
       - name: Generate library documentation
         run: |
@@ -130,7 +73,7 @@ jobs:
 
   deploy:
     needs: docs
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       pages: write

@@ -1,6 +1,6 @@
 # APIリファレンス
 
-[検証状況・ソースコード付きのWeb版](https://achapi.github.io/CppLibrary/)
+[ソースコード付きのWeb版](https://achapi.github.io/CppLibrary/)
 
 コンストラクタ・関数単位の宣言、仕様、制約、計算量、使用例を掲載しています。
 

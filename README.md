@@ -1,6 +1,6 @@
 ライブラリ集
 
-[ライブラリ一覧・ソースコード・検証結果](https://achapi.github.io/CppLibrary/) | [使用方法・APIリファレンス（Markdown）](docs/)
+[ライブラリ一覧・ソースコード](https://achapi.github.io/CppLibrary/) | [使用方法・APIリファレンス（Markdown）](docs/)
 
 名前に「にるれ」が含まれる人は使用料払ってください
 
@@ -21,13 +21,13 @@
 
 ## APIリファレンス
 
-[各ライブラリのドキュメント](docs/) には、コンストラクタ・関数ごとに宣言、機能、制約、計算量を記載しています。使用例は原則として C++20 でそのままコンパイルできる形式です。サイトでは検証結果や展開済みソースも同じページから確認できます。
+[各ライブラリのドキュメント](docs/) には、コンストラクタ・関数ごとに宣言、機能、制約、計算量を記載しています。使用例は原則として C++20 でそのままコンパイルできる形式です。サイトでは展開済みソースも同じページから確認できます。
 
 ## 使い方
 
 通常のコードでは `#include <bits/stdc++.h>` と `using namespace std;` を先に記述し、ACL が必要なら `#include <atcoder/all>` を追加してから各 `.cpp` をインクルードしてください。`mint` や `INF` などを外で定義するライブラリについては個別の説明を参照してください。特記のない添字は 0-indexed、区間は半開区間 `[l, r)` です。ローカルコンパイルでは `-I ~/CppLibrary` などでインクルードパスを指定します。
 
-## verification-helperで検証
+## ローカルでの検証
 
 検証には
 [`online-judge-tools/verification-helper`](https://github.com/online-judge-tools/verification-helper)
@@ -39,12 +39,12 @@ python3 -m venv .venv
 pip install -r requirements.txt
 git clone --depth 1 https://github.com/atcoder/ac-library.git .ac-library
 export CPLUS_INCLUDE_PATH="$PWD/.ac-library${CPLUS_INCLUDE_PATH:+:$CPLUS_INCLUDE_PATH}"
-oj-verify run
+oj-verify run verify/*.test.cpp
 ```
 
 個別に検証する場合は `oj-verify run verify/segment_add_get_min.test.cpp` のようにファイルを指定します。
 
-`main` への push と pull request では、GitHub Actions が検証を並列実行します。`main` の全テストが通ると、[ライブラリ一覧](https://achapi.github.io/CppLibrary/)に結果が反映されます。
+`main` への push で GitHub Actions がサイトを生成・公開します。ライブラリのテストはローカルで実行できます。
 
 ## 頻出ライブラリ
 

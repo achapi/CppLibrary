@@ -9,11 +9,10 @@ layout: page
 </article>
 {% include document_body.html %}
 <footer class="uk-margin-large-top">
-  <p>{{ page.data._verificationStatusIcon }} <a href="{{ site.github.repository_url }}/blob/main/{{ path }}">{{ path | escape }}</a>
+  <p><a href="{{ site.github.repository_url }}/blob/main/{{ path }}">{{ path | escape }}</a>
     {% if page.data.timestamp %} · 最終更新 {{ page.data.timestamp }}{% endif %}
   </p>
   {% if page.data.attributes.PROBLEM %}<p><a href="{{ page.data.attributes.PROBLEM | escape }}">検証問題</a></p>{% endif %}
-  {% if page.data._isVerificationFailed %}<p><a href="{{ site.github.repository_url }}/actions">検証ログ</a></p>{% endif %}
   {% for link in page.data.attributes.links %}
     {% if link != page.data.attributes.PROBLEM and link != site.github.repository_url %}
       <p><a href="{{ link | escape }}">{{ link | escape }}</a></p>
