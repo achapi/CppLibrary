@@ -74,6 +74,8 @@ int main(){
 
 ### 全点からの復元（ABC137 F）
 
+[ABC137 F](https://atcoder.jp/contests/abc137/tasks/abc137_f) は AtCoder で AC 確認済みです。[確認用コード](https://github.com/achapi/CppLibrary/blob/main/verify/atcoder/abc137_f.test.cpp) は CI での再検証対象外です。
+
 ```cpp
 #include <bits/stdc++.h>
 #include <atcoder/all>
