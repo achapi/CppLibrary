@@ -14,4 +14,13 @@ template <class T> struct point {
 	}
 	auto operator<=>(const point&) const = default;
 };
+template <class T> T dot(point<T> a, point<T> b){
+	return a.x * b.x + a.y * b.y;
+}
+template <class T> T cross(point<T> a, point<T> b){
+	return a.x * b.y - a.y * b.x;
+}
+template <class T> T cross(point<T> a, point<T> b, point<T> c){
+	return cross(b - a, c - a);
+}
 #endif

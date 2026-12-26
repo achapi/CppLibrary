@@ -1,6 +1,5 @@
 algorithm/inversion_count.cpp: 転倒数
 algorithm/longest_increasing_subsequence.cpp: 最長増加部分列
-data_structure/BinaryTrie.cpp: Binary Trie（多重集合）
 data_structure/ImplicitTreap.cpp: Implicit Treap
 data_structure/LiChaoTree.cpp: Li Chao Tree（座標圧縮版）
 data_structure/LiChaoTree_online.cpp: Li Chao Tree（オンライン版）
@@ -8,7 +7,6 @@ data_structure/SegmentTreeBeats.cpp: Segment Tree Beats
 data_structure/binary_trie.cpp: Binary Trie
 data_structure/coordinate_compression_2d.cpp: 二次元座標圧縮
 data_structure/dual_segment_tree.cpp: Dual Segment Tree
-data_structure/experimental_dual_segment_tree.cpp: Dual Segment Tree（実験版）
 data_structure/mo.cpp: Mo's Algorithm
 data_structure/point_add_rectangle_sum.cpp: 点加算・長方形和
 data_structure/prefix_sum_2d.cpp: 二次元累積和
@@ -20,34 +18,28 @@ data_structure/weighted_union_find.cpp: 重み付き Union-Find
 geometry/ccw.cpp: 3点の回転方向
 geometry/convex_hull.cpp: 凸包
 geometry/convex_hull_pairs.cpp: 凸包（pair版）
-geometry/cross.cpp: 外積
-geometry/dot.cpp: 内積
 geometry/euclidean_distance.cpp: ユークリッド距離
 geometry/line_intersection.cpp: 直線の交点
-geometry/point.cpp: 二次元の点
+geometry/point.cpp: 二次元の点・内積・外積
 geometry/polar_angle_sort.cpp: 偏角ソート
 geometry/rectangle_union_area.cpp: 長方形の和集合の面積
 geometry/rotate_point.cpp: 座標回転
 geometry/segments_intersect.cpp: 線分交差判定
-geometry/segments_intersect_int.cpp: 線分交差判定・整数座標版
 graph/bellman_ford.cpp: ベルマンフォード法
 graph/bellman_ford_adjacency_list.cpp: ベルマンフォード法・隣接リスト版
 graph/bridges_and_articulation_points.cpp: 橋と関節点
 graph/dijkstra.cpp: ダイクストラ法
-graph/dijkstra_distances.cpp: ダイクストラ法・距離のみ
 graph/directed_cycle_detection.cpp: 有向グラフの閉路検出
 graph/minimum_spanning_tree.cpp: 最小全域木
 graph/restore_path.cpp: 経路復元
 graph/topological_sort.cpp: トポロジカルソート
 graph/unweighted_shortest_path.cpp: 重みなし最短経路の復元
 graph/warshall_floyd.cpp: ワーシャルフロイド法
-graph/warshall_floyd_in_place.cpp: ワーシャルフロイド法・行列の直接更新
 manhattan_distance_distribution.cpp: マンハッタン距離の分布
 math/binomial_coefficient.cpp: 二項係数
 math/combinatorics.cpp: 階乗・組合せ・順列
 math/enumerate_quotients.cpp: 整数除算の商列挙
 math/factorize.cpp: 素因数分解
-math/fast_primality_test.cpp: 高速素数判定
 math/fast_prime_factorization.cpp: 高速素因数分解
 math/floor_sum.cpp: 床関数の和
 math/formal_power_series.cpp: 形式的冪級数（FPS）
@@ -84,7 +76,6 @@ string/suffix_array.cpp: Suffix Array
 string/suffix_automaton.cpp: Suffix Automaton
 string/trie.cpp: Trie（文字列の多重集合）
 string/z_algorithm.cpp: Z Algorithm
-string/z_algorithm_string.cpp: Z Algorithm（文字列版）
 template/submission_template.cpp: 提出用テンプレート
 tree/HLD.cpp: Heavy-Light Decomposition（非再帰版）
 tree/heavy_light_decomposition.cpp: Heavy-Light Decomposition
@@ -126,7 +117,6 @@ verify/rectangle_sum.test.cpp: 長方形和
 verify/segment_add_get_min.test.cpp: 線分追加・最小値取得
 verify/set_xor_min.test.cpp: 集合の最小XOR
 verify/set_xor_min_trie.test.cpp: 集合の最小XOR・文字列トライ木版
-verify/set_xor_min_multiset.test.cpp: 集合の最小XOR・多重集合版
 verify/shift_of_sampling_points_of_polynomial.test.cpp: 多項式の評価点シフト
 verify/shortest_path.test.cpp: 最短経路
 verify/sort_points_by_argument.test.cpp: 偏角ソート
@@ -141,4 +131,3 @@ verify/vertex_add_subtree_sum.test.cpp: 頂点加算・部分木和
 verify/vertex_set_path_composite.test.cpp: 頂点更新・パス上の関数合成
 verify/zalgorithm.test.cpp: Zアルゴリズム
 verify/zalgorithm_rolling_hash.test.cpp: Zアルゴリズム・ローリングハッシュ版
-verify/zalgorithm_string.test.cpp: Zアルゴリズム・文字列版

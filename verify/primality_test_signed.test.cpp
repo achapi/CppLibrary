@@ -2,7 +2,7 @@
 #define PROBLEM "https://judge.yosupo.jp/problem/primality_test"
 #include <bits/stdc++.h>
 using namespace std;
-#include "math/fast_primality_test.cpp"
+#include "math/is_prime_signed.cpp"
 int main(){
 	ios::sync_with_stdio(false);
 	cin.tie(nullptr);

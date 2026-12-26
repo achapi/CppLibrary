@@ -19,7 +19,6 @@ bool is_prime(long long N);
 
 - 符号付き整数。
 - __int128_t 対応環境。
-- 同名旧版 fast_primality_test.cpp と併用不可。
 
 **計算量**
 

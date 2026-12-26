@@ -7,7 +7,6 @@
   - data_structure/weighted_union_find.cpp
   - data_structure/sparse_table.cpp
   - data_structure/dual_segment_tree.cpp
-  - data_structure/experimental_dual_segment_tree.cpp
   - data_structure/SegmentTreeBeats.cpp
   - data_structure/range_affine_range_sum.cpp
   - data_structure/range_arithmetic_progression_add.cpp
@@ -16,7 +15,6 @@
   - data_structure/coordinate_compression_2d.cpp
   - data_structure/point_add_rectangle_sum.cpp
   - data_structure/binary_trie.cpp
-  - data_structure/BinaryTrie.cpp
   - data_structure/LiChaoTree.cpp
   - data_structure/LiChaoTree_online.cpp
   - data_structure/wavelet_matrix.cpp
@@ -24,12 +22,9 @@
 
 "geometry":
   - geometry/point.cpp
-  - geometry/cross.cpp
-  - geometry/dot.cpp
   - geometry/ccw.cpp
   - geometry/euclidean_distance.cpp
   - geometry/segments_intersect.cpp
-  - geometry/segments_intersect_int.cpp
   - geometry/line_intersection.cpp
   - geometry/convex_hull.cpp
   - geometry/convex_hull_pairs.cpp
@@ -39,11 +34,9 @@
 
 "graph":
   - graph/dijkstra.cpp
-  - graph/dijkstra_distances.cpp
   - graph/unweighted_shortest_path.cpp
   - graph/restore_path.cpp
   - graph/warshall_floyd.cpp
-  - graph/warshall_floyd_in_place.cpp
   - graph/bellman_ford.cpp
   - graph/bellman_ford_adjacency_list.cpp
   - graph/topological_sort.cpp
@@ -60,7 +53,6 @@
   - math/fast_prime_factorization.cpp
   - math/is_prime.cpp
   - math/is_prime_signed.cpp
-  - math/fast_primality_test.cpp
   - math/pollard.cpp
   - math/pollard_rho.cpp
   - math/prime_counting.cpp
@@ -88,7 +80,6 @@
   - string/run_length_encoding.cpp
   - string/trie.cpp
   - string/z_algorithm.cpp
-  - string/z_algorithm_string.cpp
   - string/prefix_function.cpp
   - string/suffix_array.cpp
   - string/lcp_array.cpp

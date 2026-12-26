@@ -11,7 +11,6 @@
 
 ## データ構造
 
-- [Binary Trie（多重集合）](data_structure/BinaryTrie.md) — `data_structure/BinaryTrie.cpp`
 - [Implicit Treap](data_structure/ImplicitTreap.md) — `data_structure/ImplicitTreap.cpp`
 - [Li Chao Tree（座標圧縮版）](data_structure/LiChaoTree.md) — `data_structure/LiChaoTree.cpp`
 - [Li Chao Tree（オンライン版）](data_structure/LiChaoTree_online.md) — `data_structure/LiChaoTree_online.cpp`
@@ -19,7 +18,6 @@
 - [Binary Trie](data_structure/binary_trie.md) — `data_structure/binary_trie.cpp`
 - [二次元座標圧縮](data_structure/coordinate_compression_2d.md) — `data_structure/coordinate_compression_2d.cpp`
 - [Dual Segment Tree](data_structure/dual_segment_tree.md) — `data_structure/dual_segment_tree.cpp`
-- [Dual Segment Tree（実験版）](data_structure/experimental_dual_segment_tree.md) — `data_structure/experimental_dual_segment_tree.cpp`
 - [Mo's Algorithm](data_structure/mo.md) — `data_structure/mo.cpp`
 - [点加算・長方形和](data_structure/point_add_rectangle_sum.md) — `data_structure/point_add_rectangle_sum.cpp`
 - [二次元累積和](data_structure/prefix_sum_2d.md) — `data_structure/prefix_sum_2d.cpp`
@@ -34,16 +32,13 @@
 - [3点の回転方向](geometry/ccw.md) — `geometry/ccw.cpp`
 - [凸包](geometry/convex_hull.md) — `geometry/convex_hull.cpp`
 - [凸包（pair版）](geometry/convex_hull_pairs.md) — `geometry/convex_hull_pairs.cpp`
-- [外積](geometry/cross.md) — `geometry/cross.cpp`
-- [内積](geometry/dot.md) — `geometry/dot.cpp`
 - [ユークリッド距離](geometry/euclidean_distance.md) — `geometry/euclidean_distance.cpp`
 - [直線の交点](geometry/line_intersection.md) — `geometry/line_intersection.cpp`
-- [二次元の点](geometry/point.md) — `geometry/point.cpp`
+- [二次元の点・内積・外積](geometry/point.md) — `geometry/point.cpp`
 - [偏角ソート](geometry/polar_angle_sort.md) — `geometry/polar_angle_sort.cpp`
 - [長方形の和集合の面積](geometry/rectangle_union_area.md) — `geometry/rectangle_union_area.cpp`
 - [座標回転](geometry/rotate_point.md) — `geometry/rotate_point.cpp`
 - [線分交差判定](geometry/segments_intersect.md) — `geometry/segments_intersect.cpp`
-- [線分交差判定・整数座標版](geometry/segments_intersect_int.md) — `geometry/segments_intersect_int.cpp`
 
 ## グラフ
 
@@ -51,14 +46,12 @@
 - [ベルマンフォード法・隣接リスト版](graph/bellman_ford_adjacency_list.md) — `graph/bellman_ford_adjacency_list.cpp`
 - [橋と関節点](graph/bridges_and_articulation_points.md) — `graph/bridges_and_articulation_points.cpp`
 - [ダイクストラ法](graph/dijkstra.md) — `graph/dijkstra.cpp`
-- [ダイクストラ法・距離のみ](graph/dijkstra_distances.md) — `graph/dijkstra_distances.cpp`
 - [有向グラフの閉路検出](graph/directed_cycle_detection.md) — `graph/directed_cycle_detection.cpp`
 - [最小全域木](graph/minimum_spanning_tree.md) — `graph/minimum_spanning_tree.cpp`
 - [経路復元](graph/restore_path.md) — `graph/restore_path.cpp`
 - [トポロジカルソート](graph/topological_sort.md) — `graph/topological_sort.cpp`
 - [重みなし最短経路の復元](graph/unweighted_shortest_path.md) — `graph/unweighted_shortest_path.cpp`
 - [ワーシャルフロイド法](graph/warshall_floyd.md) — `graph/warshall_floyd.cpp`
-- [ワーシャルフロイド法・行列の直接更新](graph/warshall_floyd_in_place.md) — `graph/warshall_floyd_in_place.cpp`
 
 ## 数学・数論
 
@@ -66,7 +59,6 @@
 - [階乗・組合せ・順列](math/combinatorics.md) — `math/combinatorics.cpp`
 - [整数除算の商列挙](math/enumerate_quotients.md) — `math/enumerate_quotients.cpp`
 - [素因数分解](math/factorize.md) — `math/factorize.cpp`
-- [高速素数判定](math/fast_primality_test.md) — `math/fast_primality_test.cpp`
 - [高速素因数分解](math/fast_prime_factorization.md) — `math/fast_prime_factorization.cpp`
 - [床関数の和](math/floor_sum.md) — `math/floor_sum.cpp`
 - [形式的冪級数（FPS）](math/formal_power_series.md) — `math/formal_power_series.cpp`
@@ -106,7 +98,6 @@
 - [Suffix Automaton](string/suffix_automaton.md) — `string/suffix_automaton.cpp`
 - [Trie（文字列の多重集合）](string/trie.md) — `string/trie.cpp`
 - [Z Algorithm](string/z_algorithm.md) — `string/z_algorithm.cpp`
-- [Z Algorithm（文字列版）](string/z_algorithm_string.md) — `string/z_algorithm_string.cpp`
 
 ## 木
 

@@ -9,7 +9,7 @@ documentation_of: //graph/dijkstra.cpp
 
 ## 共通の制約・注意点
 
-全辺の重みは $0$ 以上。始点は有効。未到達距離は `numeric_limits<T>`::max()/2、par=-1。加算が型の範囲内。
+全辺の重みは $0$ 以上。始点は有効。未到達距離は `numeric_limits<T>::max() / 2`、par=-1。加算が型の範囲内。
 
 ## 型 weighted_graph
 
@@ -34,7 +34,7 @@ template <class T>
 pair<vector<T>, vector<int>> dijkstra(const weighted_graph<T>& g, int s);
 ```
 
-距離と親の配列を返します。未到達なら距離 INF、親 -1。
+距離と親の配列を返します。距離だけを使う場合は `auto d = dijkstra(g, s).first;` と書けます。未到達なら距離 INF、親 -1。
 
 **制約**
 

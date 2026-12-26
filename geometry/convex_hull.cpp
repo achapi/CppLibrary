@@ -1,7 +1,7 @@
 #ifndef CPPLIBRARY_GEOMETRY_CONVEX_HULL_CPP_INCLUDED
 #define CPPLIBRARY_GEOMETRY_CONVEX_HULL_CPP_INCLUDED
 // https://github.com/achapi/CppLibrary
-#include "cross.cpp"
+#include "point.cpp"
 template <class T>
 vector<point<T>> convex_hull(vector<point<T>> p, bool include_collinear = false){
 	sort(p.begin(), p.end());

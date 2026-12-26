@@ -2,6 +2,9 @@
 #include <bits/stdc++.h>
 #include <atcoder/all>
 using namespace std;
+#include "data_structure/binary_trie.cpp"
+#include "string/z_algorithm.cpp"
+#include "graph/warshall_floyd.cpp"
 #include "data_structure/dual_segment_tree.cpp"
 #include "data_structure/mo.cpp"
 #include "data_structure/weighted_union_find.cpp"
@@ -27,6 +30,22 @@ long long identity(){
 }
 
 int main(){
+	binary_trie<unsigned, 32> bt;
+	bt.add(5, 2);
+	bt.add(1u << 31);
+	bt.add(5, -1);
+	assert(bt.count(5) == 1 and bt.min_xor(4) == 1);
+	bt.add(5, -1);
+	assert(bt.count(5) == 0 and bt.min_xor(0) == (1u << 31));
+	assert(z_algorithm(string()).empty());
+	assert(z_algorithm(string("ababa")) == vector<int>({5, 0, 3, 0, 1}));
+	const int inf = numeric_limits<int>::max() / 2;
+	vector<vector<int>> g = {{0, 4, inf}, {inf, 0, -1}, {inf, inf, 0}};
+	auto dist = warshall_floyd(g);
+	assert(g[0][2] == inf and dist[0][2] == 3 and dist[2][1] == inf);
+	warshall_floyd_in_place(g);
+	assert(g == dist);
+
 	weighted_union_find<long long> uf(4);
 	assert(uf.merge(0, 1, 3) and uf.merge(1, 2, -5));
 	assert(uf.diff(0, 2).value() == -2 and !uf.merge(0, 2, 0));
@@ -93,6 +112,13 @@ int main(){
 	assert(floor_sum(4, 10, 6, 3) == 3);
 
 	using P = point<long long>;
+	assert(dot(P{1, 2}, P{3, 4}) == 11);
+	assert(cross(P{1, 2}, P{3, 4}) == -2);
+	assert(cross(P{1, 1}, P{3, 1}, P{1, 4}) == 6);
+	assert(!is_intersect(0, 0, 0, 1, 0, 2, 0, 3));
+	assert(!is_intersect(1, 0, 1, 0, 0, 0, 2, 2));
+	assert(is_intersect(1, 1, 1, 1, 0, 0, 2, 2));
+	assert(is_intersect(INT_MIN, 0, INT_MAX, 0, 0, INT_MIN, 0, INT_MAX));
 	auto hull = convex_hull(std::vector<P>{{0, 0}, {1, 0}, {1, 1}, {0, 1}, {0, 0}});
 	assert(hull.size() == 4 and segments_intersect(P{0, 0}, P{2, 2}, P{0, 2}, P{2, 0}));
 }

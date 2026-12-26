@@ -8,8 +8,6 @@ using namespace std;
 #include "data_structure/sparse_table.cpp"
 #include "data_structure/weighted_union_find.cpp"
 #include "geometry/point.cpp"
-#include "geometry/dot.cpp"
-#include "geometry/cross.cpp"
 #include "geometry/ccw.cpp"
 #include "geometry/convex_hull.cpp"
 #include "geometry/segments_intersect.cpp"

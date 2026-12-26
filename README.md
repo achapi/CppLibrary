@@ -59,8 +59,7 @@ ACLにある `dsu`、Fenwick Tree、Segment Tree、Lazy Segment Tree、最大流
 | データ構造 | `weighted_union_find.cpp` | ポテンシャル付きUnion-Find |
 |  | `sparse_table.cpp` | 冪等演算の静的区間取得 |
 |  | `dual_segment_tree.cpp` | 区間作用・一点取得 |
-|  | `binary_trie.cpp` | 集合のXOR最小値 |
-|  | `BinaryTrie.cpp` | 多重集合に対応したBinary Trie |
+|  | `binary_trie.cpp` | 多重集合のXOR最小値 |
 |  | `ImplicitTreap.cpp` | 暗黙Treapによる列操作 |
 |  | `LiChaoTree.cpp` | 座標圧縮Li Chao Tree |
 |  | `LiChaoTree_online.cpp` | 動的Li Chao Tree |
@@ -101,9 +100,7 @@ ACLにある `dsu`、Fenwick Tree、Segment Tree、Lazy Segment Tree、最大流
 |  | `shift_of_sampling_points_of_polynomial.cpp` | 等間隔の多項式評価点のシフト（ラグランジュ補間） |
 |  | `polynomial_interpolation.cpp` | 多項式補間（ラグランジュ補間） |
 |  | `lagrange_interpolation.cpp` | 等間隔のラグランジュ補間・一点評価 |
-| 幾何 | `point.cpp` | 二次元の点 |
-|  | `dot.cpp` | 内積 |
-|  | `cross.cpp` | 外積 |
+| 幾何 | `point.cpp` | 二次元の点・内積・外積 |
 |  | `ccw.cpp` | 回転方向の判定 |
 |  | `convex_hull.cpp` | 凸包構築 |
 |  | `segments_intersect.cpp` | 線分交差判定 |
