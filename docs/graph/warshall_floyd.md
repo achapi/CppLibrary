@@ -51,7 +51,7 @@ using namespace std;
 #include "graph/warshall_floyd.cpp"
 int main(){
 	const long long INF = numeric_limits<long long>::max()/2;
-	vector<vector<long long>> g = {{0, 1, INF}, {INF, 0, 2}, {INF, INF, 0}};
+	vector<vector<long long>> g = { {0, 1, INF}, {INF, 0, 2}, {INF, INF, 0} };
 	auto d = warshall_floyd(g);
 	cout << d[0][2] << endl; // 3
 	warshall_floyd_in_place(g);
