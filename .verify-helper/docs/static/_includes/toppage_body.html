@@ -1,6 +1,19 @@
-<h2 id="library">ライブラリ一覧</h2>
+<h1 id="library">ライブラリ一覧</h1>
 {% for category in page.data.libraryCategories %}
-  <h3>{% case category.name %}
+  {% assign directory = category.name | split: '/' | first %}
+  {% if directory == 'verify' or directory == 'tools' %}{% continue %}{% endif %}
+  {% capture entries %}
+    {% for item in category.pages %}
+      {% assign extension = item.path | split: '.' | last %}
+      {% unless extension == 'cpp' or extension == 'hpp' %}{% continue %}{% endunless %}
+      <li><a href="{{ item.path | append: '.html' | relative_url }}"><code>#include "{{ item.path | escape }}"</code></a>
+        {% if site.data.labels[item.path] %} {{ site.data.labels[item.path] | escape }}{% elsif item.title != item.path %} {{ item.title | escape }}{% endif %}
+      </li>
+    {% endfor %}
+  {% endcapture %}
+  {% assign entries = entries | strip %}
+  {% if entries == empty %}{% continue %}{% endif %}
+  <h2>{% case category.name %}
     {% when "data_structure" %}データ構造
     {% when "algorithm" %}アルゴリズム
     {% when "graph" %}グラフ
@@ -10,25 +23,10 @@
     {% when "geometry" %}幾何
     {% when "utility" %}ユーティリティ
     {% when "template" %}テンプレート
+    {% when "." %}その他
     {% else %}{{ category.name }}
-  {% endcase %}</h3>
+  {% endcase %}</h2>
   <ul>
-    {% for item in category.pages %}
-      <li><a href="{{ item.path | append: '.html' | relative_url }}">{% if item.path contains '.cpp' %}<code>#include "{{ item.path }}"</code>{% else %}{{ item.path }}{% endif %}</a>
-        {% if site.data.labels[item.path] %} {{ site.data.labels[item.path] }}{% elsif item.title != item.path %} {{ item.title | escape }}{% endif %}
-      </li>
-    {% endfor %}
-  </ul>
-{% endfor %}
-
-<h2 id="tests">検証ファイル</h2>
-{% for category in page.data.verificationCategories %}
-  <h3>{{ category.name }}</h3>
-  <ul>
-    {% for item in category.pages %}
-      <li>{{ item.icon }} <a href="{{ item.path | append: '.html' | relative_url }}">{{ item.title | escape }}</a>
-        {% if item.title != item.path %}<small>({{ item.path }})</small>{% endif %}
-      </li>
-    {% endfor %}
+    {{ entries }}
   </ul>
 {% endfor %}
