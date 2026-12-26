@@ -2,8 +2,13 @@
 {% for category in page.data.libraryCategories %}
   {% assign directory = category.name | split: '/' | first %}
   {% if directory == 'verify' or directory == 'tools' %}{% continue %}{% endif %}
+  {% assign available = category.pages | map: 'path' %}
+  {% assign priority = site.data.library_order[category.name] | default: available %}
+  {% assign paths = priority | concat: available | uniq %}
   {% capture entries %}
-    {% for item in category.pages %}
+    {% for path in paths %}
+      {% assign item = category.pages | where: 'path', path | first %}
+      {% unless item %}{% continue %}{% endunless %}
       {% assign extension = item.path | split: '.' | last %}
       {% unless extension == 'cpp' or extension == 'hpp' %}{% continue %}{% endunless %}
       <li><a href="{{ item.path | append: '.html' | relative_url }}"><code>#include "{{ item.path | escape }}"</code></a>
