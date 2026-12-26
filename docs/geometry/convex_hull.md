@@ -22,7 +22,7 @@ vector<point<T>> convex_hull(vector<point<T>> p, bool include_collinear = false)
 
 **計算量**
 
-- O(N log N)、空間 O(N)。
+- $O(N \log N)$、空間 $O(N)$。
 
 ## 使用例
 

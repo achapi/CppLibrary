@@ -21,7 +21,7 @@ vector<int> restore_path(int t, const vector<int>& par);
 
 **計算量**
 
-- O(経路長)、空間も同じ。
+- $O(\text{経路長})$、空間も同じ。
 
 ## 使用例
 

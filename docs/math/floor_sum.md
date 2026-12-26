@@ -3,7 +3,11 @@ title: "math/floor_sum.cpp"
 documentation_of: //math/floor_sum.cpp
 ---
 
-Σ_{i=0}^{n-1} floor((a*i+b)/m) をユークリッドの互除法に似た変形で求めます。
+次の和をユークリッドの互除法に似た変形で求めます。
+
+$$
+\sum_{i=0}^{n-1}\left\lfloor\frac{ai+b}{m}\right\rfloor
+$$
 
 `#include "math/floor_sum.cpp"`
 
@@ -17,11 +21,11 @@ long long の床関数和。
 
 **制約**
 
-- n≥0,m≥1。負の a,b も可。全ての中間計算（n(n-1), a*n+b など）が long long に収まること。
+- $n \ge 0$,$m \ge 1$。負の a,b も可。全ての中間計算（$n(n-1),\ an+b$ など）が long long に収まること。
 
 **計算量**
 
-- O(log m) 程度の整数演算、空間 O(1)。
+- $O(\log m)$ 程度の整数演算、空間 $O(1)$。
 
 ## 使用例
 

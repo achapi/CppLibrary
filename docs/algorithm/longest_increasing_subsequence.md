@@ -22,7 +22,7 @@ vector<int> LIS(const vector<T>& v);
 
 **計算量**
 
-- O(N log N)、空間 O(N)。
+- $O(N \log N)$、空間 $O(N)$。
 
 ## 使用例
 

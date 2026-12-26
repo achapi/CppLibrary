@@ -9,7 +9,7 @@ documentation_of: //math/formal_power_series.cpp
 
 ## 共通の制約・注意点
 
-T は体に相当する型（通常 modint）。除算・積分で必要な逆元を持つこと。逆・log・exp・sqrt は非空入力、deg≥1。平方根の一般の非1定数項には非対応。除算の除数は非零で末尾0を除いておく。pow は元の長さを超える精度を保証せず、零級数の0乗にも注意。乗算前に set_fft を呼ぶ。
+T は体に相当する型（通常 modint）。除算・積分で必要な逆元を持つこと。逆・log・exp・sqrt は非空入力、$\mathrm{deg} \ge 1$。平方根の一般の非1定数項には非対応。除算の除数は非零で末尾0を除いておく。pow は元の長さを超える精度を保証せず、零級数の0乗にも注意。乗算前に set_fft を呼ぶ。
 
 ## コンストラクタ
 
@@ -25,7 +25,7 @@ vector<T> と同様に構築し、係数は昇冪順。以下 P=FormalPowerSerie
 
 **計算量**
 
-- 長さnなら O(n)
+- 長さnなら $O(n)$
 
 ## set_fft / get_mult
 
@@ -42,7 +42,7 @@ MULT=function<P(P,P)> を型ごとに登録・取得。
 
 **計算量**
 
-- O(1)（関数コピーの費用を除く）
+- $O(1)$（関数コピーの費用を除く）
 
 ## 四則演算
 
@@ -62,7 +62,7 @@ P operator%(const P& r) const;
 
 **計算量**
 
-- 加減算 O(n+m)、乗除・剰余 O(M(n+m))
+- 加減算 $O(n+m)$、乗除・剰余 $O(M(n+m))$
 
 ## shrink
 
@@ -78,7 +78,7 @@ void shrink()
 
 **計算量**
 
-- O(n)
+- $O(n)$
 
 ## pre
 
@@ -90,11 +90,11 @@ P pre(int sz) const
 
 **制約**
 
-- sz≥0
+- $\mathrm{sz} \ge 0$
 
 **計算量**
 
-- O(min(n,sz))
+- $O(\min(n,\mathrm{sz}))$
 
 ## rev
 
@@ -106,11 +106,11 @@ P rev(int deg = -1) const
 
 **制約**
 
-- deg=-1 または deg≥0。
+- $\mathrm{deg}=-1$ または $\mathrm{deg} \ge 0$。
 
 **計算量**
 
-- O(max(n,deg))
+- $O(\max(n,\mathrm{deg}))$
 
 ## シフト
 
@@ -119,15 +119,15 @@ P operator>>(int sz) const;
 P operator<<(int sz) const;
 ```
 
-低次 sz 項の除去、または x^sz の乗算。
+低次 sz 項の除去、または $x^{\mathrm{sz}}$ の乗算。
 
 **制約**
 
-- sz≥0
+- $\mathrm{sz} \ge 0$
 
 **計算量**
 
-- O(n+sz)
+- $O(n+\mathrm{sz})$
 
 ## diff
 
@@ -143,7 +143,7 @@ P diff() const
 
 **計算量**
 
-- O(n)
+- $O(n)$
 
 ## integral
 
@@ -159,7 +159,7 @@ P integral() const
 
 **計算量**
 
-- O(n) 回の体演算（除算含む）
+- $O(n)$ 回の体演算（除算含む）
 
 ## inv
 
@@ -167,15 +167,15 @@ P integral() const
 P inv(int deg = -1) const
 ```
 
-f*g=1 mod x^deg となる g。
+$fg \equiv 1 \pmod{x^{\mathrm{deg}}}$ となる g。
 
 **制約**
 
-- 非空、定数項可逆。deg=-1 または deg≥1。
+- 非空、定数項可逆。$\mathrm{deg}=-1$ または $\mathrm{deg} \ge 1$。
 
 **計算量**
 
-- O(M(deg))
+- $O(M(\mathrm{deg}))$
 
 ## log
 
@@ -187,11 +187,11 @@ P log(int deg = -1) const
 
 **制約**
 
-- f[0]=1、必要な整数の逆元が存在。
+- $f_{0}=1$、必要な整数の逆元が存在。
 
 **計算量**
 
-- O(M(deg))
+- $O(M(\mathrm{deg}))$
 
 ## exp
 
@@ -203,11 +203,11 @@ P exp(int deg = -1) const
 
 **制約**
 
-- f[0]=0、必要な整数の逆元が存在。
+- $f_{0}=0$、必要な整数の逆元が存在。
 
 **計算量**
 
-- O(M(deg))
+- $O(M(\mathrm{deg}))$
 
 ## sqrt
 
@@ -223,7 +223,7 @@ P sqrt(int deg = -1) const
 
 **計算量**
 
-- O(M(deg))
+- $O(M(\mathrm{deg}))$
 
 ## pow
 
@@ -235,11 +235,11 @@ P pow(int64_t k, int deg = -1) const
 
 **制約**
 
-- k≥0、i*k が表現可能。零級数の0乗や元の長さを超える精度には注意。
+- $k \ge 0$、$i \cdot k$ が表現可能。零級数の0乗や元の長さを超える精度には注意。
 
 **計算量**
 
-- O(M(n)+log(k+1)) 程度
+- $O(M(n)+\log(k+1))$ 程度
 
 ## eval（注意）
 
@@ -255,11 +255,11 @@ T eval(T x) const
 
 **計算量**
 
-- 修正後 O(n)
+- 修正後 $O(n)$
 
 ## 全体の計算量・メモリ
 
-乗算 M(N)、加減算・微積分・シフト O(N)、逆級数は Newton 法 O(M(N))（通常の高速畳み込み仮定）、商・剰余 O(M(N)) 程度、log/exp/sqrt/pow は O(M(N)) 程度（同仮定、実装の精度制約あり）。
+乗算 M(N)、加減算・微積分・シフト $O(N)$、逆級数は Newton 法 $O(M(N))$（通常の高速畳み込み仮定）、商・剰余 $O(M(N))$ 程度、log/exp/sqrt/pow は $O(M(N))$ 程度（同仮定、実装の精度制約あり）。
 
 ## 使用例
 

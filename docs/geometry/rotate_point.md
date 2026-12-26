@@ -21,7 +21,7 @@ pair<double, double> affine2D(double t, double x, double y, double a = 0, double
 
 **計算量**
 
-- O(1)。
+- $O(1)$。
 
 ## 使用例
 

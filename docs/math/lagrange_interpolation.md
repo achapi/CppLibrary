@@ -13,15 +13,15 @@ documentation_of: //math/lagrange_interpolation.cpp
 mint lagrange_interpolation(const vector<mint>& y, mint x);
 ```
 
-f(x)。既知の評価点でも可。
+$f(x)$。既知の評価点でも可。
 
 **制約**
 
-- 素数法 p の mint を事前定義。1≤n≤p。元多項式の次数<nであること。
+- 素数法 p の mint を事前定義。$1 \le n \le p$。元多項式の次数は $n$ 未満であること。
 
 **計算量**
 
-- O(n+log p)、空間 O(n)。
+- $O(n+\log p)$、空間 $O(n)$。
 
 ## 任意の n 点から係数を復元
 
@@ -29,15 +29,15 @@ f(x)。既知の評価点でも可。
 vector<mint> lagrange_interpolation(const vector<mint>& x, const vector<mint>& y);
 ```
 
-f(x[i]) = y[i] を満たす次数 n−1 以下の多項式の係数を定数項から昇べき順に n 個返します。
+$f(x_i) = y_i$ を満たす次数 $n-1$ 以下の多項式の係数を定数項から昇べき順に n 個返します。
 
 **制約**
 
-- 1 ≤ n = x.size() = y.size() ≤ p。x の要素は法 p で相異なること。
+- $1 \le n = |x| = |y| \le p$。x の要素は法 p で相異なること。
 
 **計算量**
 
-- O(n² + n log p)、空間 O(n)。
+- $O(n^2 + n \log p)$、空間 $O(n)$。
 
 ## 法 p の全 p 点から係数を復元
 
@@ -45,16 +45,16 @@ f(x[i]) = y[i] を満たす次数 n−1 以下の多項式の係数を定数項�
 vector<mint> lagrange_interpolation(const vector<mint>& y);
 ```
 
-f(i) = y[i] を満たす次数 p−1 以下の多項式の係数を定数項から昇べき順に p 個返します。
-各点の基底多項式 1 − (X − i)^(p−1) を展開して加算します。定数項は y[0] です。
+$f(i) = y_i$ を満たす次数 $p-1$ 以下の多項式の係数を定数項から昇べき順に p 個返します。
+各点の基底多項式 $1-(X-i)^{p-1}$ を展開して加算します。定数項は $y_0$ です。
 
 **制約**
 
-- y.size() = p。y の値は任意。
+- $|y|=p$。y の値は任意。
 
 **計算量**
 
-- O(p²)、空間 O(p)。除算は使いません。
+- $O(p^2)$、空間 $O(p)$。除算は使いません。
 
 ## 使用例
 

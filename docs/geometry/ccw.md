@@ -14,7 +14,7 @@ template <class T>
 int ccw(point<T> a, point<T> b, point<T> c);
 ```
 
-(b-a)×(c-a) の符号。反時計回り 1、時計回り -1、同一直線上 0。
+$(b-a)\times(c-a)$ の符号。反時計回り 1、時計回り -1、同一直線上 0。
 
 **制約**
 
@@ -22,7 +22,7 @@ int ccw(point<T> a, point<T> b, point<T> c);
 
 **計算量**
 
-- O(1)。
+- $O(1)$。
 
 ## 使用例
 

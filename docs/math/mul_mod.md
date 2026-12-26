@@ -13,15 +13,15 @@ documentation_of: //math/mul_mod.cpp
 uint64_t mul_mod(uint64_t a, uint64_t b, uint64_t m);
 ```
 
-(a*b) mod m。
+$ab \bmod m$。
 
 **制約**
 
-- a,b,m は uint64_t、m>0。__uint128_t 対応環境。
+- a,b,m は uint64_t、$m \gt 0$。__uint128_t 対応環境。
 
 **計算量**
 
-- 固定ビット幅なら O(1)。
+- 固定ビット幅なら $O(1)$。
 
 ## 使用例
 

@@ -21,11 +21,11 @@ CycleDetection(int N)
 
 **制約**
 
-- N≥0
+- $N \ge 0$
 
 **計算量**
 
-- O(N)
+- $O(N)$
 
 ## add_edge
 
@@ -33,15 +33,15 @@ CycleDetection(int N)
 void add_edge(int u, int v)
 ```
 
-u→v を追加。辺IDは登録順。
+$u\to v$ を追加。辺IDは登録順。
 
 **制約**
 
-- 0≤u,v<N
+- $0 \le u,v \lt N$
 
 **計算量**
 
-- 償却 O(1)
+- 償却 $O(1)$
 
 ## solve
 
@@ -57,11 +57,11 @@ vector<int> solve()
 
 **計算量**
 
-- O(N+M)
+- $O(N+M)$
 
 ## 全体の計算量・メモリ
 
-O(N+M)、空間 O(N+M)。
+$O(N+M)$、空間 $O(N+M)$。
 
 ## 使用例
 

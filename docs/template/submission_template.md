@@ -17,7 +17,7 @@ documentation_of: //template/submission_template.cpp
 template <class T> bool chmax(T& a, const T& b);
 ```
 
-a<b なら a=b として true、その他は false。
+$a \lt b$ なら $a=b$ として true、その他は false。
 
 **制約**
 
@@ -25,7 +25,7 @@ a<b なら a=b として true、その他は false。
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## chmin
 
@@ -33,7 +33,7 @@ a<b なら a=b として true、その他は false。
 template <class T> bool chmin(T& a, const T& b);
 ```
 
-b<a なら a=b として true。
+$b \lt a$ なら $a=b$ として true。
 
 **制約**
 
@@ -41,7 +41,7 @@ b<a なら a=b として true。
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## all
 
@@ -57,7 +57,7 @@ b<a なら a=b として true。
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## その他
 
@@ -78,7 +78,7 @@ using Pair = pair<long long, int>;
 
 ## 全体の計算量・メモリ
 
-chmax/chmin O(1)（型の比較・代入が定数時間の場合）。
+chmax/chmin $O(1)$（型の比較・代入が定数時間の場合）。
 
 ## 使用例
 

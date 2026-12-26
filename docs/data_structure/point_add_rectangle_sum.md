@@ -9,7 +9,7 @@ documentation_of: //data_structure/point_add_rectangle_sum.cpp
 
 ## 共通の制約・注意点
 
-全操作を先に登録し solve は一度だけ呼ぶ。l≤r,d≤u。座標 int、和 long long の範囲。
+全操作を先に登録し solve は一度だけ呼ぶ。$l \le r,d \le u$。座標 int、和 long long の範囲。
 
 ## コンストラクタ
 
@@ -25,7 +25,7 @@ PointAddRectangleSum()
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## add_point
 
@@ -41,7 +41,7 @@ void add_point(int x, int y, long long w)
 
 **計算量**
 
-- 償却 O(1)
+- 償却 $O(1)$
 
 ## add_query
 
@@ -49,15 +49,15 @@ void add_point(int x, int y, long long w)
 void add_query(int l, int d, int r, int u)
 ```
 
-[l,r) × [d,u) の長方形和を登録。
+$[l,r)\times[d,u)$ の長方形和を登録。
 
 **制約**
 
-- l≤r、d≤u
+- $l \le r$、$d \le u$
 
 **計算量**
 
-- 償却 O(1)
+- 償却 $O(1)$
 
 ## solve
 
@@ -73,11 +73,11 @@ vector<long long> solve()
 
 **計算量**
 
-- O(Q log²(Q+1))
+- $O(Q \log^2(Q+1))$
 
 ## 全体の計算量・メモリ
 
-Q 操作なら構築・処理 O(Q log² Q)、空間 O(Q log Q)。
+Q 操作なら構築・処理 $O(Q \log^2 Q)$、空間 $O(Q \log Q)$。
 
 ## 使用例
 

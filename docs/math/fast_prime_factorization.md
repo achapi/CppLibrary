@@ -17,11 +17,11 @@ vector<long long> prime_factorize(long long N);
 
 **制約**
 
-- 1≤N≤LLONG_MAX/2 を推奨（pollard.cpp の y-x+N がオーバーフローしないこと）。1は空。
+- $1 \le N \le \mathrm{LLONG\_MAX}/2$ を推奨（pollard.cpp の $y-x+N$ がオーバーフローしないこと）。1は空。
 
 **計算量**
 
-- 最小素因数 p に対する rho の探索は期待 O(√p) 回程度の剰余演算。厳密な最悪上界は保証しない。
+- 最小素因数 p に対する rho の探索は期待 $O(\sqrt{p})$ 回程度の剰余演算。厳密な最悪上界は保証しない。
 
 ## 使用例
 

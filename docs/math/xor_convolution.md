@@ -3,7 +3,11 @@ title: "math/xor_convolution.cpp"
 documentation_of: //math/xor_convolution.cpp
 ---
 
-c[k]=Σ_{i XOR j=k} a[i]b[j] を高速 Walsh–Hadamard 変換で計算します。
+高速 Walsh–Hadamard 変換で次の畳み込みを計算します。
+
+$$
+c_k = \sum_{i\oplus j=k} a_i b_j
+$$
 
 `#include "math/xor_convolution.cpp"`
 
@@ -21,7 +25,7 @@ vector<mint> xor_convolution(vector<mint> a, vector<mint> b);
 
 **計算量**
 
-- O(N log N)、空間 O(N)。
+- $O(N \log N)$、空間 $O(N)$。
 
 ## 使用例
 

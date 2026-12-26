@@ -9,7 +9,7 @@ documentation_of: //data_structure/mo.cpp
 
 ## 共通の制約・注意点
 
-0≤l≤r≤n。呼び出し前のデータ構造は空区間 [0,0) の状態。クエリは全て先に登録。
+$0 \le l \le r \le n$。呼び出し前のデータ構造は空区間 $[0,0)$ の状態。クエリは全て先に登録。
 
 ## コンストラクタ
 
@@ -21,11 +21,11 @@ explicit mo_algorithm(int n)
 
 **制約**
 
-- n≥0。
+- $n \ge 0$。
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## add_query
 
@@ -37,11 +37,11 @@ void add_query(int l, int r)
 
 **制約**
 
-- 0 ≤ l ≤ r ≤ n
+- $0 \le l \le r \le n$
 
 **計算量**
 
-- 償却 O(1)
+- 償却 $O(1)$
 
 ## run
 
@@ -54,15 +54,15 @@ void run(AL add_left, AR add_right, EL erase_left, ER erase_right, OUT out) cons
 
 **制約**
 
-- 全てのクエリを事前登録し、初期状態を空区間 [0,0) にする。
+- 全てのクエリを事前登録し、初期状態を空区間 $[0,0)$ にする。
 
 **計算量**
 
-- コールバック O(1) として O(Q log(Q+1)+N√Q+Q)
+- コールバック $O(1)$ として $O(Q \log(Q+1)+N\sqrt{Q}+Q)$
 
 ## 全体の計算量・メモリ
 
-Q クエリなら O(Q log Q + N√Q + Q) 回程度の端移動・ソート（O(1) のコールバックを仮定）、空間 O(Q)。
+Q クエリなら $O(Q \log Q + N\sqrt{Q} + Q)$ 回程度の端移動・ソート（$O(1)$ のコールバックを仮定）、空間 $O(Q)$。
 
 ## 使用例
 

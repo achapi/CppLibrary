@@ -9,7 +9,7 @@ documentation_of: //data_structure/weighted_union_find.cpp
 
 ## 共通の制約・注意点
 
-0≤x,y<n。T は加減算・符号反転・等値比較可能。T{} は加算単位元。
+$0 \le x,y \lt n$。T は加減算・符号反転・等値比較可能。T{} は加算単位元。
 
 ## コンストラクタ
 
@@ -21,11 +21,11 @@ n 個の独立した頂点を作り、ポテンシャル差を0で初期化。
 
 **制約**
 
-- n≥0。
+- $n \ge 0$。
 
 **計算量**
 
-- O(n)
+- $O(n)$
 
 ## leader
 
@@ -37,11 +37,11 @@ x の代表元を返す。
 
 **制約**
 
-- 0≤x<n
+- $0 \le x \lt n$
 
 **計算量**
 
-- 償却 O(α(n))
+- 償却 $O(\alpha(n))$
 
 ## same
 
@@ -53,11 +53,11 @@ bool same(int x, int y)
 
 **制約**
 
-- 0≤x,y<n
+- $0 \le x,y \lt n$
 
 **計算量**
 
-- 償却 O(α(n))
+- 償却 $O(\alpha(n))$
 
 ## potential
 
@@ -69,11 +69,11 @@ T potential(int x)
 
 **制約**
 
-- 0≤x<n
+- $0 \le x \lt n$
 
 **計算量**
 
-- 償却 O(α(n))
+- 償却 $O(\alpha(n))$
 
 ## merge
 
@@ -81,15 +81,15 @@ T potential(int x)
 bool merge(int x, int y, T d)
 ```
 
-potential(y)-potential(x)=d という制約を追加し、矛盾がなければ true。既に同一成分で条件を満たす場合も true。
+$\operatorname{potential}(y)-\operatorname{potential}(x)=d$ という制約を追加し、矛盾がなければ true。既に同一成分で条件を満たす場合も true。
 
 **制約**
 
-- 0≤x,y<n
+- $0 \le x,y \lt n$
 
 **計算量**
 
-- 償却 O(α(n))
+- 償却 $O(\alpha(n))$
 
 ## diff
 
@@ -97,19 +97,19 @@ potential(y)-potential(x)=d という制約を追加し、矛盾がなければ 
 optional<T> diff(int x, int y)
 ```
 
-同一成分なら potential(y)-potential(x)、非連結なら nullopt。
+同一成分なら $\operatorname{potential}(y)-\operatorname{potential}(x)$、非連結なら nullopt。
 
 **制約**
 
-- 0≤x,y<n
+- $0 \le x,y \lt n$
 
 **計算量**
 
-- 償却 O(α(n))
+- 償却 $O(\alpha(n))$
 
 ## 全体の計算量・メモリ
 
-構築 O(N)、各操作償却 O(α(N))、空間 O(N)。
+構築 $O(N)$、各操作償却 $O(\alpha(N))$、空間 $O(N)$。
 
 ## 使用例
 

@@ -13,7 +13,7 @@ XOR 畳み込み用の Walsh–Hadamard 変換（非正規化）をインプレ�
 void fwht(vector<mint>& a);
 ```
 
-各段で (x,y)→(x+y,x-y)。2回適用すると元のN倍。
+各段で $(x,y)\mapsto(x+y,x-y)$。2回適用すると元のN倍。
 
 **制約**
 
@@ -21,7 +21,7 @@ void fwht(vector<mint>& a);
 
 **計算量**
 
-- O(N log N)、追加空間 O(1)。
+- $O(N \log N)$、追加空間 $O(1)$。
 
 ## 使用例
 

@@ -3,7 +3,7 @@ title: "graph/unweighted_shortest_path.cpp"
 documentation_of: //graph/unweighted_shortest_path.cpp
 ---
 
-BFS により重みなしグラフの s→g の最短経路を復元します。
+BFS により重みなしグラフの $s\to g$ の最短経路を復元します。
 
 `#include "graph/unweighted_shortest_path.cpp"`
 
@@ -21,7 +21,7 @@ vector<int> shortestPath(vector<vector<int>>& G, int s, int g);
 
 **計算量**
 
-- O(N+M)、空間 O(N)。
+- $O(N+M)$、空間 $O(N)$。
 
 ## 使用例
 

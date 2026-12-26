@@ -17,11 +17,11 @@ bool Bellman_ford(const Graph& graph, vector<long long>& distances, int startInd
 
 **制約**
 
-- include 前に Graph（各辺が `.to`, `.cost` を持つ）を定義。distances は空ベクタで渡す（resize は既存値を初期化しない）。INF=2^60。加算が long long に収まること。
+- include 前に Graph（各辺が `.to`, `.cost` を持つ）を定義。distances は空ベクタで渡す（resize は既存値を初期化しない）。$\mathrm{INF}=2^{60}$。加算が long long に収まること。
 
 **計算量**
 
-- O(NM)、空間 O(N+M)。
+- $O(NM)$、空間 $O(N+M)$。
 
 ## 使用例
 

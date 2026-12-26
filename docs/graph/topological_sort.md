@@ -21,7 +21,7 @@ vector<int> topological_sort(const vector<vector<int>>& g);
 
 **計算量**
 
-- O(N log N+M)、空間 O(N)（入力除く）。
+- $O(N \log N+M)$、空間 $O(N)$（入力除く）。
 
 ## 使用例
 

@@ -9,7 +9,7 @@ documentation_of: //data_structure/sparse_table.cpp
 
 ## 共通の制約・注意点
 
-op は結合的・冪等（op(x,x)=x）。0≤l<r≤N。空区間不可。C++20 の bit_width が必要。
+op は結合的・冪等（$\operatorname{op}(x,x)=x$）。$0 \le l \lt r \le N$。空区間不可。C++20 の bit_width が必要。
 
 ## コンストラクタ
 
@@ -21,11 +21,11 @@ explicit sparse_table(const vector<T>& a)
 
 **制約**
 
-- a の長さ N≥0。C++20。
+- a の長さ $N \ge 0$。C++20。
 
 **計算量**
 
-- O(N log(N+1))
+- $O(N \log(N+1))$
 
 ## prod
 
@@ -33,19 +33,19 @@ explicit sparse_table(const vector<T>& a)
 T prod(int l, int r) const
 ```
 
-[l,r) の演算結果。
+$[l,r)$ の演算結果。
 
 **制約**
 
-- 0 ≤ l < r ≤ N
+- $0 \le l \lt r \le N$
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## 全体の計算量・メモリ
 
-構築・空間 O(N log N)、取得 O(1)。
+構築・空間 $O(N \log N)$、取得 $O(1)$。
 
 ## 使用例
 

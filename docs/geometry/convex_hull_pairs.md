@@ -21,7 +21,7 @@ vector<pair<long long, long long>> convex_hull(vector<pair<long long, long long>
 
 **計算量**
 
-- O(N log N)、空間 O(N)。
+- $O(N \log N)$、空間 $O(N)$。
 
 ## 使用例
 

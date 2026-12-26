@@ -25,7 +25,7 @@ LongestCommonPrefixArray(SuffixArray& SA)
 
 **計算量**
 
-- O(N)
+- $O(N)$
 
 ## Build_LCP
 
@@ -41,7 +41,7 @@ LCP 配列を再構築。
 
 **計算量**
 
-- O(N)
+- $O(N)$
 
 ## operator[]
 
@@ -49,15 +49,15 @@ LCP 配列を再構築。
 int operator[](int k) const
 ```
 
-k≥1 では SA[k-1] と SA[k] の LCP 長。k=0 は0。
+$k \ge 1$ では SA[k-1] と SA[k] の LCP 長。$k=0$ は0。
 
 **制約**
 
-- 0≤k<N
+- $0 \le k \lt N$
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## size
 
@@ -73,7 +73,7 @@ LCP 配列長 N。
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## rank
 
@@ -85,15 +85,15 @@ vector<int> rank;
 
 **制約**
 
-- 0≤i<N。
+- $0 \le i \lt N$。
 
 **計算量**
 
-- 参照 O(1)
+- 参照 $O(1)$
 
 ## 全体の計算量・メモリ
 
-構築 O(N)、取得 O(1)、空間 O(N)。
+構築 $O(N)$、取得 $O(1)$、空間 $O(N)$。
 
 ## 使用例
 

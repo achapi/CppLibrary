@@ -9,7 +9,7 @@ documentation_of: //graph/dijkstra.cpp
 
 ## 共通の制約・注意点
 
-全辺重み≥0。始点は有効。未到達距離は numeric_limits<T>::max()/2、par=-1。加算が型の範囲内。
+全辺の重みは $0$ 以上。始点は有効。未到達距離は numeric_limits<T>::max()/2、par=-1。加算が型の範囲内。
 
 ## 型 weighted_graph
 
@@ -38,15 +38,15 @@ pair<vector<T>, vector<int>> dijkstra(const weighted_graph<T>& g, int s);
 
 **制約**
 
-- 0≤s<N、辺の重みは非負、加算が T に収まる。
+- $0 \le s \lt N$、辺の重みは非負、加算が T に収まる。
 
 **計算量**
 
-- O((N+M) log(N+M+1))
+- $O((N+M) \log(N+M+1))$
 
 ## 全体の計算量・メモリ
 
-O((N+M) log(N+M))、空間 O(N+M)。
+$O((N+M) \log(N+M))$、空間 $O(N+M)$。
 
 ## 使用例
 

@@ -3,7 +3,7 @@ title: "data_structure/range_arithmetic_progression_add.cpp"
 documentation_of: //data_structure/range_arithmetic_progression_add.cpp
 ---
 
-区間に一次式 a*i+b を加算する ACL lazy_segtree の使用例。配列の二重累積和を保持して三重累積和の問い合わせを処理します。
+区間に一次式 $ai+b$ を加算する ACL lazy_segtree の使用例。配列の二重累積和を保持して三重累積和の問い合わせを処理します。
 
 このファイルは提出用コード断片です。通常のライブラリとは利用方法が異なります。
 
@@ -25,7 +25,7 @@ struct S { mint sum, idx_sum; int len; };
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## 型 F
 
@@ -33,7 +33,7 @@ struct S { mint sum, idx_sum; int len; };
 struct F { mint a, b; };
 ```
 
-添字 i に a*i+b を加算する作用。
+添字 i に $ai+b$ を加算する作用。
 
 **制約**
 
@@ -41,7 +41,7 @@ struct F { mint a, b; };
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## 関数
 
@@ -61,7 +61,7 @@ ACL lazy_segtree 向けの演算。
 
 **計算量**
 
-- 各 O(1)
+- 各 $O(1)$
 
 ## main
 
@@ -69,7 +69,7 @@ ACL lazy_segtree 向けの演算。
 int main()
 ```
 
-入力 t=1 は A[x] の代入、t=2 は x 項までの二重累積和の和。
+入力 $t=1$ は A[x] の代入、$t=2$ は x 項までの二重累積和の和。
 
 **制約**
 
@@ -77,11 +77,11 @@ int main()
 
 **計算量**
 
-- 初期化 O(N log N)、クエリ O(log N)
+- 初期化 $O(N \log N)$、クエリ $O(\log N)$
 
 ## 全体の計算量・メモリ
 
-初期化 O(N log N)、各クエリ O(log N)、空間 O(N)。
+初期化 $O(N \log N)$、各クエリ $O(\log N)$、空間 $O(N)$。
 
 ## 使用例
 

@@ -9,7 +9,7 @@ documentation_of: //tree/heavy_light_decomposition.cpp
 
 ## 共通の制約・注意点
 
-非空の連結な無向木。経路区間の通知順は u→v の順ではない（非可換演算は方向付き HLD を推奨）。再帰深さ注意。
+非空の連結な無向木。経路区間の通知順は $u\to v$ の順ではない（非可換演算は方向付き HLD を推奨）。再帰深さ注意。
 
 ## コンストラクタ
 
@@ -21,11 +21,11 @@ explicit heavy_light_decomposition(vector<vector<int>> g, int root = 0)
 
 **制約**
 
-- 非空連結無向木、0≤root<N。
+- 非空連結無向木、$0 \le \mathrm{root} \lt N$。
 
 **計算量**
 
-- O(N)
+- $O(N)$
 
 ## lca
 
@@ -37,11 +37,11 @@ int lca(int u, int v) const
 
 **制約**
 
-- 0≤u,v<N
+- $0 \le u,v \lt N$
 
 **計算量**
 
-- O(log(N+1))
+- $O(\log(N+1))$
 
 ## path_query
 
@@ -53,11 +53,11 @@ template <class F> void path_query(int u, int v, F f, bool edge = false) const
 
 **制約**
 
-- 0≤u,v<N。
+- $0 \le u,v \lt N$。
 
 **計算量**
 
-- O(log(N+1)) 回の f 呼び出し
+- $O(\log(N+1))$ 回の f 呼び出し
 
 ## subtree
 
@@ -69,11 +69,11 @@ pair<int, int> subtree(int u, bool edge = false) const
 
 **制約**
 
-- 0≤u<N
+- $0 \le u \lt N$
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## 対応配列
 
@@ -89,11 +89,11 @@ vector<int> in, out, rev;
 
 **計算量**
 
-- 参照 O(1)
+- 参照 $O(1)$
 
 ## 全体の計算量・メモリ
 
-構築 O(N)、lca・path_query O(log N)（f が O(1) の場合）、subtree O(1)、空間 O(N)。
+構築 $O(N)$、lca・path_query $O(\log N)$（f が $O(1)$ の場合）、subtree $O(1)$、空間 $O(N)$。
 
 ## 使用例
 

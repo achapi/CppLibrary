@@ -14,7 +14,7 @@ template <class Seq>
 vector<int> z_algorithm(const Seq& s);
 ```
 
-z[i]=LCP(s,s[i..])、z[0]=N。
+$z_i=\operatorname{LCP}(s,s[i\ldots])$、$z_{0}=N$。
 
 **制約**
 
@@ -22,7 +22,7 @@ z[i]=LCP(s,s[i..])、z[0]=N。
 
 **計算量**
 
-- O(N)、空間 O(N)。
+- $O(N)$、空間 $O(N)$。
 
 ## 使用例
 

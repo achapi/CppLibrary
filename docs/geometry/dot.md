@@ -14,7 +14,7 @@ template <class T>
 T dot(point<T> a, point<T> b);
 ```
 
-ax*bx+ay*by。
+$a_x b_x+a_y b_y$。
 
 **制約**
 
@@ -22,7 +22,7 @@ ax*bx+ay*by。
 
 **計算量**
 
-- O(1)。
+- $O(1)$。
 
 ## 使用例
 

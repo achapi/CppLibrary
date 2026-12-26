@@ -9,7 +9,7 @@ documentation_of: //data_structure/SegmentTreeBeats.cpp
 
 ## 共通の制約・注意点
 
-0≤l≤r≤N。値・和・計算途中が long long 内、値は番兵 ±2^60 を超えないこと。
+$0 \le l \le r \le N$。値・和・計算途中が long long 内、値は番兵 ±$2^{60}$ を超えないこと。
 
 ## コンストラクタ
 
@@ -21,11 +21,11 @@ SegmentTreeBeats(vector<long long> a)
 
 **制約**
 
-- N≥1。
+- $N \ge 1$。
 
 **計算量**
 
-- O(N)
+- $O(N)$
 
 ## chmin
 
@@ -33,11 +33,11 @@ SegmentTreeBeats(vector<long long> a)
 void chmin(int a, int b, long long x)
 ```
 
-区間 [a,b) の各 v を min(v,x) に変更。
+区間 $[a,b)$ の各 v を min(v,x) に変更。
 
 **制約**
 
-- 0 ≤ a ≤ b ≤ N。x は番兵範囲内。
+- $0 \le a \le b \le N$。x は番兵範囲内。
 
 **計算量**
 
@@ -49,11 +49,11 @@ void chmin(int a, int b, long long x)
 void chmax(int a, int b, long long x)
 ```
 
-区間 [a,b) の各 v を max(v,x) に変更。
+区間 $[a,b)$ の各 v を max(v,x) に変更。
 
 **制約**
 
-- 0 ≤ a ≤ b ≤ N。x は番兵範囲内。
+- $0 \le a \le b \le N$。x は番兵範囲内。
 
 **計算量**
 
@@ -65,15 +65,15 @@ void chmax(int a, int b, long long x)
 void add(int a, int b, long long x)
 ```
 
-区間 [a,b) に x を加算。
+区間 $[a,b)$ に x を加算。
 
 **制約**
 
-- 0 ≤ a ≤ b ≤ N。更新後も値・和は表現可能。
+- $0 \le a \le b \le N$。更新後も値・和は表現可能。
 
 **計算量**
 
-- O(log N)
+- $O(\log N)$
 
 ## sum
 
@@ -85,15 +85,15 @@ long long sum(int a, int b)
 
 **制約**
 
-- 0 ≤ a ≤ b ≤ N
+- $0 \le a \le b \le N$
 
 **計算量**
 
-- O(log N)
+- $O(\log N)$
 
 ## 全体の計算量・メモリ
 
-構築・空間 O(N)。加算・和は通常 O(log N)、上下限制約を含む全操作の一般的な償却計算量は O((N+Q) log² N)（単発の最悪は O(N)）。
+構築・空間 $O(N)$。加算・和は通常 $O(\log N)$、上下限制約を含む全操作の一般的な償却計算量は $O((N+Q) \log^2 N)$（単発の最悪は $O(N)$）。
 
 ## 使用例
 

@@ -21,7 +21,7 @@ double f(double x1, double y1, double x2, double y2);
 
 **計算量**
 
-- O(1)。
+- $O(1)$。
 
 ## 使用例
 

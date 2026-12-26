@@ -13,15 +13,15 @@ documentation_of: //math/multiple_zeta.cpp
 void multiple_zeta(vector<mint>& a);
 ```
 
-a[i]←Σ_{i|j,1≤j≤N} 元a[j]（i=1..N）。
+$a_i \gets \sum_{i\mid j,\,1\le j\le N} a_j^{\mathrm{old}}$（$i=1,\ldots,N$）。
 
 **制約**
 
-- a は長さN+1 の vector<mint>、添字0は不変。mint の加算が必要。
+- a は長さ$N+1$ の vector<mint>、添字0は不変。mint の加算が必要。
 
 **計算量**
 
-- O(N log N)、追加空間 O(1)。
+- $O(N \log N)$、追加空間 $O(1)$。
 
 ## 使用例
 

@@ -3,7 +3,7 @@ title: "math/shift_of_sampling_points_of_polynomial.cpp"
 documentation_of: //math/shift_of_sampling_points_of_polynomial.cpp
 ---
 
-f(0),…,f(n-1) から f(c),f(c+1),…,f(c+m-1) を畳み込みでまとめて取得します。
+$f(0),\ldots,f(n-1)$ から $f(c),f(c+1),\ldots,f(c+m-1)$ を畳み込みでまとめて取得します。
 
 `#include "math/shift_of_sampling_points_of_polynomial.cpp"`
 
@@ -17,11 +17,11 @@ m 個の評価値を vector<mint> で返す。
 
 **制約**
 
-- n≥1,m≥0、n≤mod。元多項式の次数<n。mint は ACL の NTT 対応素数法（通常998244353）、畳み込みサイズ制約内。
+- $n \ge 1$,$m \ge 0$、$n \le \mathrm{mod}$。元多項式の次数は $n$ 未満。mint は ACL の NTT 対応素数法（通常998244353）、畳み込みサイズ制約内。
 
 **計算量**
 
-- O((n+m) log(n+m)+(n+m) log mod)（各逆元計算を含む）、空間 O(n+m)。
+- $O((n+m) \log(n+m)+(n+m) \log \mathrm{mod})$（各逆元計算を含む）、空間 $O(n+m)$。
 
 ## 使用例
 

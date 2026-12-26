@@ -25,7 +25,7 @@ vector<pair<char, int>> RLE(string S);
 
 **計算量**
 
-- O(N)
+- $O(N)$
 
 ## RLE（整数列）
 
@@ -41,11 +41,11 @@ template <class T> vector<pair<int, int>> RLE(vector<T> A);
 
 **計算量**
 
-- O(N)
+- $O(N)$
 
 ## 全体の計算量・メモリ
 
-O(N)、空間 O(N)（入力コピー込み）。
+$O(N)$、空間 $O(N)$（入力コピー込み）。
 
 ## 使用例
 

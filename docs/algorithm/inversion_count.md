@@ -14,7 +14,7 @@ template <typename T>
 vector<int> inversion_count(const vector<T>& a);
 ```
 
-`vector<int>` を返す。結果の i 番目は j < i かつ a[j] > a[i] である j の個数。
+`vector<int>` を返す。結果の i 番目は $j \lt i$ かつ $a_{j} \gt a_{i}$ である j の個数。
 
 **制約**
 
@@ -22,7 +22,7 @@ vector<int> inversion_count(const vector<T>& a);
 
 **計算量**
 
-- O(N log N)、空間 O(N)。
+- $O(N \log N)$、空間 $O(N)$。
 
 ## 使用例
 

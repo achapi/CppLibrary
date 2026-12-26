@@ -9,7 +9,7 @@ documentation_of: //math/binomial_coefficient.cpp
 
 ## 共通の制約・注意点
 
-include 前に mint を定義。L! が可逆（通常は素数法）、0≤n≤L。
+include 前に mint を定義。$L!$ が可逆（通常は素数法）、$0 \le n \le L$。
 
 ## コンストラクタ
 
@@ -17,15 +17,15 @@ include 前に mint を定義。L! が可逆（通常は素数法）、0≤n≤L
 Comb()
 ```
 
-L=min(mint::mod()-1,10000000) まで階乗と逆階乗を計算。
+$L=\min(\mathrm{mod}-1,10^7)$ まで階乗と逆階乗を計算。
 
 **制約**
 
-- L! が可逆。mint を事前定義。
+- $L!$ が可逆。mint を事前定義。
 
 **計算量**
 
-- O(L+log mod)
+- $O(L+\log \mathrm{mod})$
 
 ## operator()
 
@@ -33,19 +33,19 @@ L=min(mint::mod()-1,10000000) まで階乗と逆階乗を計算。
 mint operator()(int n, int k) const
 ```
 
-nCk。k<0 または k>n なら0。
+$\binom{n}{k}$。$k \lt 0$ または $k \gt n$ なら0。
 
 **制約**
 
-- 0≤n≤L
+- $0 \le n \le L$
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## 全体の計算量・メモリ
 
-構築 O(L+log mod)、取得 O(1)、空間 O(L)。
+構築 $O(L+\log \mathrm{mod})$、取得 $O(1)$、空間 $O(L)$。
 
 ## 使用例
 

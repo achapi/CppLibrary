@@ -25,7 +25,7 @@ struct xy { double x, y; };
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## cross
 
@@ -41,11 +41,11 @@ pair<double, double> cross(xy p1, xy p2, xy p3, xy p4);
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## 全体の計算量・メモリ
 
-O(1)。
+$O(1)$。
 
 ## 使用例
 

@@ -14,7 +14,7 @@ template <class T>
 tuple<T, int, int, vector<int>> tree_diameter(const vector<vector<pair<int, T>>>& g);
 ```
 
-{直径の重み和, 端点 s, 端点 t, s→t の頂点列}。隣接辺は (to,weight)。
+{直径の重み和, 端点 s, 端点 t, $s\to t$ の頂点列}。隣接辺は (to,weight)。
 
 **制約**
 
@@ -22,7 +22,7 @@ tuple<T, int, int, vector<int>> tree_diameter(const vector<vector<pair<int, T>>>
 
 **計算量**
 
-- O(N)、空間 O(N)。
+- $O(N)$、空間 $O(N)$。
 
 ## 使用例
 

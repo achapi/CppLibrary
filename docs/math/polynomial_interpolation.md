@@ -3,7 +3,7 @@ title: "math/polynomial_interpolation.cpp"
 documentation_of: //math/polynomial_interpolation.cpp
 ---
 
-異なる n 個の評価点から次数 n-1 以下の多項式を復元します。積木と剰余木を使用。
+異なる n 個の評価点から次数 $n-1$ 以下の多項式を復元します。積木と剰余木を使用。
 
 `#include "math/polynomial_interpolation.cpp"`
 
@@ -21,7 +21,7 @@ vector<mint> polynomial_interpolation(const vector<mint>& x, const vector<mint>&
 
 **計算量**
 
-- 畳み込み O(n log n) の場合 O(n log² n) 程度、空間 O(n log n)。
+- 畳み込み $O(n \log n)$ の場合 $O(n \log^2 n)$ 程度、空間 $O(n \log n)$。
 
 ## 使用例
 

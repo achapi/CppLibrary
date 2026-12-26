@@ -9,7 +9,7 @@ documentation_of: //data_structure/dual_segment_tree.cpp
 
 ## 共通の制約・注意点
 
-F はモノイド、composition(f,g) は f∘g（g を先に適用）、id は単位元。0≤l≤r≤N、0≤p<N。値そのものは保持しません。
+F はモノイド、composition(f,g) は f∘g（g を先に適用）、id は単位元。$0 \le l \le r \le N$、$0 \le p \lt N$。値そのものは保持しません。
 
 ## コンストラクタ
 
@@ -21,11 +21,11 @@ dual_segtree<F, composition, id> tr(int N)
 
 **制約**
 
-- N≥0。composition(f,g) は f∘g、id は単位元。
+- $N \ge 0$。composition(f,g) は f∘g、id は単位元。
 
 **計算量**
 
-- O(N+1)
+- $O(N+1)$
 
 ## apply
 
@@ -33,15 +33,15 @@ dual_segtree<F, composition, id> tr(int N)
 void apply(int l, int r, F f)
 ```
 
-半開区間 [l, r) に新しい作用 f を合成します。l = r のときは何もしません。
+半開区間 $[l, r)$ に新しい作用 f を合成します。$l = r$ のときは何もしません。
 
 **制約**
 
-- 0 ≤ l ≤ r ≤ N
+- $0 \le l \le r \le N$
 
 **計算量**
 
-- O(log(N+1))
+- $O(\log(N+1))$
 
 ## get
 
@@ -53,15 +53,15 @@ p に適用された累積作用を返します。
 
 **制約**
 
-- 0 ≤ p < N
+- $0 \le p \lt N$
 
 **計算量**
 
-- O(log(N+1))
+- $O(\log(N+1))$
 
 ## 全体の計算量・メモリ
 
-構築 O(N)、各操作 O(log N)（合成 O(1) 前提）、空間 O(N)。
+構築 $O(N)$、各操作 $O(\log N)$（合成 $O(1)$ 前提）、空間 $O(N)$。
 
 ## 使用例（区間加算）
 

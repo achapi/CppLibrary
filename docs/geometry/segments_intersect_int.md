@@ -21,7 +21,7 @@ bool is_intersect(int x1, int y1, int x2, int y2, int x3, int y3, int x4, int y4
 
 **計算量**
 
-- O(1)。
+- $O(1)$。
 
 ## 使用例
 

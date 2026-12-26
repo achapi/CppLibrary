@@ -9,7 +9,7 @@ documentation_of: //data_structure/ImplicitTreap.cpp
 
 ## 共通の制約・注意点
 
-使用前に mint 型を定義。添字は 0-indexed、区間 [l,r)。挿入は p=N も可。削除は p<N。削除ノードは解放されません。
+使用前に mint 型を定義。添字は 0-indexed、区間 $[l,r)$。挿入は $p=N$ も可。削除は $p \lt N$。削除ノードは解放されません。
 
 ## コンストラクタ
 
@@ -25,7 +25,7 @@ ImplicitTreap(vector<mint> a = {})
 
 **計算量**
 
-- 期待 O(N log(N+1))
+- 期待 $O(N \log(N+1))$
 
 ## insert
 
@@ -33,15 +33,15 @@ ImplicitTreap(vector<mint> a = {})
 void insert(int p, mint x)
 ```
 
-p 番目の直前に x を挿入します。p=N の場合は末尾に追加します。
+p 番目の直前に x を挿入します。$p=N$ の場合は末尾に追加します。
 
 **制約**
 
-- 0 ≤ p ≤ N
+- $0 \le p \le N$
 
 **計算量**
 
-- 期待 O(log(N+1))
+- 期待 $O(\log(N+1))$
 
 ## erase
 
@@ -53,11 +53,11 @@ p 番目を削除します。
 
 **制約**
 
-- 0 ≤ p < N
+- $0 \le p \lt N$
 
 **計算量**
 
-- 期待 O(log(N+1))
+- 期待 $O(\log(N+1))$
 
 ## reverse
 
@@ -65,15 +65,15 @@ p 番目を削除します。
 void reverse(int l, int r)
 ```
 
-区間 [l,r) を反転します。
+区間 $[l,r)$ を反転します。
 
 **制約**
 
-- 0 ≤ l ≤ r ≤ N
+- $0 \le l \le r \le N$
 
 **計算量**
 
-- 期待 O(log(N+1))
+- 期待 $O(\log(N+1))$
 
 ## apply
 
@@ -81,15 +81,15 @@ void reverse(int l, int r)
 void apply(int l, int r, mint a, mint b)
 ```
 
-各 x を a*x+b に更新。
+各 x を $ax+b$ に更新。
 
 **制約**
 
-- 0 ≤ l ≤ r ≤ N
+- $0 \le l \le r \le N$
 
 **計算量**
 
-- 期待 O(log(N+1))
+- 期待 $O(\log(N+1))$
 
 ## prod
 
@@ -101,11 +101,11 @@ mint prod(int l, int r)
 
 **制約**
 
-- 0 ≤ l ≤ r ≤ N
+- $0 \le l \le r \le N$
 
 **計算量**
 
-- 期待 O(log(N+1))
+- 期待 $O(\log(N+1))$
 
 ## size
 
@@ -121,11 +121,11 @@ int size(int p)
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## 全体の計算量・メモリ
 
-構築期待 O(N log N)、各操作期待 O(log N)、空間 O(累計挿入数)。最悪は木の高さに依存。
+構築期待 $O(N \log N)$、各操作期待 $O(\log N)$、空間 $O(\text{累計挿入数})$。最悪は木の高さに依存。
 
 ## 使用例
 

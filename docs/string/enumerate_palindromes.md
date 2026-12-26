@@ -13,7 +13,7 @@ documentation_of: //string/enumerate_palindromes.cpp
 vector<int> enumerate_palindromes(const string& s);
 ```
 
-長さ2N-1の配列。2i は文字 i を中心とする奇数長、2i+1 は文字 i と i+1 の間の偶数長。
+長さ$2N-1$の配列。$2i$ は文字 i を中心とする奇数長、$2i+1$ は文字 i と $i+1$ の間の偶数長。
 
 **制約**
 
@@ -21,7 +21,7 @@ vector<int> enumerate_palindromes(const string& s);
 
 **計算量**
 
-- O(N)、空間 O(N)。
+- $O(N)$、空間 $O(N)$。
 
 ## 使用例
 

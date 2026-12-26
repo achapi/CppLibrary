@@ -21,7 +21,7 @@ vector<int> eratosthenes();
 
 **計算量**
 
-- M=2,000,000 として O(M log M)、空間 O(M)。
+- $M=2{,}000{,}000$ として $O(M \log M)$、空間 $O(M)$。
 
 ## 使用例
 

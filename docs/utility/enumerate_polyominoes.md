@@ -13,7 +13,7 @@ K 個の正方形が辺でつながった固定ポリオミノを全列挙しま
 vector<vector<pair<int, int>>> enumerate(int K);
 ```
 
-各形状を座標の昇順列で返す。K≤0 なら空。
+各形状を座標の昇順列で返す。$K \le 0$ なら空。
 
 **制約**
 
@@ -21,7 +21,7 @@ vector<vector<pair<int, int>>> enumerate(int K);
 
 **計算量**
 
-- P_k を k マスの形状数とすると時間 O(Σ_{k<K} P_k k² log(k P_{k+1})) 程度、空間 O(K P_K) 程度。
+- $P_k$ を k マスの形状数とすると時間 $O(\sum_{k \lt K} P_k k^2 \log(k P_{k+1}))$ 程度、空間 $O(K P_K)$ 程度。
 
 ## 使用例
 

@@ -13,15 +13,15 @@ documentation_of: //math/pow_mod.cpp
 uint64_t pow_mod(uint64_t a, uint64_t n, uint64_t m);
 ```
 
-a^n mod m。
+$a^n \bmod m$。
 
 **制約**
 
-- a,n,m は uint64_t、m>0。__uint128_t 対応環境。
+- a,n,m は uint64_t、$m \gt 0$。__uint128_t 対応環境。
 
 **計算量**
 
-- O(log(n+1))、空間 O(1)。
+- $O(\log(n+1))$、空間 $O(1)$。
 
 ## 使用例
 

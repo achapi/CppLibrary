@@ -21,7 +21,7 @@ void angle_sort(vector<int>& x, vector<int>& y);
 
 **計算量**
 
-- O(N log N)、空間 O(N)。
+- $O(N \log N)$、空間 $O(N)$。
 
 ## 使用例
 

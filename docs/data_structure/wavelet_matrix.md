@@ -9,7 +9,7 @@ documentation_of: //data_structure/wavelet_matrix.cpp
 
 ## 共通の制約・注意点
 
-1≤H≤31、A と x は 0≤値<2^H。0≤L<R≤N、0≤k<R-L。
+$1 \le H \le 31$、A と x は $0\le \text{値}\lt 2^H$。$0 \le L \lt R \le N$、$0 \le k \lt R-L$。
 
 ## コンストラクタ
 
@@ -21,11 +21,11 @@ H ビット整数列から構築。
 
 **制約**
 
-- 1≤H≤31、0≤A[i]<2^H。
+- $1 \le H \le 31$、$0 \le A_{i} \lt 2^H$。
 
 **計算量**
 
-- O(NH)
+- $O(NH)$
 
 ## rank
 
@@ -37,11 +37,11 @@ int rank(int L, int R, int x)
 
 **制約**
 
-- 0≤L<R≤N、0≤x<2^H
+- $0 \le L \lt R \le N$、$0 \le x \lt 2^H$
 
 **計算量**
 
-- O(H)
+- $O(H)$
 
 ## count_less
 
@@ -53,11 +53,11 @@ x より小さい値の個数。
 
 **制約**
 
-- 0≤L<R≤N、0≤x<2^H
+- $0 \le L \lt R \le N$、$0 \le x \lt 2^H$
 
 **計算量**
 
-- O(H)
+- $O(H)$
 
 ## kth_smallest
 
@@ -69,15 +69,15 @@ k 番目に小さい値。k は0-indexed。
 
 **制約**
 
-- 0≤L<R≤N、0≤k<R-L
+- $0 \le L \lt R \le N$、$0 \le k \lt R-L$
 
 **計算量**
 
-- O(H)
+- $O(H)$
 
 ## 全体の計算量・メモリ
 
-構築・空間 O(NH)、各取得 O(H)。
+構築・空間 $O(NH)$、各取得 $O(H)$。
 
 ## 使用例
 

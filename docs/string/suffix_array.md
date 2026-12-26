@@ -25,7 +25,7 @@ SuffixArray()
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## Build_SA
 
@@ -41,7 +41,7 @@ void Build_SA(const string& str)
 
 **計算量**
 
-- O(N log(N+1))
+- $O(N \log(N+1))$
 
 ## operator[]
 
@@ -53,11 +53,11 @@ k 番目の接尾辞の開始位置。
 
 **制約**
 
-- 0≤k<N
+- $0 \le k \lt N$
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## size
 
@@ -73,7 +73,7 @@ int size() const
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## lt_substr
 
@@ -85,11 +85,11 @@ s[si..] が t[ti..] より辞書順で小さいか。
 
 **制約**
 
-- 0≤si≤N、0≤ti≤t.size()。
+- $0 \le \mathrm{si} \le N$、$0\le\mathrm{ti}\le |t|$。
 
 **計算量**
 
-- O(min(N-si,|t|-ti)+1)
+- $O(\min(N-\mathrm{si},|t|-\mathrm{ti})+1)$
 
 ## lower_bound
 
@@ -105,7 +105,7 @@ t 以上の最初の接尾辞のSA上の位置、存在しなければN。
 
 **計算量**
 
-- O((|t|+1) log(N+1))
+- $O((|t|+1) \log(N+1))$
 
 ## lower_upper_bound
 
@@ -121,7 +121,7 @@ t を接頭辞に持つ接尾辞の半開区間。
 
 **計算量**
 
-- O(|t| log(N+1))
+- $O(|t| \log(N+1))$
 
 ## output
 
@@ -137,11 +137,11 @@ void output()
 
 **計算量**
 
-- O(N²)
+- $O(N^2)$
 
 ## 全体の計算量・メモリ
 
-構築 O(N log N)、空間 O(N)、検索 O(|t| log N)、添字取得 O(1)、output O(N²)。
+構築 $O(N \log N)$、空間 $O(N)$、検索 $O(|t| \log N)$、添字取得 $O(1)$、output $O(N^2)$。
 
 ## 使用例
 

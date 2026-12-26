@@ -22,11 +22,11 @@ template <typename U> DualSegTree(const vector<U>& v);
 
 **制約**
 
-- N≥0。T() は加算単位元。
+- $N \ge 0$。T() は加算単位元。
 
 **計算量**
 
-- O(N+1)
+- $O(N+1)$
 
 ## apply
 
@@ -38,11 +38,11 @@ void apply(int l, int r, T val)
 
 **制約**
 
-- 0 ≤ l ≤ r ≤ N
+- $0 \le l \le r \le N$
 
 **計算量**
 
-- O(log(N+1))
+- $O(\log(N+1))$
 
 ## get
 
@@ -54,15 +54,15 @@ p の値を返します。
 
 **制約**
 
-- 0 ≤ p < N
+- $0 \le p \lt N$
 
 **計算量**
 
-- O(log(N+1))
+- $O(\log(N+1))$
 
 ## 全体の計算量・メモリ
 
-構築・空間 O(N)、更新・取得 O(log N)。
+構築・空間 $O(N)$、更新・取得 $O(\log N)$。
 
 ## 使用例
 

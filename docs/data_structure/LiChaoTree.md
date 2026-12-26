@@ -25,7 +25,7 @@ LiChaoTree(vector<long long> x)
 
 **計算量**
 
-- O(M)
+- $O(M)$
 
 ## add_segment
 
@@ -33,15 +33,15 @@ LiChaoTree(vector<long long> x)
 void add_segment(long long l, long long r, long long a, long long b)
 ```
 
-l ≤ 座標 < r の範囲に直線 a*x+b を追加。
+$l \le \text{座標} \lt r$ の範囲に直線 $ax+b$ を追加。
 
 **制約**
 
-- l ≤ r。評価値は long long に収まり INF 未満。
+- $l \le r$。評価値は long long に収まり INF 未満。
 
 **計算量**
 
-- O(log² M)
+- $O(\log^2 M)$
 
 ## add_line
 
@@ -53,11 +53,11 @@ void add_line(int k, int l, int r, Line f)
 
 **制約**
 
-- 全域追加時 k=1,l=0,r=M。
+- 全域追加時 $k=1$,$l=0$,$r=M$。
 
 **計算量**
 
-- O(log M)
+- $O(\log M)$
 
 ## get
 
@@ -73,11 +73,11 @@ p における有効直線の最小値。存在しなければ INF。
 
 **計算量**
 
-- O(log M)
+- $O(\log M)$
 
 ## 全体の計算量・メモリ
 
-M を座標数として構築 O(M)、直線追加・取得 O(log M)、線分追加 O(log² M)、空間 O(M)。
+M を座標数として構築 $O(M)$、直線追加・取得 $O(\log M)$、線分追加 $O(\log^2 M)$、空間 $O(M)$。
 
 ## 使用例
 

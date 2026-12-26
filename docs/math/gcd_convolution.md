@@ -3,7 +3,11 @@ title: "math/gcd_convolution.cpp"
 documentation_of: //math/gcd_convolution.cpp
 ---
 
-c[k]=Σ_{gcd(i,j)=k} a[i]b[j] を正の添字上で求めます。
+正の添字について、次の畳み込みを求めます。
+
+$$
+c_k = \sum_{\gcd(i,j)=k} a_i b_j
+$$
 
 `#include "math/gcd_convolution.cpp"`
 
@@ -17,11 +21,11 @@ vector<mint> gcd_convolution(vector<mint> a, vector<mint> b);
 
 **制約**
 
-- a,b は長さN+1、N≥1。添字1..Nを使い、通常 a[0]=b[0]=0。mint は外部定義。
+- a,b は長さ$N+1$、$N \ge 1$。添字1..Nを使い、通常 $a_0=b_0=0$。mint は外部定義。
 
 **計算量**
 
-- O(N log N)、空間 O(N)。
+- $O(N \log N)$、空間 $O(N)$。
 
 ## 使用例
 

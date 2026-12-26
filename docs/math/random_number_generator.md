@@ -9,7 +9,7 @@ mt19937 を使う競技プログラミング向け疑似乱数生成器です。
 
 ## 共通の制約・注意点
 
-一様整数の範囲は int に収まること。0≤p≤1。AVX2/GCC 固有 pragma があるので対応環境向け。暗号用途には使用しない。
+一様整数の範囲は int に収まること。$0 \le p \le 1$。AVX2/GCC 固有 pragma があるので対応環境向け。暗号用途には使用しない。
 
 ## コンストラクタ
 
@@ -25,7 +25,7 @@ random_device で初期化。
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## seed
 
@@ -42,7 +42,7 @@ void seed(const uint_fast32_t seed_);
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## operator()
 
@@ -52,7 +52,7 @@ int_fast32_t operator()(const int_fast32_t max_);
 int_fast32_t operator()(const int_fast32_t min_, const int_fast32_t max_);
 ```
 
-生の乱数、[0,max_) の一様乱数、両端を含む範囲の一様乱数。max_≤0 の一引数形式では0。
+生の乱数、$[0,\mathrm{max\_})$ の一様乱数、両端を含む範囲の一様乱数。$\mathrm{max\_} \le 0$ の一引数形式では0。
 
 **制約**
 
@@ -60,7 +60,7 @@ int_fast32_t operator()(const int_fast32_t min_, const int_fast32_t max_);
 
 **計算量**
 
-- 期待 O(1)
+- 期待 $O(1)$
 
 ## randBool
 
@@ -73,11 +73,11 @@ bool randBool();
 
 **制約**
 
-- 0≤probability_≤1
+- $0 \le \mathrm{probability\_} \le 1$
 
 **計算量**
 
-- 期待 O(1)
+- 期待 $O(1)$
 
 ## rnd
 
@@ -93,11 +93,11 @@ static thread_local Rand rnd;
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## 全体の計算量・メモリ
 
-乱数1個あたり期待 O(1)、状態空間 O(1)。
+乱数1個あたり期待 $O(1)$、状態空間 $O(1)$。
 
 ## 使用例
 

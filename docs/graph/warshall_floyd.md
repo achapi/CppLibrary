@@ -22,7 +22,7 @@ vector<vector<T>> warshall_floyd(vector<vector<T>> d);
 
 **計算量**
 
-- O(N³)、空間 O(N²)。
+- $O(N^3)$、空間 $O(N^2)$。
 
 ## 使用例
 

@@ -22,7 +22,7 @@ vector<T> の距離配列。辺は (to,cost)。
 
 **計算量**
 
-- O((N+M) log(N+M))、空間 O(N+M)。
+- $O((N+M) \log(N+M))$、空間 $O(N+M)$。
 
 ## 使用例
 

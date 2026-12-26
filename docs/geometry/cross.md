@@ -17,7 +17,7 @@ point<T> の差・積・差分が T に収まること。
 template <class T> T cross(point<T> a, point<T> b);
 ```
 
-ax*by-ay*bx を返します。
+$a_x b_y-a_y b_x$ を返します。
 
 **制約**
 
@@ -25,7 +25,7 @@ ax*by-ay*bx を返します。
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## cross（3点）
 
@@ -33,7 +33,7 @@ ax*by-ay*bx を返します。
 template <class T> T cross(point<T> a, point<T> b, point<T> c);
 ```
 
-(b-a)×(c-a) を返す。符号付き面積の2倍。
+$(b-a)\times(c-a)$ を返す。符号付き面積の2倍。
 
 **制約**
 
@@ -41,11 +41,11 @@ template <class T> T cross(point<T> a, point<T> b, point<T> c);
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## 全体の計算量・メモリ
 
-O(1)。
+$O(1)$。
 
 ## 使用例
 

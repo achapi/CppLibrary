@@ -22,7 +22,7 @@ bool segments_intersect(point<T> a, point<T> b, point<T> c, point<T> d);
 
 **計算量**
 
-- O(1)。
+- $O(1)$。
 
 ## 使用例
 

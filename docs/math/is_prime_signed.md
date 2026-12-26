@@ -13,7 +13,7 @@ long long 向け Miller–Rabin 素数判定。
 bool is_prime(long long N);
 ```
 
-素数なら true。N≤1 は false。
+素数なら true。$N \le 1$ は false。
 
 **制約**
 
@@ -21,7 +21,7 @@ bool is_prime(long long N);
 
 **計算量**
 
-- O(log N) 回の剰余乗算、空間 O(1)。
+- $O(\log N)$ 回の剰余乗算、空間 $O(1)$。
 
 ## 使用例
 

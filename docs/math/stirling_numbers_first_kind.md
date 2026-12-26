@@ -3,7 +3,7 @@ title: "math/stirling_numbers_first_kind.cpp"
 documentation_of: //math/stirling_numbers_first_kind.cpp
 ---
 
-符号なし第一種 Stirling 数を n 固定で全 k 求めます。x(x+1)…(x+n-1) の係数。
+符号なし第一種 Stirling 数を n 固定で全 k 求めます。$x(x+1)\cdots(x+n-1)$ の係数。
 
 `#include "math/stirling_numbers_first_kind.cpp"`
 
@@ -13,15 +13,15 @@ documentation_of: //math/stirling_numbers_first_kind.cpp
 vector<mint> stirling1(int n);
 ```
 
-係数 k が [n k] の vector<mint>、長さn+1。n=0は{1}。
+係数 k が $\genfrac{[}{]}{0pt}{}{n}{k}$ の vector<mint>、長さ$n+1$。$n=0$は{1}。
 
 **制約**
 
-- n≥0、ACL convolution 対応の mint と長さ制約を満たすこと。符号付き版ではない。
+- $n \ge 0$、ACL convolution 対応の mint と長さ制約を満たすこと。符号付き版ではない。
 
 **計算量**
 
-- 高速畳み込みの場合 O(n log² n) 程度、空間 O(n log n) 以下。
+- 高速畳み込みの場合 $O(n \log^2 n)$ 程度、空間 $O(n \log n)$ 以下。
 
 ## 使用例
 

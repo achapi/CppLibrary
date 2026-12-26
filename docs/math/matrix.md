@@ -9,7 +9,7 @@ documentation_of: //math/matrix.cpp
 
 ## 共通の制約・注意点
 
-積は内側次元が一致。累乗・行列式は正方、k≥0。T の T{}=0。行列式は非零要素で割れる体（modint 等）向けで整数除算では一般に不可。
+積は内側次元が一致。累乗・行列式は正方、$k \ge 0$。T の T{}=0。行列式は非零要素で割れる体（modint 等）向けで整数除算では一般に不可。
 
 ## コンストラクタ
 
@@ -17,15 +17,15 @@ documentation_of: //math/matrix.cpp
 matrix(int h = 0, int w = 0)
 ```
 
-h×w 零行列。
+$h \times w$ 零行列。
 
 **制約**
 
-- h,w≥0
+- $h,w \ge 0$
 
 **計算量**
 
-- O(hw+h)
+- $O(hw+h)$
 
 ## operator[]
 
@@ -38,11 +38,11 @@ const vector<T>& operator[](int i) const;
 
 **制約**
 
-- 0≤i<h
+- $0 \le i \lt h$
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## identity
 
@@ -54,11 +54,11 @@ n 次単位行列。
 
 **制約**
 
-- n≥0
+- $n \ge 0$
 
 **計算量**
 
-- O(n²)
+- $O(n^2)$
 
 ## operator*
 
@@ -70,11 +70,11 @@ friend matrix operator*(const matrix& x, const matrix& y);
 
 **制約**
 
-- x.w=y.h。
+- $x_w=y_h$。
 
 **計算量**
 
-- O(x.h*x.w*y.w+x.h*y.w)
+- $O(x_{h} \cdot x_{w} \cdot y_{w}+x_{h} \cdot y_{w})$
 
 ## pow
 
@@ -86,11 +86,11 @@ matrix pow(long long n) const
 
 **制約**
 
-- h=w、n≥0。
+- $h=w$、$n \ge 0$。
 
 **計算量**
 
-- O(h³ log(n+1)+h²)
+- $O(h^3 \log(n+1)+h^2)$
 
 ## determinant
 
@@ -102,15 +102,15 @@ T determinant() const
 
 **制約**
 
-- h=w、非零要素で割れる体。
+- $h=w$、非零要素で割れる体。
 
 **計算量**
 
-- O(h³)
+- $O(h^3)$
 
 ## 全体の計算量・メモリ
 
-h×w の構築 O(hw)、h×k と k×w の積 O(hkw)、正方 n の累乗 O(n³ log(k+1)+n²)、行列式 O(n³)、空間 O(n²)。
+$h \times w$ の構築 $O(hw)$、$h \times k$ と $k \times w$ の積 $O(hkw)$、正方 n の累乗 $O(n^3 \log(k+1)+n^2)$、行列式 $O(n^3)$、空間 $O(n^2)$。
 
 ## 使用例
 

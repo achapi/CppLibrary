@@ -9,7 +9,7 @@ documentation_of: //tree/HLD.cpp
 
 ## 共通の制約・注意点
 
-非空の連結な無向木、g は生存すること。build は一度だけ、k≥0。
+非空の連結な無向木、g は生存すること。build は一度だけ、$k \ge 0$。
 
 ## コンストラクタ
 
@@ -25,7 +25,7 @@ HLD(vector<vector<int>>& g)
 
 **計算量**
 
-- O(N)
+- $O(N)$
 
 ## build
 
@@ -37,11 +37,11 @@ void build(int rt = 0)
 
 **制約**
 
-- 0≤rt<N、1回だけ。
+- $0 \le \mathrm{rt} \lt N$、1回だけ。
 
 **計算量**
 
-- O(N)
+- $O(N)$
 
 ## lca
 
@@ -53,11 +53,11 @@ int lca(int u, int v)
 
 **制約**
 
-- 0≤u,v<N
+- $0 \le u,v \lt N$
 
 **計算量**
 
-- O(log(N+1))
+- $O(\log(N+1))$
 
 ## anc
 
@@ -69,11 +69,11 @@ k個上の祖先。深さを超えれば-1。
 
 **制約**
 
-- 0≤v<N、k≥0。
+- $0 \le v \lt N$、$k \ge 0$。
 
 **計算量**
 
-- O(log(N+1))
+- $O(\log(N+1))$
 
 ## jump
 
@@ -85,11 +85,11 @@ u から v に k 辺進んだ頂点、距離超過なら-1。
 
 **制約**
 
-- 0≤u,v<N、k≥0。
+- $0 \le u,v \lt N$、$k \ge 0$。
 
 **計算量**
 
-- O(log(N+1))
+- $O(\log(N+1))$
 
 ## dist
 
@@ -101,11 +101,11 @@ u,v 間の辺数。
 
 **制約**
 
-- 0≤u,v<N
+- $0 \le u,v \lt N$
 
 **計算量**
 
-- O(log(N+1))
+- $O(\log(N+1))$
 
 ## subtree
 
@@ -117,11 +117,11 @@ pair<int, int> subtree(int v)
 
 **制約**
 
-- 0≤v<N
+- $0 \le v \lt N$
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## path
 
@@ -129,15 +129,15 @@ pair<int, int> subtree(int v)
 template <class F> void path(int u, int v, F f)
 ```
 
-経路順に f(l,r,z) を呼ぶ。z=1なら逆順、0なら順方向。両端含む。
+経路順に f(l,r,z) を呼ぶ。$z=1$なら逆順、0なら順方向。両端含む。
 
 **制約**
 
-- 0≤u,v<N。
+- $0 \le u,v \lt N$。
 
 **計算量**
 
-- O(log(N+1)) 回の f 呼び出し
+- $O(\log(N+1))$ 回の f 呼び出し
 
 ## 対応配列
 
@@ -153,11 +153,11 @@ in[v] は頂点→添字、r[i] は逆写像。
 
 **計算量**
 
-- 参照 O(1)
+- 参照 $O(1)$
 
 ## 全体の計算量・メモリ
 
-構築 O(N)、LCA・距離・祖先・jump・経路分解 O(log N)、subtree O(1)、空間 O(N)。
+構築 $O(N)$、LCA・距離・祖先・jump・経路分解 $O(\log N)$、subtree $O(1)$、空間 $O(N)$。
 
 ## 使用例
 

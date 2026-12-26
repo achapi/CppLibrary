@@ -9,7 +9,7 @@ documentation_of: //geometry/rectangle_union_area.cpp
 
 ## 共通の制約・注意点
 
-l<r,d<u。辺長・積・面積が long long に収まること。ACL が必要。空集合なら0。
+$l \lt r,d \lt u$。辺長・積・面積が long long に収まること。ACL が必要。空集合なら0。
 
 ## 型 Rectangle
 
@@ -17,15 +17,15 @@ l<r,d<u。辺長・積・面積が long long に収まること。ACL が必要�
 struct Rectangle { long long l, d, r, u; };
 ```
 
-長方形 [l,r)×[d,u)。
+長方形 $[l,r)\times[d,u)$。
 
 **制約**
 
-- l<r,d<u。
+- $l \lt r,d \lt u$。
 
 **計算量**
 
-- O(1)
+- $O(1)$
 
 ## area
 
@@ -41,11 +41,11 @@ static long long RectangleUnion::area(vector<Rectangle> a);
 
 **計算量**
 
-- O(N log(N+1))
+- $O(N \log(N+1))$
 
 ## 全体の計算量・メモリ
 
-O(N log N)、空間 O(N)。
+$O(N \log N)$、空間 $O(N)$。
 
 ## 使用例
 

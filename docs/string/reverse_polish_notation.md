@@ -21,7 +21,7 @@ vector<string> RPN(string S);
 
 **計算量**
 
-- O(N)、空間 O(N)。
+- $O(N)$、空間 $O(N)$。
 
 ## 使用例
 

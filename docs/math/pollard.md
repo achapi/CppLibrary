@@ -17,11 +17,11 @@ long long pollard(long long N);
 
 **制約**
 
-- 2≤N≤LLONG_MAX/2 を推奨。y-x+N が long long 内であること。
+- $2 \le N \le \mathrm{LLONG\_MAX}/2$ を推奨。$y-x+N$ が long long 内であること。
 
 **計算量**
 
-- 最小素因数 p に対し期待 O(√p) 回程度の剰余演算、再試行あり。
+- 最小素因数 p に対し期待 $O(\sqrt{p})$ 回程度の剰余演算、再試行あり。
 
 ## 使用例
 

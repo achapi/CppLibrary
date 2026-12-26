@@ -13,7 +13,7 @@ documentation_of: //string/z_algorithm_string.cpp
 vector<int> Zalgorithm(string S);
 ```
 
-各接尾辞と S 全体との LCP 長、z[0]=N。
+各接尾辞と S 全体との LCP 長、$z_{0}=N$。
 
 **制約**
 
@@ -21,7 +21,7 @@ vector<int> Zalgorithm(string S);
 
 **計算量**
 
-- O(N)、空間 O(N)。
+- $O(N)$、空間 $O(N)$。
 
 ## 使用例
 
