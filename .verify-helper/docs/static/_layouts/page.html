@@ -1,0 +1,23 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.data.path %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/library.css' | relative_url }}">
+  {% include mathjax.html %}
+</head>
+<body>
+  <nav aria-label="メイン">
+    <a class="brand" href="{{ '/' | relative_url }}">CppLibrary</a>
+    <a href="{{ '/' | relative_url }}#library">一覧</a>
+    <a href="{{ site.github.repository_url }}">GitHub</a>
+  </nav>
+  <main>
+    {{ content }}
+  </main>
+</body>
+</html>

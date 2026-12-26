@@ -1,0 +1,34 @@
+<h2 id="library">ライブラリ一覧</h2>
+{% for category in page.data.libraryCategories %}
+  <h3>{% case category.name %}
+    {% when "data_structure" %}データ構造
+    {% when "algorithm" %}アルゴリズム
+    {% when "graph" %}グラフ
+    {% when "tree" %}木
+    {% when "math" %}数学
+    {% when "string" %}文字列
+    {% when "geometry" %}幾何
+    {% when "utility" %}ユーティリティ
+    {% when "template" %}テンプレート
+    {% else %}{{ category.name }}
+  {% endcase %}</h3>
+  <ul>
+    {% for item in category.pages %}
+      <li>{{ item.icon }} <a href="{{ item.path | absolute_url }}">{% if item.path contains '.cpp' %}<code>#include "{{ item.path }}"</code>{% else %}{{ item.path }}{% endif %}</a>
+        {% if site.data.labels[item.path] %} {{ site.data.labels[item.path] }}{% elsif item.title != item.path %} {{ item.title | escape }}{% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+{% endfor %}
+
+<h2 id="tests">検証ファイル</h2>
+{% for category in page.data.verificationCategories %}
+  <h3>{{ category.name }}</h3>
+  <ul>
+    {% for item in category.pages %}
+      <li>{{ item.icon }} <a href="{{ item.path | absolute_url }}">{{ item.title | escape }}</a>
+        {% if item.title != item.path %}<small>({{ item.path }})</small>{% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+{% endfor %}

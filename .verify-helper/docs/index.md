@@ -1,5 +1,7 @@
 <p><a href="https://atcoder.jp/users/achapi?contestType=algo"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fatcoder.jp%2Fusers%2Fachapi%2Fhistory%2Fjson&amp;query=%24%5B-1%3A%5D.NewRating&amp;label=AtCoder&amp;color=0000ff" alt="achapi の AtCoder レート"></a></p>
 
+[ライブラリ一覧](#library) ・ [検証ファイル](#tests)
+
 競技プログラミング用の C++ ライブラリです。各ページでコンストラクタ・関数の宣言、仕様、制約、計算量、使用例を確認できます。
 
 ## コピーして利用する
@@ -45,7 +47,3 @@ ACL を使用するライブラリでは、ACL のインクルードパスも指
 - 算術演算、比較、コールバック等は、特記のない限り定数時間と仮定した計算量です。
 - 使用例は原則として単独でコンパイルできるプログラムです。提出用テンプレートなどは必要な部分を選んで利用します。
 - 検証済み・未検証の状態は各ページのアイコンで示されます。使用例の動作確認とアルゴリズムの全ケース検証は別です。
-
-## ライブラリ一覧
-
-下のカテゴリから目的のファイルを選択してください。各ページには API リファレンス、展開済みコード、依存関係、検証問題があります。
