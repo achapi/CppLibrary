@@ -13,11 +13,12 @@ documentation_of: //math/stirling_numbers_first_kind.cpp
 vector<mint> stirling1(int n);
 ```
 
-係数 k が $\genfrac{[}{]}{0pt}{}{n}{k}$ の vector<mint>、長さ$n+1$。$n=0$は{1}。
+係数 k が $\genfrac{[}{]}{0pt}{}{n}{k}$ の `vector<mint>`、長さ$n+1$。$n=0$は{1}。
 
 **制約**
 
-- $n \ge 0$、ACL convolution 対応の mint と長さ制約を満たすこと。符号付き版ではない。
+- $n \ge 0$、ACL convolution 対応の mint と長さ制約を満たすこと。
+- 符号付き版ではない。
 
 **計算量**
 

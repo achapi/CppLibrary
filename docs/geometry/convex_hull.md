@@ -18,7 +18,9 @@ vector<point<T>> convex_hull(vector<point<T>> p, bool include_collinear = false)
 
 **制約**
 
-- point<T> の外積・差にオーバーフローがないこと。重複入力は除去。全点が同一直線上で true の場合、途中の点は往復で重複する。
+- `point<T>` の外積・差にオーバーフローがないこと。
+- 重複入力は除去。
+- 全点が同一直線上で true の場合、途中の点は往復で重複する。
 
 **計算量**
 

@@ -37,7 +37,8 @@ void chmin(int a, int b, long long x)
 
 **制約**
 
-- $0 \le a \le b \le N$。x は番兵範囲内。
+- $0 \le a \le b \le N$。
+- x は番兵範囲内。
 
 **計算量**
 
@@ -53,7 +54,8 @@ void chmax(int a, int b, long long x)
 
 **制約**
 
-- $0 \le a \le b \le N$。x は番兵範囲内。
+- $0 \le a \le b \le N$。
+- x は番兵範囲内。
 
 **計算量**
 
@@ -69,7 +71,8 @@ void add(int a, int b, long long x)
 
 **制約**
 
-- $0 \le a \le b \le N$。更新後も値・和は表現可能。
+- $0 \le a \le b \le N$。
+- 更新後も値・和は表現可能。
 
 **計算量**
 

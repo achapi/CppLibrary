@@ -7,17 +7,25 @@ layout: null
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.data.path %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/uikit@3.5.16/dist/css/uikit.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
   <link rel="stylesheet" href="{{ '/assets/css/library.css' | relative_url }}">
-  {% include mathjax.html %}
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/ace-builds@1.36.5/src-min-noconflict/ace.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/ace-builds@1.36.5/src-min-noconflict/mode-c_cpp.js"></script>
+  <script defer src="{{ '/assets/js/reference.js' | relative_url }}"></script>
 </head>
 <body>
-  <nav aria-label="メイン">
-    <a class="brand" href="{{ '/' | relative_url }}">CppLibrary</a>
-    <a href="{{ '/' | relative_url }}#library">一覧</a>
-    <a href="{{ site.github.repository_url }}">GitHub</a>
+  <nav class="uk-navbar-container uk-navbar" aria-label="メイン">
+    <div class="uk-navbar-left">
+      <a class="uk-navbar-item uk-logo" href="{{ '/' | relative_url }}">CppLibrary</a>
+    </div>
   </nav>
-  <main>
-    {{ content }}
+  <main class="uk-section">
+    <div class="uk-container">
+      {{ content }}
+    </div>
   </main>
 </body>
 </html>

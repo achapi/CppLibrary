@@ -17,7 +17,8 @@ vector<int> enumerate_palindromes(const string& s);
 
 **制約**
 
-- 空文字列は空配列。文字は任意の byte。
+- 空文字列は空配列。
+- 文字は任意の byte。
 
 **計算量**
 

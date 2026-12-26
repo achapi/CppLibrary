@@ -21,7 +21,8 @@ dual_segtree<F, composition, id> tr(int N)
 
 **制約**
 
-- $N \ge 0$。composition(f,g) は f∘g、id は単位元。
+- $N \ge 0$。
+- composition(f,g) は f∘g、id は単位元。
 
 **計算量**
 

@@ -3,11 +3,13 @@ title: "math/xor_convolution.cpp"
 documentation_of: //math/xor_convolution.cpp
 ---
 
-高速 Walsh–Hadamard 変換で次の畳み込みを計算します。
+長さ $N$ の数列 $a, b$ から、排他的論理和による畳み込み
 
 $$
 c_k = \sum_{i\oplus j=k} a_i b_j
 $$
+
+を計算します。
 
 `#include "math/xor_convolution.cpp"`
 
@@ -17,11 +19,13 @@ $$
 vector<mint> xor_convolution(vector<mint> a, vector<mint> b);
 ```
 
-長さNの vector<mint>。
+高速 Walsh–Hadamard 変換を使い、長さ $N$ の `vector<mint>` を返します。
 
 **制約**
 
-- a,b は同じ長さN、Nは正の2冪、Nはmintの法で可逆。
+- $|a|=|b|=N$
+- $N$ は $2$ のべき乗
+- $N$ は `mint` の法で可逆
 
 **計算量**
 

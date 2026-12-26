@@ -17,7 +17,8 @@ $a^n \bmod m$。
 
 **制約**
 
-- a,n,m は uint64_t、$m \gt 0$。__uint128_t 対応環境。
+- a,n,m は uint64_t、$m \gt 0$。
+- __uint128_t 対応環境。
 
 **計算量**
 

@@ -13,11 +13,13 @@ $1 \le i \le n$ における $\lfloor n/i\rfloor$ の異なる値を昇順に列
 vector<long long> enumerate_quotients(long long n);
 ```
 
-vector<long long>。
+`vector<long long>`。
 
 **制約**
 
-- $n \ge 0$。$n=0$ は空。sqrtl の丸めや計算量を考慮して現実的な n で使う。
+- $n \ge 0$。
+- $n=0$ は空。
+- sqrtl の丸めや計算量を考慮して現実的な n で使う。
 
 **計算量**
 

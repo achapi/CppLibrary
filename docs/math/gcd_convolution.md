@@ -3,11 +3,13 @@ title: "math/gcd_convolution.cpp"
 documentation_of: //math/gcd_convolution.cpp
 ---
 
-正の添字について、次の畳み込みを求めます。
+長さ $N+1$ の数列 $a, b$ から、最大公約数による畳み込み
 
 $$
 c_k = \sum_{\gcd(i,j)=k} a_i b_j
 $$
+
+を計算します。
 
 `#include "math/gcd_convolution.cpp"`
 
@@ -17,11 +19,14 @@ $$
 vector<mint> gcd_convolution(vector<mint> a, vector<mint> b);
 ```
 
-同じ長さの vector<mint> を返す。添字0は演算の対象外で a[0] がそのまま残る。
+$1 \le k \le N$ に対する $c_k$ を長さ $N+1$ の `vector<mint>` で返します。添字 $0$ は計算対象外で、$c_0=a_0$ です。
 
 **制約**
 
-- a,b は長さ$N+1$、$N \ge 1$。添字1..Nを使い、通常 $a_0=b_0=0$。mint は外部定義。
+- $N \ge 1$
+- $|a|=|b|=N+1$
+- 通常は $a_0=b_0=0$ とします。
+- `mint` をあらかじめ定義してください。
 
 **計算量**
 

@@ -22,7 +22,8 @@ template <typename U> DualSegTree(const vector<U>& v);
 
 **制約**
 
-- $N \ge 0$。T() は加算単位元。
+- $N \ge 0$。
+- T() は加算単位元。
 
 **計算量**
 

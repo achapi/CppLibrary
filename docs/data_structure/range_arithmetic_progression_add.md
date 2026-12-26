@@ -73,7 +73,8 @@ int main()
 
 **制約**
 
-- N,Q とクエリを入力。x は1-indexed。
+- N,Q とクエリを入力。
+- x は1-indexed。
 
 **計算量**
 

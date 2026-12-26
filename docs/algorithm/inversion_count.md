@@ -18,7 +18,9 @@ vector<int> inversion_count(const vector<T>& a);
 
 **制約**
 
-- T は大小比較可能。同値は転倒に含めません。ACL の Fenwick Tree を使用します。
+- T は大小比較可能。
+- 同値は転倒に含めません。
+- ACL の Fenwick Tree を使用します。
 
 **計算量**
 

@@ -14,11 +14,12 @@ template <class T>
 vector<T> Dijkstra(vector<vector<pair<int, T>>>& G, int s);
 ```
 
-vector<T> の距離配列。辺は (to,cost)。
+`vector<T>` の距離配列。辺は (to,cost)。
 
 **制約**
 
-- T は 1e18 と全計算が表現可能な型（long long 等）。辺重み非負、距離は INF 未満。
+- T は 1e18 と全計算が表現可能な型（long long 等）。
+- 辺重み非負、距離は INF 未満。
 
 **計算量**
 

@@ -9,7 +9,7 @@ documentation_of: //geometry/cross.cpp
 
 ## 共通の制約・注意点
 
-point<T> の差・積・差分が T に収まること。
+`point<T>` の差・積・差分が T に収まること。
 
 ## cross（ベクトル）
 

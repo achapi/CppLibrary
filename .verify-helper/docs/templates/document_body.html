@@ -7,7 +7,7 @@
 <p>ライブラリ内の依存ファイルは展開済みです。使用例にある標準ヘッダ・型定義などの後に貼り付けて使えます。</p>
 {% endif %}
 <p>
-    <button type="button" id="expanded-copy" disabled>コードをコピー</button>
+    <button class="uk-button uk-button-primary" type="button" id="expanded-copy" disabled>コードをコピー</button>
     <a href="{{ '/bundled/' | append: page.data.path | relative_url }}" download>ソースをダウンロード</a>
     <span id="copy-status" role="status" aria-live="polite"></span>
 </p>
@@ -20,10 +20,10 @@
 {% endif %}
 
 {% if page.data.dependsOn.size != 0 %}
-    <h2>Depends on</h2>
+    <h2>依存先</h2>
     <ul>
     {% for item in page.data._extendedDependsOn %}
-        <li><a href="{{ item.path | absolute_url }}">{{ item.icon }} {{ item.title }}
+        <li><a href="{{ item.path | append: '.html' | relative_url }}">{{ item.icon }} {{ item.title }}
             {% if item.title != item.path %}<small>({{ item.path }})</small>{% endif %}
         </a></li>
     {% endfor %}
@@ -32,10 +32,10 @@
 
 
 {% if page.data.requiredBy.size != 0 %}
-    <h2>Required by</h2>
+    <h2>このライブラリを使うファイル</h2>
     <ul>
     {% for item in page.data._extendedRequiredBy %}
-        <li><a href="{{ item.path | absolute_url }}">{{ item.icon }} {{ item.title }}
+        <li><a href="{{ item.path | append: '.html' | relative_url }}">{{ item.icon }} {{ item.title }}
             {% if item.title != item.path %}<small>({{ item.path }})</small>{% endif %}
         </a></li>
     {% endfor %}
@@ -44,10 +44,10 @@
 
 
 {% if page.data.verifiedWith.size != 0 %}
-    <h2>Verified with</h2>
+    <h2>検証問題</h2>
     <ul>
     {% for item in page.data._extendedVerifiedWith %}
-        <li><a href="{{ item.path | absolute_url }}">{{ item.icon }} {{ item.title }}
+        <li><a href="{{ item.path | append: '.html' | relative_url }}">{{ item.icon }} {{ item.title }}
             {% if item.title != item.path %}<small>({{ item.path }})</small>{% endif %}
         </a></li>
     {% endfor %}

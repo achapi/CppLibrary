@@ -37,7 +37,8 @@ static long long RectangleUnion::area(vector<Rectangle> a);
 
 **制約**
 
-- 辺長・面積と中間積が long long に収まる。ACL が必要。
+- 辺長・面積と中間積が long long に収まる。
+- ACL が必要。
 
 **計算量**
 

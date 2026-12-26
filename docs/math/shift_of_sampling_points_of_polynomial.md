@@ -13,11 +13,13 @@ $f(0),\ldots,f(n-1)$ から $f(c),f(c+1),\ldots,f(c+m-1)$ を畳み込みでま�
 vector<mint> shift_of_sampling_points(const vector<mint>& f, mint c, int m);
 ```
 
-m 個の評価値を vector<mint> で返す。
+m 個の評価値を `vector<mint>` で返す。
 
 **制約**
 
-- $n \ge 1$,$m \ge 0$、$n \le \mathrm{mod}$。元多項式の次数は $n$ 未満。mint は ACL の NTT 対応素数法（通常998244353）、畳み込みサイズ制約内。
+- $n \ge 1$,$m \ge 0$、$n \le \mathrm{mod}$。
+- 元多項式の次数は $n$ 未満。
+- mint は ACL の NTT 対応素数法（通常998244353）、畳み込みサイズ制約内。
 
 **計算量**
 

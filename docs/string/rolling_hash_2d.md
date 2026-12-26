@@ -37,7 +37,8 @@ long long get(int x1, int y1, int x2, int y2) const
 
 **制約**
 
-- $0\le x_1\le x_2\le H$、$0\le y_1\le y_2\le W$。同じ形状の領域を比較する。
+- $0\le x_1\le x_2\le H$、$0\le y_1\le y_2\le W$。
+- 同じ形状の領域を比較する。
 
 **計算量**
 

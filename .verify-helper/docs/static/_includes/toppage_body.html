@@ -14,7 +14,7 @@
   {% endcase %}</h3>
   <ul>
     {% for item in category.pages %}
-      <li>{{ item.icon }} <a href="{{ item.path | absolute_url }}">{% if item.path contains '.cpp' %}<code>#include "{{ item.path }}"</code>{% else %}{{ item.path }}{% endif %}</a>
+      <li><a href="{{ item.path | append: '.html' | relative_url }}">{% if item.path contains '.cpp' %}<code>#include "{{ item.path }}"</code>{% else %}{{ item.path }}{% endif %}</a>
         {% if site.data.labels[item.path] %} {{ site.data.labels[item.path] }}{% elsif item.title != item.path %} {{ item.title | escape }}{% endif %}
       </li>
     {% endfor %}
@@ -26,7 +26,7 @@
   <h3>{{ category.name }}</h3>
   <ul>
     {% for item in category.pages %}
-      <li>{{ item.icon }} <a href="{{ item.path | absolute_url }}">{{ item.title | escape }}</a>
+      <li>{{ item.icon }} <a href="{{ item.path | append: '.html' | relative_url }}">{{ item.title | escape }}</a>
         {% if item.title != item.path %}<small>({{ item.path }})</small>{% endif %}
       </li>
     {% endfor %}

@@ -13,11 +13,14 @@ documentation_of: //math/polynomial_interpolation.cpp
 vector<mint> polynomial_interpolation(const vector<mint>& x, const vector<mint>& y);
 ```
 
-係数の昇冪順の vector<mint>（空入力なら空）。末尾0が省略され得る。
+係数の昇冪順の `vector<mint>`（空入力なら空）。末尾0が省略され得る。
 
 **制約**
 
-- x,y は同じ長さ。x は法上で相異なる。mint は NTT 対応の ACL static_modint（通常998244353）、畳み込みの長さ制約内。formal_power_series.cpp を利用。
+- x,y は同じ長さ。
+- x は法上で相異なる。
+- mint は NTT 対応の ACL static_modint（通常998244353）、畳み込みの長さ制約内。
+- formal_power_series.cpp を利用。
 
 **計算量**
 

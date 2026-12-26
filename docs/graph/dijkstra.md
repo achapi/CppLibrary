@@ -9,7 +9,7 @@ documentation_of: //graph/dijkstra.cpp
 
 ## 共通の制約・注意点
 
-全辺の重みは $0$ 以上。始点は有効。未到達距離は numeric_limits<T>::max()/2、par=-1。加算が型の範囲内。
+全辺の重みは $0$ 以上。始点は有効。未到達距離は `numeric_limits<T>`::max()/2、par=-1。加算が型の範囲内。
 
 ## 型 weighted_graph
 

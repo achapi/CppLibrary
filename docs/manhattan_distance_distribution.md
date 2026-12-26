@@ -13,11 +13,14 @@ $n \times m$ の格子内の点の組について、マンハッタン距離ご�
 vector<mint> manhattan_distance_distribution(int n, int m);
 ```
 
-長さ $n+m-1$ の vector<mint>。res[d] が距離 d の組数、$\mathrm{res}[0]=nm$。
+長さ $n+m-1$ の `vector<mint>`。res[d] が距離 d の組数、$\mathrm{res}[0]=nm$。
 
 **制約**
 
-- $n,m \ge 1$。外部 mint を定義。2 と 6 の逆元が存在する法。int の中間計算が範囲内。
+- $n,m \ge 1$。
+- 外部 mint を定義。
+- 2 と 6 の逆元が存在する法。
+- int の中間計算が範囲内。
 
 **計算量**
 

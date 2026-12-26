@@ -3,7 +3,7 @@ title: "geometry/convex_hull_pairs.cpp"
 documentation_of: //geometry/convex_hull_pairs.cpp
 ---
 
-pair<long long,long long> で表す凸包を求めます。辺上の中間点を除きます。
+`pair<long long,long long>` で表す凸包を求めます。辺上の中間点を除きます。
 
 `#include "geometry/convex_hull_pairs.cpp"`
 
@@ -17,7 +17,8 @@ vector<pair<long long, long long>> convex_hull(vector<pair<long long, long long>
 
 **制約**
 
-- 座標差が long long、外積が __int128 に収まること。空入力可。
+- 座標差が long long、外積が __int128 に収まること。
+- 空入力可。
 
 **計算量**
 

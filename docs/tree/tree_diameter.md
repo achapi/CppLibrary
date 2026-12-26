@@ -18,7 +18,9 @@ tuple<T, int, int, vector<int>> tree_diameter(const vector<vector<pair<int, T>>>
 
 **制約**
 
-- 非空の連結無向木、非負重み。T に -1 を番兵として表せること。加算が型内に収まること。
+- 非空の連結無向木、非負重み。
+- T に -1 を番兵として表せること。
+- 加算が型内に収まること。
 
 **計算量**
 

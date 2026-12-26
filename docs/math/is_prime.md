@@ -17,7 +17,8 @@ bool is_prime(uint64_t n);
 
 **制約**
 
-- $0 \le n \lt 2^{64}$。符号付き版と同時にインクルードする場合は、引数を `uint64_t` または `long long` に明示して呼び出す。C++20 (countr_zero)、__uint128_t 対応環境。
+- $0 \le n \lt 2^{64}$。
+- 符号付き版と同時にインクルードする場合は、引数を `uint64_t` または `long long` に明示して呼び出す。C++20 (countr_zero)、__uint128_t 対応環境。
 
 **計算量**
 

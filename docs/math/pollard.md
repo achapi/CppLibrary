@@ -17,7 +17,8 @@ long long pollard(long long N);
 
 **制約**
 
-- $2 \le N \le \mathrm{LLONG\_MAX}/2$ を推奨。$y-x+N$ が long long 内であること。
+- $2 \le N \le \mathrm{LLONG\_MAX}/2$ を推奨。
+- $y-x+N$ が long long 内であること。
 
 **計算量**
 

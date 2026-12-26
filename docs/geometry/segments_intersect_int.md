@@ -17,7 +17,9 @@ bool is_intersect(int x1, int y1, int x2, int y2, int x3, int y3, int x4, int y4
 
 **制約**
 
-- 外積や距離の二乗を int で計算する箇所があるため小さい座標限定。距離比較に double を使う。大きな座標や厳密な判定では segments_intersect.cpp を推奨。
+- 外積や距離の二乗を int で計算する箇所があるため小さい座標限定。
+- 距離比較に double を使う。
+- 大きな座標や厳密な判定では segments_intersect.cpp を推奨。
 
 **計算量**
 

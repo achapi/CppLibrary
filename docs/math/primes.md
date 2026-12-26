@@ -13,7 +13,7 @@ documentation_of: //math/primes.cpp
 vector<int> primes(int n);
 ```
 
-昇順の vector<int>。
+昇順の `vector<int>`。
 
 **制約**
 

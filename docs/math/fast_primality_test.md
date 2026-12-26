@@ -17,7 +17,9 @@ bool is_prime(long long N);
 
 **制約**
 
-- $N \ge 1$（負数や0を入力しない）。__int128_t を使う。同名の is_prime_signed.cpp と併用不可。
+- $N \ge 1$（負数や0を入力しない）。
+- __int128_t を使う。
+- 同名の is_prime_signed.cpp と併用不可。
 
 **計算量**
 

@@ -13,11 +13,12 @@ documentation_of: //math/fast_prime_factorization.cpp
 vector<long long> prime_factorize(long long N);
 ```
 
-素因数を重複込みで昇順の vector<long long> に返す。
+素因数を重複込みで昇順の `vector<long long>` に返す。
 
 **制約**
 
-- $1 \le N \le \mathrm{LLONG\_MAX}/2$ を推奨（pollard.cpp の $y-x+N$ がオーバーフローしないこと）。1は空。
+- $1 \le N \le \mathrm{LLONG\_MAX}/2$ を推奨（pollard.cpp の $y-x+N$ がオーバーフローしないこと）。
+- 1は空。
 
 **計算量**
 

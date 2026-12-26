@@ -18,7 +18,10 @@ vector<vector<T>> warshall_floyd(vector<vector<T>> d);
 
 **制約**
 
-- 正方行列、対角0、辺なしは numeric_limits<T>::max()/2 とする。負閉路がないこと（検出・伝播なし）。足し算が型の範囲内。in-place 版と同名。
+- 正方行列、対角0、辺なしは `numeric_limits<T>`::max()/2 とする。
+- 負閉路がないこと（検出・伝播なし）。
+- 足し算が型の範囲内。
+- in-place 版と同名。
 
 **計算量**
 

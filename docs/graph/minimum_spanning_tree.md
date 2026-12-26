@@ -18,7 +18,9 @@ pair<T, vector<int>> kruskal(int n, const vector<tuple<T, int, int>>& edges);
 
 **制約**
 
-- 無向グラフ、頂点 $0,\ldots,n-1$。T は順序と加算、T{}=0。ACL dsu が必要。
+- 無向グラフ、頂点 $0,\ldots,n-1$。
+- T は順序と加算、T{}=0。
+- ACL dsu が必要。
 
 **計算量**
 

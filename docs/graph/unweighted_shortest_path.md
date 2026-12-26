@@ -17,7 +17,8 @@ vector<int> shortestPath(vector<vector<int>>& G, int s, int g);
 
 **制約**
 
-- 頂点番号は有効。G は隣接リスト、有向・無向どちらも可。
+- 頂点番号は有効。
+- G は隣接リスト、有向・無向どちらも可。
 
 **計算量**
 

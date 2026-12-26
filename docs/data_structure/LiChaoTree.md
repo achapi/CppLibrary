@@ -37,7 +37,8 @@ $l \le \text{座標} \lt r$ の範囲に直線 $ax+b$ を追加。
 
 **制約**
 
-- $l \le r$。評価値は long long に収まり INF 未満。
+- $l \le r$。
+- 評価値は long long に収まり INF 未満。
 
 **計算量**
 

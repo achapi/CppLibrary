@@ -3,7 +3,7 @@ title: "math/formal_power_series.cpp"
 documentation_of: //math/formal_power_series.cpp
 ---
 
-多項式・形式的冪級数を係数の昇冪順で保持する vector<T> 派生型。乗算は利用者が設定します。
+多項式・形式的冪級数を係数の昇冪順で保持する `vector<T>` 派生型。乗算は利用者が設定します。
 
 `#include "math/formal_power_series.cpp"`
 
@@ -17,7 +17,7 @@ T は体に相当する型（通常 modint）。除算・積分で必要な逆�
 template <typename T> struct FormalPowerSeries : vector<T>;
 ```
 
-vector<T> と同様に構築し、係数は昇冪順。以下 P=FormalPowerSeries<T>。
+`vector<T>` と同様に構築し、係数は昇冪順。以下 P=`FormalPowerSeries<T>`。
 
 **制約**
 
@@ -34,7 +34,7 @@ static void set_fft(MULT f);
 static MULT& get_mult();
 ```
 
-MULT=function<P(P,P)> を型ごとに登録・取得。
+MULT=`function<P(P,P)>` を型ごとに登録・取得。
 
 **制約**
 
@@ -171,7 +171,8 @@ $fg \equiv 1 \pmod{x^{\mathrm{deg}}}$ となる g。
 
 **制約**
 
-- 非空、定数項可逆。$\mathrm{deg}=-1$ または $\mathrm{deg} \ge 1$。
+- 非空、定数項可逆。
+- $\mathrm{deg}=-1$ または $\mathrm{deg} \ge 1$。
 
 **計算量**
 
@@ -219,7 +220,8 @@ P sqrt(int deg = -1) const
 
 **制約**
 
-- 先頭の非零係数が1、2 が可逆、非空。一般の平方根の判定は非対応。
+- 先頭の非零係数が1、2 が可逆、非空。
+- 一般の平方根の判定は非対応。
 
 **計算量**
 
@@ -235,7 +237,8 @@ P pow(int64_t k, int deg = -1) const
 
 **制約**
 
-- $k \ge 0$、$i \cdot k$ が表現可能。零級数の0乗や元の長さを超える精度には注意。
+- $k \ge 0$、$i \cdot k$ が表現可能。
+- 零級数の0乗や元の長さを超える精度には注意。
 
 **計算量**
 

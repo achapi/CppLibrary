@@ -13,11 +13,12 @@ documentation_of: //math/sieve_of_eratosthenes.cpp
 vector<int> eratosthenes();
 ```
 
-2,000,000 以下の素数の昇順 vector<int>。
+2,000,000 以下の素数の昇順 `vector<int>`。
 
 **制約**
 
-- 引数なし。上限を変えるには実装の MAX を変更。
+- 引数なし。
+- 上限を変えるには実装の MAX を変更。
 
 **計算量**
 

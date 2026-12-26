@@ -17,7 +17,8 @@ vector<vector<vector<int>>> enumerateKPersonGroups(int N, int K);
 
 **制約**
 
-- $K \ge 1$、$N \ge 0$、N は K の倍数。全解保持のため N は小さくすること。
+- $K \ge 1$、$N \ge 0$、N は K の倍数。
+- 全解保持のため N は小さくすること。
 
 **計算量**
 

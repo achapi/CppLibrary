@@ -21,7 +21,8 @@ explicit sparse_table(const vector<T>& a)
 
 **制約**
 
-- a の長さ $N \ge 0$。C++20。
+- a の長さ $N \ge 0$。
+- C++20。
 
 **計算量**
 

@@ -17,7 +17,8 @@ vector<int> topological_sort(const vector<vector<int>>& g);
 
 **制約**
 
-- 隣接リストは有効な頂点番号。空グラフも結果は空。
+- 隣接リストは有効な頂点番号。
+- 空グラフも結果は空。
 
 **計算量**
 

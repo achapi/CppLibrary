@@ -17,7 +17,8 @@ vector<int> Zalgorithm(string S);
 
 **制約**
 
-- 非空文字列。空も扱う場合は汎用 z_algorithm.cpp を使用。
+- 非空文字列。
+- 空も扱う場合は汎用 z_algorithm.cpp を使用。
 
 **計算量**
 

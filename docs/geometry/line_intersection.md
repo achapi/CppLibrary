@@ -37,7 +37,8 @@ pair<double, double> cross(xy p1, xy p2, xy p3, xy p4);
 
 **制約**
 
-- p1≠p3、p2≠p4。浮動小数点誤差に注意。
+- p1≠p3、p2≠p4。
+- 浮動小数点誤差に注意。
 
 **計算量**
 

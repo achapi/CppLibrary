@@ -17,7 +17,9 @@ void fwht(vector<mint>& a);
 
 **制約**
 
-- 長さNは正の2冪。include 前に mint を定義。逆変換には N の逆元が必要。
+- 長さNは正の2冪。
+- include 前に mint を定義。
+- 逆変換には N の逆元が必要。
 
 **計算量**
 

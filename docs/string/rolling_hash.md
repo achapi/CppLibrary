@@ -37,7 +37,9 @@ long long get(int l, int r) const
 
 **制約**
 
-- $0 \le l \le r \le N$。同じ長さの区間で比較する。衝突あり。
+- $0 \le l \le r \le N$。
+- 同じ長さの区間で比較する。
+- 衝突あり。
 
 **計算量**
 

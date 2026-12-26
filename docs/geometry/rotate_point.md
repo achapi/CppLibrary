@@ -17,7 +17,8 @@ pair<double, double> affine2D(double t, double x, double y, double a = 0, double
 
 **制約**
 
-- double。丸め誤差あり。
+- double。
+- 丸め誤差あり。
 
 **計算量**
 
