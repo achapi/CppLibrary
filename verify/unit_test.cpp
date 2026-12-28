@@ -5,6 +5,7 @@ using namespace std;
 #include "data_structure/binary_trie.cpp"
 #include "string/z_algorithm.cpp"
 #include "graph/warshall_floyd.cpp"
+#include "data_structure/wide_bit.cpp"
 #include "data_structure/dual_segment_tree.cpp"
 #include "data_structure/mo.cpp"
 #include "data_structure/weighted_union_find.cpp"
@@ -30,6 +31,28 @@ long long identity(){
 }
 
 int main(){
+	assert(WideBIT(0).sum(0) == 0);
+	for (int n : {1, 15, 16, 17, 255, 256, 257, 4095, 4096, 4097, 200000}){
+		WideBIT bit(n);
+		atcoder::fenwick_tree<int> ref(n);
+		mt19937 rng(n);
+		for (int i = 0; i < 1000; i++){
+			int k = (i == 0 ? 0 : i == 1 ? n - 1 : (int) (rng() % n));
+			int x = (int) (rng() % 201) - 100;
+			bit.add(k, x);
+			ref.add(k, x);
+			int l = rng() % (n + 1), r = rng() % (n + 1);
+			if (l > r){
+				swap(l, r);
+			}
+			assert(bit.sum(r) == ref.sum(0, r));
+			assert(bit.sum(l, r) == ref.sum(l, r));
+			assert(bit.sum(n) == ref.sum(0, n));
+		}
+		WideBIT copy = bit;
+		copy.add(0, 1);
+		assert(copy.sum(n) == bit.sum(n) + 1);
+	}
 	binary_trie<unsigned, 32> bt;
 	bt.add(5, 2);
 	bt.add(1u << 31);

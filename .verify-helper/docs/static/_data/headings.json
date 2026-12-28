@@ -7,6 +7,7 @@
   "data_structure/SegmentTreeBeats.cpp": "Segment Tree Beats",
   "data_structure/binary_trie.cpp": "Binary Trie",
   "data_structure/coordinate_compression_2d.cpp": "Coordinate Compression 2D",
+  "data_structure/wide_bit.cpp": "Wide BIT",
   "data_structure/dual_segment_tree.cpp": "Dual Segment Tree",
   "data_structure/mo.cpp": "Mo",
   "data_structure/point_add_rectangle_sum.cpp": "Point Add Rectangle Sum",

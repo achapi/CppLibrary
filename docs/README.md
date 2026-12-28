@@ -17,6 +17,7 @@
 - [Segment Tree Beats](data_structure/SegmentTreeBeats.md) — `data_structure/SegmentTreeBeats.cpp`
 - [Binary Trie](data_structure/binary_trie.md) — `data_structure/binary_trie.cpp`
 - [二次元座標圧縮](data_structure/coordinate_compression_2d.md) — `data_structure/coordinate_compression_2d.cpp`
+- [Wide BIT](data_structure/wide_bit.md) — `data_structure/wide_bit.cpp`
 - [Dual Segment Tree](data_structure/dual_segment_tree.md) — `data_structure/dual_segment_tree.cpp`
 - [Mo's Algorithm](data_structure/mo.md) — `data_structure/mo.cpp`
 - [点加算・長方形和](data_structure/point_add_rectangle_sum.md) — `data_structure/point_add_rectangle_sum.cpp`

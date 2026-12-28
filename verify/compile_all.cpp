@@ -3,6 +3,7 @@
 #include <atcoder/all>
 using namespace std;
 #include "data_structure/binary_trie.cpp"
+#include "data_structure/wide_bit.cpp"
 #include "data_structure/dual_segment_tree.cpp"
 #include "data_structure/mo.cpp"
 #include "data_structure/sparse_table.cpp"

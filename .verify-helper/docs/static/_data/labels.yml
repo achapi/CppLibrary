@@ -6,6 +6,7 @@ data_structure/LiChaoTree_online.cpp: Li Chao Tree（オンライン版）
 data_structure/SegmentTreeBeats.cpp: Segment Tree Beats
 data_structure/binary_trie.cpp: Binary Trie
 data_structure/coordinate_compression_2d.cpp: 二次元座標圧縮
+data_structure/wide_bit.cpp: Wide BIT
 data_structure/dual_segment_tree.cpp: Dual Segment Tree
 data_structure/mo.cpp: Mo's Algorithm
 data_structure/point_add_rectangle_sum.cpp: 点加算・長方形和
