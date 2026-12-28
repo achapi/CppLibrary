@@ -32,6 +32,27 @@ long long identity(){
 
 int main(){
 	assert(WideBIT(0).sum(0) == 0);
+	assert(WideBIT<long long>(0).sum(0) == 0);
+	for (int n : {1, 7, 8, 9, 63, 64, 65, 511, 512, 513, 4096, 32768, 200000}){
+		WideBIT<long long> bit(n);
+		atcoder::fenwick_tree<long long> ref(n);
+		mt19937 rng(n);
+		bit.add(n - 1, 1LL << 40);
+		ref.add(n - 1, 1LL << 40);
+		assert(bit.sum(n - 1, n) == (1LL << 40));
+		for (int i = 0; i < 1000; i++){
+			int k = rng() % n;
+			long long x = ((int) (rng() % 201) - 100) * (1LL << 32) + i;
+			bit.add(k, x);
+			ref.add(k, x);
+			int l = rng() % (n + 1), r = rng() % (n + 1);
+			if (l > r){
+				swap(l, r);
+			}
+			assert(bit.sum(l, r) == ref.sum(l, r));
+			assert(bit.sum(n) == ref.sum(0, n));
+		}
+	}
 	for (int n : {1, 15, 16, 17, 255, 256, 257, 4095, 4096, 4097, 200000}){
 		WideBIT bit(n);
 		atcoder::fenwick_tree<int> ref(n);

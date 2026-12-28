@@ -1,19 +1,23 @@
 // https://github.com/achapi/CppLibrary
+template <class T = int>
 struct WideBIT {
 private:
-	static constexpr int b = 4, B = 1 << b;
-	using vec = unsigned int __attribute__((vector_size(32)));
+	static_assert(is_same_v<T, int> or is_same_v<T, long long>);
+	using U = make_unsigned_t<T>;
+	typedef U vec __attribute__((vector_size(32)));
+	static constexpr int b = sizeof(T) == 4 ? 4 : 3;
+	static constexpr int B = 1 << b, W = B / 2;
 	struct alignas(64) Block {
 		vec v[2]{};
 	};
-	int H = 0, off[8]{};
+	int H = 0, off[32 / b + 1]{};
 	Block mask[B];
 	vector<Block> t;
 public:
 	explicit WideBIT(int N){
 		for (int k = 0; k < B; k++){
 			for (int i = k + 1; i < B; i++){
-				mask[k].v[i >> 3][i & 7] = ~0u;
+				mask[k].v[i / W][i % W] = ~U(0);
 			}
 		}
 		int sz = 0;
@@ -26,8 +30,8 @@ public:
 		}
 		t.resize(sz);
 	}
-	void add(int k, int x){
-		vec v = (unsigned int) x + vec{};
+	void add(int k, T x){
+		vec v = (U) x + vec{};
 		for (int h = 0; h < H; h++){
 			Block &a = t[off[h] + (k >> b)];
 			const Block &m = mask[k & (B - 1)];
@@ -36,16 +40,16 @@ public:
 			k >>= b;
 		}
 	}
-	int sum(int r) const {
-		unsigned int res = 0;
+	T sum(int r) const {
+		U res = 0;
 		for (int h = 0; h < H; h++){
 			const Block &a = t[off[h] + (r >> b)];
-			res += a.v[(r >> 3) & 1][r & 7];
+			res += a.v[(r / W) & 1][r % W];
 			r >>= b;
 		}
-		return (int) res;
+		return (T) res;
 	}
-	int sum(int l, int r) const {
-		return (int) ((unsigned int) sum(r) - (unsigned int) sum(l));
+	T sum(int l, int r) const {
+		return (T) ((U) sum(r) - (U) sum(l));
 	}
 };
