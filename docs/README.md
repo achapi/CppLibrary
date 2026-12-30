@@ -22,6 +22,7 @@
 - [Mo's Algorithm](data_structure/mo.md) — `data_structure/mo.cpp`
 - [点加算・長方形和](data_structure/point_add_rectangle_sum.md) — `data_structure/point_add_rectangle_sum.cpp`
 - [二次元累積和](data_structure/prefix_sum_2d.md) — `data_structure/prefix_sum_2d.cpp`
+- [多次元累積和](data_structure/prefix_sum_nd.md) — `data_structure/prefix_sum_nd.cpp`
 - [区間アフィン変換・区間和](data_structure/range_affine_range_sum.md) — `data_structure/range_affine_range_sum.cpp`
 - [区間等差数列加算](data_structure/range_arithmetic_progression_add.md) — `data_structure/range_arithmetic_progression_add.cpp`
 - [Sparse Table](data_structure/sparse_table.md) — `data_structure/sparse_table.cpp`
