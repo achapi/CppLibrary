@@ -7,9 +7,10 @@
     button.disabled = false;
     button.addEventListener("click", async () => {
         try {
+            const code = source.value.replace(/[\r\n]+$/, "");
             if (navigator.clipboard && window.isSecureContext) {
                 try {
-                    await navigator.clipboard.writeText(source.value);
+                    await navigator.clipboard.writeText(code);
                     status.textContent = "コピーしました";
                     return;
                 } catch (_) {
@@ -17,7 +18,7 @@
                 }
             }
             const input = document.createElement("textarea");
-            input.value = source.value;
+            input.value = code;
             input.style.position = "fixed";
             input.style.opacity = "0";
             document.body.appendChild(input);
